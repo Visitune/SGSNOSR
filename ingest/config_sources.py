@@ -72,6 +72,9 @@ SOURCES = [
                        "https://news.google.com/rss/search?q=INSSPA&hl=fr&gl=TN&ceid=TN:fr"],
         "max_age_days": 30,
         "default_themes": ["alim.securite_sanitaire"],
+        # Relais : si le flux officiel INSSPA est injoignable mais la presse lue, l'app n'affiche pas
+        # d'échec INSSPA — la santé de la source indique « collecte par la presse (relais) ».
+        "relais_de": "INSSPA",
     },
     {
         "name": "CETTEX",

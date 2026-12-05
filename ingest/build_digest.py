@@ -345,6 +345,28 @@ def source_health(res: dict, now: str, previous: dict, today: datetime.date) -> 
     return health
 
 
+def apply_relays(health: list[dict]) -> list[dict]:
+    """Source officielle injoignable mais relais (presse) lu : un seul état, « ok via relais », avec le motif.
+    Si le relais échoue aussi, les deux échecs restent affichés (jamais d'« ok » à tort)."""
+    by_name = {h["source"]: h for h in health}
+    drop = set()
+    for h in health:
+        official = SOURCE_BY_NAME.get(h["source"], {}).get("relais_de")
+        o = by_name.get(official or "")
+        if not o:
+            continue
+        if o["status"] == "failed" and h["status"] in ("ok", "stale"):
+            drop.add(official)
+            h["relais_de"] = official
+            h["note"] = (f"Site officiel {official} injoignable depuis les serveurs de collecte (hors Tunisie) : "
+                         f"actualités suivies par la presse (relais). Information indirecte, à confirmer à la source. "
+                         f"Dernière lecture directe réussie : {o.get('last_success') or 'aucune'}.")
+        elif o["status"] in ("ok", "stale"):
+            h["relais_de"] = official
+            h["note"] = f"Complément presse du flux officiel {official} (lu directement)."
+    return [h for h in health if h["source"] not in drop]
+
+
 def main() -> int:
     now_dt = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
     now = now_dt.isoformat().replace("+00:00", "Z")
@@ -413,6 +435,7 @@ def main() -> int:
     for r in results:
         r["retained"] = sum(1 for a in collected if a["source"] == r["source"] and a["id"] in final_ids)
     health = [source_health(r, now, previous, today) for r in results]
+    health = apply_relays(health)
 
     digest = {
         "schema_version": SCHEMA_VERSION,

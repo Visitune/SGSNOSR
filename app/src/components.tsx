@@ -93,6 +93,7 @@ export function HealthBadges({ health, expanded = false }: { health: SourceHealt
       key={h.source}
       className={`health-badge health-${h.status}`}
       title={[
+        h.note ?? '',
         h.error ?? '',
         h.latest_publication ? `Dernière publication : ${h.latest_publication}` : '',
         h.collected !== undefined ? `${h.collected} collecté(s), ${h.retained ?? 0} retenu(s) sur les sujets suivis` : '',
@@ -100,6 +101,7 @@ export function HealthBadges({ health, expanded = false }: { health: SourceHealt
     >
       <span aria-hidden="true">{h.status === 'ok' ? '●' : h.status === 'stale' ? '◐' : '✕'}</span>{' '}
       {h.source} — {h.status === 'ok' ? 'ok' : h.status === 'stale' ? 'plus mise à jour' : 'échec'}
+      {h.relais_de && !health.some((x) => x.source === h.relais_de) && <> (relais du site {h.relais_de})</>}
       {h.retained !== undefined && <> · {h.retained} retenu{h.retained > 1 ? 's' : ''}</>}
     </span>
   )
@@ -118,6 +120,9 @@ export function HealthBadges({ health, expanded = false }: { health: SourceHealt
           <div className="health-group" key={g}>
             <span className="health-title">{label} :</span>
             {list.map(badge)}
+            {expanded && list.filter((h) => h.note).map((h) => (
+              <p className="health-note" key={`${h.source}-note`}><strong>{h.source}</strong> — {h.note}</p>
+            ))}
           </div>
         )
       })}

@@ -83,6 +83,9 @@ export interface SourceHealth {
   collected?: number
   retained?: number
   latest_publication?: string | null
+  /** Source officielle remplacée ou complétée par ce relais (ex. INSSPA via la presse) */
+  relais_de?: string | null
+  note?: string | null
 }
 
 export interface Digest {

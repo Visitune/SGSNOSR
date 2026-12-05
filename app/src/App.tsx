@@ -201,8 +201,8 @@ export default function App() {
                 Chaque source est lue chaque matin. <strong>« À jour »</strong> : lue ce matin ;{' '}
                 <strong>« plus mise à jour »</strong> : la source ne publie plus ; <strong>« échec »</strong> : elle
                 n'a pas pu être lue (le détail s'affiche au survol ou à l'appui). « Aucune alerte » ne signifie pas
-                « panne ». Le site de l'INSSPA refuse nos serveurs de collecte : ses actualités sont aussi suivies
-                par la presse (« INSSPA (via presse) »).
+                « panne ». Quand le site officiel d'une source refuse nos serveurs de collecte (cas de l'INSSPA), ses
+                actualités sont suivies par la presse : la source apparaît alors comme « relais », avec le motif.
               </p>
               {digest && <HealthBadges health={health} expanded />}
             </section>
