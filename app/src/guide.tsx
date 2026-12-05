@@ -8,7 +8,7 @@ const SECTIONS: [string, string][] = [
   ['g-faq', 'Questions fréquentes'],
 ]
 
-export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'corpus') => void }) {
+export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'corpus' | 'reglages') => void }) {
   return (
     <section className="guide">
       <h2>Guide d'utilisation</h2>
@@ -26,11 +26,11 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
 
       <h3 id="g-demarrer">Démarrer en 2 minutes</h3>
       <ol className="guide-steps">
-        <li>Ouvrez l'onglet <button className="link-btn" onClick={() => onGo('veille')}>Veille</button>. Par défaut, il montre les éléments <strong>prioritaires</strong> des <strong>90 derniers jours</strong> : rappels / alertes, nouveaux textes, mises à jour.</li>
+        <li>Le <strong>menu</strong> est à gauche sur ordinateur ; sur téléphone, touchez <strong>☰</strong> en haut à gauche. Ouvrez <button className="link-btn" onClick={() => onGo('veille')}>Veille</button>. Par défaut, il montre les éléments <strong>prioritaires</strong> des <strong>90 derniers jours</strong> : rappels / alertes, nouveaux textes, mises à jour.</li>
         <li>Touchez un <strong>raccourci</strong> (« Rappels / alertes », « Nouveaux textes »…) pour n'afficher qu'une catégorie. Le chiffre indique combien d'éléments correspondent.</li>
         <li>Tapez un mot dans la <strong>recherche</strong> : produit, danger, numéro de texte ou de norme (« aflatoxine », « 2019-25 », « NT 14 »), en français ou en arabe.</li>
         <li>Ouvrez la <strong>Source →</strong> pour lire le texte officiel. Pour le JORT, seul le texte arabe fait foi.</li>
-        <li>Notez votre analyse dans <strong>Suivi</strong> (statut, responsable, commentaire), puis <strong>exportez</strong> le suivi comme preuve d'audit.</li>
+        <li>Notez votre analyse dans <strong>Suivi</strong> (statut, responsable, commentaire), puis <strong>exportez</strong> le suivi comme preuve d'audit (menu → <em>Exporter le suivi</em>).</li>
       </ol>
       <p className="guide-note">
         La collecte a lieu <strong>chaque matin</strong> (vers 6 h 30, heure de Tunis). La date de la dernière collecte
@@ -65,9 +65,10 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
       <dl>
         <dt>Périmètre</dt><dd>Tunisie, International / export, ou les deux (par défaut, pour voir aussi les rappels).</dd>
         <dt>Période</dt><dd>7 jours, 30 jours, 90 jours (par défaut), 12 mois ou tout l'historique. Si une recherche ne trouve rien sur la période, l'outil propose d'afficher tout l'historique.</dd>
-        <dt>Sujet, gravité, statut, source</dt><dd>Sur téléphone, ces filtres sont regroupés sous « Plus de filtres ». « Tout : … » sélectionne un domaine entier (ex. tout le textile).</dd>
+        <dt>Bouton Filtres</dt><dd>À droite de la recherche : périmètre, période, nature, sujet, gravité, statut, source. Sur téléphone, les filtres s'ouvrent depuis le bas de l'écran ; « Voir N résultats » les referme. « Tout : … » sélectionne un domaine entier (ex. tout le textile).</dd>
+        <dt>Filtres actifs</dt><dd>Chaque filtre modifié apparaît sous la recherche comme une pastille orange : touchez-la pour le retirer, ou « Tout effacer ».</dd>
         <dt>Lien prêt à partager</dt><dd>Ajoutez <code>?q=</code> à l'adresse pour ouvrir la veille déjà filtrée, par exemple <code>…/?q=aflatoxine#veille</code>.</dd>
-        <dt>Réinitialiser</dt><dd>Le bouton « Réinitialiser les filtres » revient à la vue prioritaire des 90 derniers jours.</dd>
+        <dt>Réinitialiser</dt><dd>« Réinitialiser » dans le panneau Filtres revient à la vue prioritaire des 90 derniers jours.</dd>
       </dl>
 
       <h3 id="g-normes">Normes tunisiennes (INNORPI)</h3>
@@ -83,7 +84,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
       <ul>
         <li><strong>Statut</strong> (en haut à droite de chaque fiche) : Nouveau, Lu, Applicable, Non applicable, Action en cours.</li>
         <li><strong>Suivi</strong> (en bas de fiche) : responsable, commentaire (« applicable au site X, mise à jour du plan HACCP »), correction de gravité.</li>
-        <li><strong>Exporter le suivi de traitement</strong> produit un fichier JSON daté (texte, source, gravité, statut, commentaire, dates) à joindre à votre dossier de veille pour l'audit (IFS, BRCGS, FSSC, ISO).</li>
+        <li><strong>Exporter le suivi</strong> (menu, ou page <em>Profil &amp; export</em>) produit un fichier JSON daté (texte, source, gravité, statut, commentaire, dates) à joindre à votre dossier de veille pour l'audit (IFS, BRCGS, FSSC, ISO).</li>
       </ul>
       <p className="guide-note">
         Votre suivi est enregistré <strong>dans ce navigateur, sur cet appareil</strong> : il n'est envoyé nulle part.
@@ -96,7 +97,8 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
         Un profil limite la veille aux sujets et mots-clés d'un client. Récupérez le modèle{' '}
         <a href="profiles/_template.json" target="_blank" rel="noreferrer">profiles/_template.json</a>, adaptez-le
         (nom du client, sujets suivis, mots-clés en français, anglais et arabe, export oui/non, seuil de gravité), puis
-        <strong> Importer mon fichier JSON</strong>. Le fichier reste sur votre appareil. « Changer » revient à la vue
+        dans le menu <strong>Profil &amp; export</strong> → <strong>Importer mon fichier JSON</strong>. Le profil actif
+        s'affiche au-dessus de la liste ; touchez-le pour le retirer. Le fichier reste sur votre appareil. « Changer » revient à la vue
         complète. En cas d'erreur, l'outil indique le champ à corriger (par exemple un sujet inconnu).
       </p>
 
@@ -130,8 +132,9 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
 
       <h3 id="g-mobile">Sur téléphone (iPhone, Android)</h3>
       <ul>
-        <li>Les onglets défilent horizontalement ; les raccourcis aussi (glissez du doigt).</li>
-        <li>Les filtres avancés sont sous <strong>Plus de filtres</strong> ; la liste des normes s'affiche en fiches.</li>
+        <li>Le menu <strong>☰</strong> (en haut à gauche) donne accès à toutes les pages : Veille, Actualités, Corpus, Profil &amp; export, Santé des sources, Guide.</li>
+        <li>Les nouvelles s'affichent juste sous la recherche ; les raccourcis (Rappels, Nouveaux textes…) défilent du doigt.</li>
+        <li>Le bouton <strong>Filtres</strong> (entonnoir) ouvre les filtres depuis le bas de l'écran ; la liste des normes s'affiche en fiches.</li>
         <li><strong>Ajouter à l'écran d'accueil</strong> : sur iPhone (Safari) bouton Partager → « Sur l'écran d'accueil » ; sur Android (Chrome) menu ⋮ → « Ajouter à l'écran d'accueil ». NOSR s'ouvre alors comme une application.</li>
         <li>Le suivi saisi sur le téléphone reste sur le téléphone : exportez-le si vous l'utilisez pour l'audit.</li>
       </ul>
@@ -139,7 +142,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
       <h3 id="g-faq">Questions fréquentes</h3>
       <dl>
         <dt>Aucun résultat : la veille est-elle en panne ?</dt>
-        <dd>Pas forcément. Ouvrez <strong>Santé des sources</strong> : « à jour » = la source a été lue ce matin ; « plus mise à jour » = la source ne publie plus (ex. CETTEX depuis 2021) ; « échec » = la source n'a pas pu être lue. « Aucune alerte » ne signifie pas « panne ». Élargissez aussi la période ou la nature.</dd>
+        <dd>Pas forcément. Ouvrez <strong>Santé des sources</strong> (menu) : « à jour » = la source a été lue ce matin ; « plus mise à jour » = la source ne publie plus (ex. CETTEX depuis 2021) ; « échec » = la source n'a pas pu être lue. « Aucune alerte » ne signifie pas « panne ». Élargissez aussi la période ou la nature.</dd>
         <dt>Que signifie « INSSPA (via presse) » ?</dt>
         <dd>Le site de l'INSSPA n'accepte pas les connexions de nos serveurs de collecte (situés hors de Tunisie). NOSR
           suit donc aussi ce que la <strong>presse tunisienne</strong> publie sur l'INSSPA (saisies, intoxications,

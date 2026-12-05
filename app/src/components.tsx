@@ -1,7 +1,7 @@
 // Composants SGS NOSR v0.3 — charte SGS (orange #FF6600, gris #999999, blanc)
 // Accessibilité : texte foncé sur orange (jamais blanc sur #FF6600) ; gravité, nature et vigueur =
 // couleur + icône + libellé. Titres arabes : dir="auto" (RTL automatique).
-import { useMemo, useState, type ChangeEvent } from 'react'
+import { useCallback, useEffect, useMemo, useState, type ChangeEvent, type ReactNode } from 'react'
 import type {
   Article, ContenuRow, Corpus, CorpusEntry, CorpusValidation, CorpusValidations, Domain, Nature, Profile, Severity,
   SourceHealth, ThemeDef, Treatment, TreatmentStatus, Vigueur,
@@ -10,8 +10,9 @@ import {
   DOMAIN_ORDER, NATURE_LABEL, ORIGINE_LABEL, PRIORITY_NATURES, SEVERITY_LABEL, STATUS_LABEL, VIGUEUR_LABEL,
 } from './types'
 import {
-  DEFAULT_NEWS_FILTERS, NEWS_FOCUS, dateValue, filterNews, isNewSinceLastRun, type Filters, type NewsFilters,
+  DEFAULT_FILTERS, DEFAULT_NEWS_FILTERS, NEWS_FOCUS, dateValue, filterNews, isNewSinceLastRun, type Filters, type NewsFilters,
 } from './lib'
+import { Icon, useOverlay } from './layout'
 
 // ---------- Bloc de marque + explication discrète de NOSR (PRD §9.2) ----------
 
@@ -83,7 +84,7 @@ const HEALTH_GROUPS: [string, string][] = [
   ['actualites', 'Actualités'], ['science', 'Études scientifiques'],
 ]
 
-export function HealthBadges({ health }: { health: SourceHealth[] }) {
+export function HealthBadges({ health, expanded = false }: { health: SourceHealth[]; expanded?: boolean }) {
   if (!health.length) return null
   const n = (st: SourceHealth['status']) => health.filter((h) => h.status === st).length
   const failed = n('failed')
@@ -103,7 +104,7 @@ export function HealthBadges({ health }: { health: SourceHealth[] }) {
     </span>
   )
   return (
-    <details className="health" open={failed > 0}>
+    <details className="health" open={expanded || failed > 0}>
       <summary title="« Aucune alerte » ne signifie pas « panne » (PRD F10)">
         <strong>Santé des sources</strong> — {n('ok')} à jour
         {n('stale') > 0 && <span className="health-stale-txt"> · {n('stale')} plus mise(s) à jour</span>}
@@ -180,67 +181,126 @@ function SujetOptions({ themes, domains }: {
   )
 }
 
-// ---------- Filtres (F2) ----------
+// ---------- Filtres (F2) : recherche toujours visible, le reste dans un panneau ----------
+// Ordinateur : panneau déroulant sous la recherche. Téléphone : feuille qui monte du bas de l'écran.
+
+const PERIODE_LABEL: Record<string, string> = {
+  '7': '7 derniers jours', '30': '30 derniers jours', '90': '90 derniers jours', '365': '12 derniers mois', '': "Tout l'historique",
+}
+const PERIMETRE_LABEL: Record<string, string> = { tn: 'Tunisie', export: 'International / export', '': 'Tunisie + international' }
+const PANEL_KEYS = ['perimetre', 'periode', 'sujet', 'severity', 'status', 'source'] as const
+
+function useMedia(query: string) {
+  const [match, setMatch] = useState(() => window.matchMedia(query).matches)
+  useEffect(() => {
+    const m = window.matchMedia(query)
+    const on = () => setMatch(m.matches)
+    m.addEventListener('change', on)
+    return () => m.removeEventListener('change', on)
+  }, [query])
+  return match
+}
 
 export function FiltersBar({
-  values, sources, themes, domains, onChange,
+  values, sources, themes, domains, onChange, resultCount,
 }: {
   values: Filters
   sources: string[]
   themes: ThemeDef[]
   domains: Record<Domain, string>
   onChange: (v: Filters) => void
+  resultCount: number
 }) {
-  const [more, setMore] = useState(false)
+  const [open, setOpen] = useState(false)
+  const sheet = useMedia('(max-width: 640px)')
+  const close = useCallback(() => setOpen(false), [])
+  useOverlay(open && sheet, close)
   const set = (k: keyof Filters) => (e: ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     onChange({ ...values, [k]: e.target.value })
-  const actifs = [values.sujet, values.severity, values.status, values.source].filter(Boolean).length
+
+  const sujetLabel = (v: string) => (v.startsWith('dom:') ? `Tout : ${domains[v.slice(4) as Domain] ?? v}`
+    : themes.find((t) => t.id === v)?.label_fr ?? v)
+  const chipLabel: Record<(typeof PANEL_KEYS)[number], (v: string) => string> = {
+    perimetre: (v) => PERIMETRE_LABEL[v] ?? v,
+    periode: (v) => PERIODE_LABEL[v] ?? v,
+    sujet: sujetLabel,
+    severity: (v) => `Gravité : ${SEVERITY_LABEL[v as Severity] ?? v}`,
+    status: (v) => `Statut : ${STATUS_LABEL[v as TreatmentStatus] ?? v}`,
+    source: (v) => v,
+  }
+  const actifs = PANEL_KEYS.filter((k) => values[k] !== DEFAULT_FILTERS[k])
+
+  const field = (label: string, k: keyof Filters, options: ReactNode) => (
+    <label className="fp-field">
+      <span>{label}</span>
+      <select value={values[k]} onChange={set(k)}>{options}</select>
+    </label>
+  )
+
   return (
-    <div className={`filters ${more ? 'open' : ''}`} role="search">
-      <input type="search" placeholder="Rechercher (FR / AR, n° de texte…)" value={values.q} onChange={set('q')} aria-label="Rechercher" />
-      <select value={values.perimetre} onChange={set('perimetre')} aria-label="Périmètre">
-        <option value="tn">Tunisie</option>
-        <option value="export">International / export (secondaire)</option>
-        <option value="">Tunisie + international</option>
-      </select>
-      <select value={values.nature} onChange={set('nature')} aria-label="Nature">
-        <option value="prioritaire">Prioritaire : rappels, nouveaux textes, mises à jour</option>
-        <option value="prioritaire_evenements">Prioritaire + événements</option>
-        <option value="rappel">Rappels / alertes produit</option>
-        <option value="nouveau_texte">Nouveaux textes</option>
-        <option value="mise_a_jour">Mises à jour de textes</option>
-        <option value="evenement">Événements</option>
-        <option value="information">Informations</option>
-        <option value="">Toutes natures</option>
-      </select>
-      <select value={values.periode} onChange={set('periode')} aria-label="Période de publication">
-        <option value="7">7 derniers jours</option>
-        <option value="30">30 derniers jours</option>
-        <option value="90">90 derniers jours</option>
-        <option value="365">12 derniers mois</option>
-        <option value="">Tout l'historique</option>
-      </select>
-      <button type="button" className="filters-toggle" aria-expanded={more} onClick={() => setMore(!more)}>
-        {more ? 'Moins de filtres' : 'Plus de filtres : sujet, gravité, statut, source'}
-        {actifs > 0 && ` · ${actifs} actif${actifs > 1 ? 's' : ''}`}
-      </button>
-      <div className="filters-more">
-      <select value={values.sujet} onChange={set('sujet')} aria-label="Sujet">
-        <option value="">Tous les sujets</option>
-        <SujetOptions themes={themes} domains={domains} />
-      </select>
-      <select value={values.severity} onChange={set('severity')} aria-label="Gravité">
-        <option value="">Toutes gravités</option>
-        {(Object.keys(SEVERITY_LABEL) as Severity[]).map((s) => <option key={s} value={s}>{SEVERITY_LABEL[s]}</option>)}
-      </select>
-      <select value={values.status} onChange={set('status')} aria-label="Statut de traitement">
-        <option value="">Tous statuts</option>
-        {(Object.keys(STATUS_LABEL) as TreatmentStatus[]).map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
-      </select>
-      <select value={values.source} onChange={set('source')} aria-label="Source">
-        <option value="">Toutes sources</option>
-        {sources.map((s) => <option key={s} value={s}>{s}</option>)}
-      </select>
+    <div className="filterbar">
+      <div className="searchrow" role="search">
+        <input type="search" placeholder="Rechercher : produit, danger, n° de texte, NT…" value={values.q}
+          onChange={set('q')} aria-label="Rechercher" enterKeyHint="search" />
+        <button type="button" className={`filter-btn ${actifs.length ? 'has' : ''}`} aria-expanded={open}
+          aria-controls="filter-panel" onClick={() => setOpen(!open)}>
+          <Icon name="filtre" size={18} /> <span className="filter-btn-txt">Filtres</span>
+          {actifs.length > 0 && <span className="filter-count">{actifs.length}</span>}
+        </button>
+      </div>
+
+      {actifs.length > 0 && (
+        <div className="active-filters" aria-label="Filtres actifs">
+          {actifs.map((k) => (
+            <button key={k} className="active-chip" onClick={() => onChange({ ...values, [k]: DEFAULT_FILTERS[k] })}
+              aria-label={`Retirer le filtre ${chipLabel[k](values[k])}`}>
+              {chipLabel[k](values[k])} <Icon name="close" size={14} />
+            </button>
+          ))}
+          <button className="link-btn" onClick={() => onChange({ ...DEFAULT_FILTERS, q: values.q, nature: values.nature })}>
+            Tout effacer
+          </button>
+        </div>
+      )}
+
+      {sheet && <div className={`scrim scrim-sheet ${open ? 'show' : ''}`} onClick={close} aria-hidden="true" />}
+      <div id="filter-panel" className={`filter-panel ${open ? 'open' : ''}`} role={sheet ? 'dialog' : undefined}
+        aria-modal={sheet && open ? true : undefined} aria-label="Filtres" hidden={!open}>
+        <div className="fp-head">
+          <strong>Filtres</strong>
+          <button className="icon-btn" onClick={close} aria-label="Fermer les filtres"><Icon name="close" /></button>
+        </div>
+        <div className="fp-grid">
+          {field('Périmètre', 'perimetre', Object.entries(PERIMETRE_LABEL).map(([v, l]) => <option key={v} value={v}>{l}</option>))}
+          {field('Période', 'periode', Object.entries(PERIODE_LABEL).map(([v, l]) => <option key={v} value={v}>{l}</option>))}
+          {field('Nature', 'nature', <>
+            <option value="prioritaire">Prioritaire : rappels, nouveaux textes, mises à jour</option>
+            <option value="prioritaire_evenements">Prioritaire + événements</option>
+            <option value="rappel">Rappels / alertes produit</option>
+            <option value="nouveau_texte">Nouveaux textes</option>
+            <option value="mise_a_jour">Mises à jour de textes</option>
+            <option value="evenement">Événements</option>
+            <option value="information">Informations</option>
+            <option value="">Toutes natures</option>
+          </>)}
+          {field('Sujet', 'sujet', <><option value="">Tous les sujets</option><SujetOptions themes={themes} domains={domains} /></>)}
+          {field('Gravité', 'severity', <>
+            <option value="">Toutes gravités</option>
+            {(Object.keys(SEVERITY_LABEL) as Severity[]).map((s) => <option key={s} value={s}>{SEVERITY_LABEL[s]}</option>)}
+          </>)}
+          {field('Statut de traitement', 'status', <>
+            <option value="">Tous statuts</option>
+            {(Object.keys(STATUS_LABEL) as TreatmentStatus[]).map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
+          </>)}
+          {field('Source', 'source', <>
+            <option value="">Toutes sources</option>
+            {sources.map((s) => <option key={s} value={s}>{s}</option>)}
+          </>)}
+        </div>
+        <div className="fp-foot">
+          <button className="btn-secondary" onClick={() => onChange({ ...DEFAULT_FILTERS, q: values.q })}>Réinitialiser</button>
+          <button className="btn-primary" onClick={close}>Voir {resultCount} résultat{resultCount > 1 ? 's' : ''}</button>
+        </div>
       </div>
     </div>
   )
@@ -416,13 +476,23 @@ export function NewsPanel({ articles, generatedAt, themes }: {
   return (
     <section className="news">
       <h2>Actualités &amp; études scientifiques</h2>
-      <p className="corpus-intro">
-        <strong>Hors veille réglementaire</strong> : informations pour anticiper, sans valeur d'obligation.
+      <details className="intro">
+        <summary><strong>Hors veille réglementaire</strong> : informations pour anticiper, sans valeur d'obligation.</summary>
         Actualités (EFSA, ANSES, DGCCRF, Food Navigator, Food Safety News… via Food Safety Horizon Scan) et études
         récentes (Europe PMC : études portant sur la Tunisie, avis scientifiques de l'EFSA, chimie des textiles),
         retenues seulement sur les sujets suivis. Pour les études, seuls le titre, la revue, les auteurs et le DOI sont
         repris : lisez l'article à la source.
-      </p>
+      </details>
+      <div className="searchrow" role="search">
+        <input type="search" placeholder="Rechercher (titre, revue, source…)" value={f.q}
+          onChange={(e) => setF({ ...f, q: e.target.value })} aria-label="Rechercher dans les actualités" />
+        <select className="searchrow-select" value={f.periode} onChange={(e) => setF({ ...f, periode: e.target.value })} aria-label="Période de publication">
+          <option value="30">30 jours</option>
+          <option value="90">90 jours</option>
+          <option value="365">12 mois</option>
+          <option value="">Tout</option>
+        </select>
+      </div>
       <div className="shortcuts" role="group" aria-label="Thème">
         {[{ id: '', label: 'Tout', test: () => true }, ...NEWS_FOCUS].map((x) => {
           const n = base.filter(x.test).length
@@ -434,17 +504,7 @@ export function NewsPanel({ articles, generatedAt, themes }: {
           )
         })}
       </div>
-      <div className="filters" role="search">
-        <input type="search" placeholder="Rechercher (titre, revue, source…)" value={f.q}
-          onChange={(e) => setF({ ...f, q: e.target.value })} aria-label="Rechercher dans les actualités" />
-        <select value={f.periode} onChange={(e) => setF({ ...f, periode: e.target.value })} aria-label="Période de publication">
-          <option value="30">30 derniers jours</option>
-          <option value="90">90 derniers jours</option>
-          <option value="365">12 derniers mois</option>
-          <option value="">Tout l'historique</option>
-        </select>
-      </div>
-      <div className="toolbar">
+      <div className="listmeta">
         <span className="count">{list.length} élément{list.length > 1 ? 's' : ''}</span>
       </div>
       {list.length === 0 && <p className="empty">Rien pour ces filtres. Élargissez la période ou le thème.</p>}
@@ -537,16 +597,16 @@ export function CorpusPanel({
   return (
     <section className="corpus">
       <h2>Corpus de réglementation de base</h2>
-      <p className="corpus-intro">
-        Textes de référence <strong>en dehors de la veille</strong>, en priorité <strong>contaminants</strong> et{' '}
+      <details className="intro">
+        <summary>Textes de référence <strong>en dehors de la veille</strong> — mis à jour le {corpus.generated_at.slice(0, 10)}.</summary>
+        En priorité <strong>contaminants</strong> et{' '}
         <strong>pesticides</strong> dans les <strong>aliments</strong> (puis résidus vétérinaires) et dans les{' '}
         <strong>textiles</strong> (substances chimiques, pesticides, biocides). <strong>Socle vérifié</strong> : textes
         dont l'URL officielle a été contrôlée. <strong>Référentiel privé</strong> : OEKO-TEX, ZDHC, GOTS — exigences de
         donneurs d'ordre, non réglementaires. <strong>Historique Jortagri</strong> : textes du JORT extraits automatiquement,
         statut de vigueur <em>à vérifier</em> par un consultant (l'outil ne détecte pas les abrogations).
-        Mis à jour le {corpus.generated_at.slice(0, 10)}
-        {corpus.health.status === 'failed' && <span className="error"> — extraction Jortagri en échec : {corpus.health.error}</span>}.
-      </p>
+      </details>
+      {corpus.health.status === 'failed' && <p className="error">Extraction Jortagri en échec : {corpus.health.error}</p>}
       {gaps.length > 0 && (
         <p className="corpus-gap" role="note">
           <strong>Aucun texte tunisien</strong> dans le corpus pour : {gaps.map((id) => themes.get(id)?.label_fr ?? id).join(' ; ')}.
@@ -571,7 +631,7 @@ export function CorpusPanel({
       </div>
       <div className="toolbar">
         <span className="count">{entries.length} texte{entries.length > 1 ? 's' : ''}</span>
-        <button onClick={onExport}>Exporter le corpus et les validations</button>
+        <button className="btn-secondary" onClick={onExport}>Exporter le corpus et les validations</button>
       </div>
 
       {entries.map((e) => (
