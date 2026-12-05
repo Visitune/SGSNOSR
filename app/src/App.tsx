@@ -9,13 +9,14 @@ import { NEWS_NATURES, PRIORITY_NATURES, SEVERITY_ORDER } from './types'
 import {
   AboutPanel, ArticleCard, CorpusPanel, FiltersBar, HealthBadges, Logo, NatureShortcuts, NewsPanel, ProfileBar,
 } from './components'
+import { GuidePanel } from './guide'
 import {
   DEFAULT_FILTERS, countByNature, effectiveSeverity, exportCorpus, exportTreatments, filterArticles, isNewSinceLastRun,
   loadCorpusValidations, loadTreatments, matchProfile, saveCorpusValidations, saveTreatments, sortArticles,
   validateProfile, type Filters,
 } from './lib'
 
-type Tab = 'veille' | 'actualites' | 'corpus' | 'apropos'
+type Tab = 'veille' | 'actualites' | 'corpus' | 'guide' | 'apropos'
 
 function fetchJson<T>(url: string): Promise<T> {
   return fetch(url).then((r) => (r.ok ? (r.json() as Promise<T>) : Promise.reject(new Error(`HTTP ${r.status}`))))
@@ -37,7 +38,7 @@ export default function App() {
   // Onglet lié à l'ancre (#veille, #corpus, #apropos) : lien partageable vers le corpus
   const [tab, setTabState] = useState<Tab>(() => {
     const h = window.location.hash.slice(1)
-    return h === 'corpus' || h === 'apropos' || h === 'actualites' ? h : 'veille'
+    return h === 'corpus' || h === 'apropos' || h === 'actualites' || h === 'guide' ? h : 'veille'
   })
   const setTab = (t: Tab) => {
     setTabState(t)
@@ -146,6 +147,7 @@ export default function App() {
             Actualités &amp; études {nouvellesActus > 0 && <span className="pill">{nouvellesActus}</span>}
           </button>
           <button className={tab === 'corpus' ? 'active' : ''} onClick={() => setTab('corpus')}>Corpus de base</button>
+          <button className={tab === 'guide' ? 'active' : ''} onClick={() => setTab('guide')}>Guide</button>
           <button className={tab === 'apropos' ? 'active' : ''} onClick={() => setTab('apropos')}>À propos</button>
         </nav>
       </header>
@@ -155,9 +157,12 @@ export default function App() {
         <strong>Aide à la veille — avertir et orienter.</strong> Non garantie d'exhaustivité (A2) ;
         les textes intégraux restent à obtenir auprès des sources officielles (A3) ; pour le JORT, seul le texte arabe fait foi.
         {digest && <> Dernière collecte : <time>{generatedAt.slice(0, 16).replace('T', ' ')} UTC</time>.</>}
+        {tab !== 'guide' && <> <button className="link-btn" onClick={() => setTab('guide')}>Première visite ? Lire le guide</button></>}
       </div>
 
       {tab === 'apropos' && <AboutPanel />}
+
+      {tab === 'guide' && <GuidePanel onGo={(t) => { setTab(t); window.scrollTo(0, 0) }} />}
 
       {tab === 'actualites' && digest && <NewsPanel articles={news} generatedAt={generatedAt} themes={themes} />}
 

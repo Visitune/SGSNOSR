@@ -48,7 +48,9 @@ python ingest/build_corpus.py               # d'abord le corpus…
 python ingest/build_digest.py               # …puis le digest (il repère les mises à jour du corpus)
 ```
 
-Lien pré-filtré : `/?q=lait#veille` ; onglets : `#veille`, `#actualites`, `#corpus`, `#apropos`.
+Lien pré-filtré : `/?q=lait#veille` ; onglets : `#veille`, `#actualites`, `#corpus`, `#guide`, `#apropos`.
+
+**Guide d'utilisation** : onglet *Guide* de l'app (`#guide`). Interface adaptée aux téléphones (iPhone, Android) et ajoutable à l'écran d'accueil.
 
 ## Déploiement
 

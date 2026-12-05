@@ -235,10 +235,6 @@ nav button.active { background: var(--sgs-orange); color: var(--sgs-ink); border
 .origine { font-size: 11.5px; font-weight: 700; padding: 1px 7px; border-radius: 10px; border: 1px solid #bbb; color: #444; }
 .origine-socle_cure { border-color: #2e7d32; color: #1b5e20; }
 
-@media (max-width: 640px) {
-  .top { flex-direction: column; align-items: flex-start; }
-  .status { margin-left: 0; }
-}
 
 /* Mise à jour d'un texte du corpus de base (F16) */
 .card-corpus-update { margin: 6px 0; padding: 6px 10px; border-left: 4px solid #6a1b9a; background: #f3e5f5; color: #311b92; font-size: 13.5px; }
@@ -291,3 +287,91 @@ nav button.active { background: var(--sgs-orange); color: var(--sgs-ink); border
 .news-card .card-title a { color: var(--sgs-ink); text-decoration: none; }
 .news-card .card-title a:hover { text-decoration: underline; color: var(--sgs-orange-dark); }
 .scope-tn { font-size: 11.5px; font-weight: 700; padding: 1px 7px; border-radius: 10px; border: 1px solid #c62828; color: #8a1c1c; background: #fdecea; }
+
+/* ---------- Guide d'utilisation ---------- */
+.guide h2 { border-bottom: 3px solid var(--sgs-orange); padding-bottom: 8px; }
+.guide h3 { margin-top: 26px; }
+.guide-toc { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; padding: 0; list-style: none; }
+.guide-toc a { display: inline-block; padding: 4px 10px; border: 1px solid var(--line); border-radius: 14px; font-size: 13px; color: var(--sgs-ink); text-decoration: none; }
+.guide-toc a:hover { border-color: var(--sgs-orange); }
+.guide-steps { counter-reset: step; list-style: none; padding: 0; }
+.guide-steps li { counter-increment: step; position: relative; padding: 8px 0 8px 40px; border-bottom: 1px solid #f0f0f0; }
+.guide-steps li::before {
+  content: counter(step); position: absolute; left: 0; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+  background: var(--sgs-orange); color: var(--sgs-ink); font-weight: 800; display: grid; place-items: center; font-size: 14px;
+}
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+.guide-card { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; background: #fff; font-size: 14px; }
+.guide-card p { margin: 6px 0 0; }
+.guide-note { background: #fff8e1; border-left: 4px solid #a67c00; padding: 8px 12px; font-size: 14px; }
+.guide dt { font-weight: 700; margin-top: 10px; }
+.guide dd { margin: 2px 0 0 0; }
+.guide code { background: var(--bg-soft); padding: 1px 5px; border-radius: 3px; font-size: 13px; }
+
+/* ---------- Bouton « Plus de filtres » (mobile seulement) ---------- */
+.filters-toggle { display: none; }
+.filters-more { display: contents; }
+
+/* ================= Mobile (iPhone, Android) ================= */
+img, table { max-width: 100%; }
+.app { overflow-x: clip; }
+.top > *, .filters > *, .card-head > * { min-width: 0; }
+.card, .card-title, .card-summary, .contenu-table td { overflow-wrap: anywhere; }
+
+@media (max-width: 640px) {
+  .app { padding: 0 max(12px, env(safe-area-inset-right)) 32px max(12px, env(safe-area-inset-left)); }
+  .top { flex-direction: column; align-items: stretch; gap: 10px; padding-top: max(14px, env(safe-area-inset-top)); }
+  .logo-sgs, .logo-nosr { font-size: 22px; }
+  .logo-tag { font-size: 12px; }
+
+  /* Onglets : une ligne qui défile horizontalement */
+  nav { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; padding-bottom: 2px; max-width: 100%; }
+  nav::-webkit-scrollbar { display: none; }
+  nav button { flex: 0 0 auto; white-space: nowrap; min-height: 44px; padding: 8px 12px; }
+
+  .banner { font-size: 12.5px; padding: 8px 10px; }
+  .profile-bar { font-size: 13px; }
+
+  /* Champs : 16 px (sinon iOS zoome au focus), pleine largeur, zones tactiles 44 px */
+  .filters input, .filters select, .card-treatment input, .card-treatment select, .contenu-search, .status {
+    font-size: 16px; min-height: 44px;
+  }
+  .filters > * { flex: 1 1 100%; min-width: 0; }
+  .filters-toggle {
+    display: block; flex: 1 1 100%; min-height: 44px; border: 1px dashed var(--sgs-grey); background: #fff;
+    border-radius: 4px; font-size: 15px; cursor: pointer;
+  }
+  .filters-more { display: none; }
+  .filters.open .filters-more { display: contents; }
+
+  .shortcuts { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 4px 0 12px; padding-bottom: 4px; scrollbar-width: none; max-width: 100%; }
+  .shortcuts::-webkit-scrollbar { display: none; }
+  .shortcut { flex: 0 0 auto; min-height: 40px; white-space: nowrap; }
+
+  .toolbar { gap: 8px; }
+  .toolbar .count { flex: 1 1 100%; }
+  .toolbar button { flex: 1 1 auto; min-height: 44px; }
+
+  .card { padding: 12px; }
+  .card-head { gap: 6px 8px; }
+  .status { margin-left: 0; flex: 1 1 100%; }
+  .card-title { font-size: 16px; }
+  .card-foot { gap: 8px; }
+  .link-official { min-height: 44px; display: inline-flex; align-items: center; }
+  .card-suivi > summary, .contenu > summary, .health > summary { min-height: 40px; display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+
+  /* Tableau des normes NT → fiches empilées */
+  .contenu { padding: 6px 8px; }
+  .contenu-wrap { max-height: 60vh; }
+  .contenu-table thead { display: none; }
+  .contenu-table tr { display: block; border-bottom: 1px solid #e6e0ee; padding: 6px 0; }
+  .contenu-table td { display: block; border: none; padding: 2px 8px; }
+  .contenu-table td.nowrap { white-space: normal; }
+  .contenu-table td[data-label]::before { content: attr(data-label) " : "; font-weight: 700; color: #555; }
+  .contenu-table td:first-child { font-weight: 800; }
+  .contenu-table td:first-child::before { content: none; }
+  .contenu-ct th { display: block; }
+
+  .corpus-intro, .corpus-gap { font-size: 13px; }
+  .guide-steps li { padding-left: 36px; }
+}

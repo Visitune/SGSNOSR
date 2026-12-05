@@ -191,10 +191,12 @@ export function FiltersBar({
   domains: Record<Domain, string>
   onChange: (v: Filters) => void
 }) {
+  const [more, setMore] = useState(false)
   const set = (k: keyof Filters) => (e: ChangeEvent<HTMLInputElement | HTMLSelectElement>) =>
     onChange({ ...values, [k]: e.target.value })
+  const actifs = [values.sujet, values.severity, values.status, values.source].filter(Boolean).length
   return (
-    <div className="filters" role="search">
+    <div className={`filters ${more ? 'open' : ''}`} role="search">
       <input type="search" placeholder="Rechercher (FR / AR, n° de texte…)" value={values.q} onChange={set('q')} aria-label="Rechercher" />
       <select value={values.perimetre} onChange={set('perimetre')} aria-label="Périmètre">
         <option value="tn">Tunisie</option>
@@ -218,6 +220,11 @@ export function FiltersBar({
         <option value="365">12 derniers mois</option>
         <option value="">Tout l'historique</option>
       </select>
+      <button type="button" className="filters-toggle" aria-expanded={more} onClick={() => setMore(!more)}>
+        {more ? 'Moins de filtres' : 'Plus de filtres : sujet, gravité, statut, source'}
+        {actifs > 0 && ` · ${actifs} actif${actifs > 1 ? 's' : ''}`}
+      </button>
+      <div className="filters-more">
       <select value={values.sujet} onChange={set('sujet')} aria-label="Sujet">
         <option value="">Tous les sujets</option>
         <SujetOptions themes={themes} domains={domains} />
@@ -234,6 +241,7 @@ export function FiltersBar({
         <option value="">Toutes sources</option>
         {sources.map((s) => <option key={s} value={s}>{s}</option>)}
       </select>
+      </div>
     </div>
   )
 }
@@ -373,12 +381,12 @@ function ContenuList({ rows, themes, query }: { rows: ContenuRow[]; themes: Map<
               out.push(
                 <tr key={r.ref}>
                   <td className="nowrap">{r.ref}</td>
-                  <td>
+                  <td data-label="Intitulé">
                     {r.titre}
                     {(r.themes?.length ?? 0) > 0 && <> <ThemeChips ids={r.themes!} themes={themes} /></>}
                   </td>
-                  <td className="nowrap">{r.origine || '—'}</td>
-                  <td>{r.remplace || '—'}</td>
+                  <td className="nowrap" data-label="Norme d'origine">{r.origine || '—'}</td>
+                  <td data-label="Remplace">{r.remplace || '—'}</td>
                 </tr>,
               )
               return out
