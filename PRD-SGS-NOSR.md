@@ -123,7 +123,8 @@ Règles d'ingestion :
 |---|---|---|---|
 | **JORT** | `jort.tn` : archive numérique **indépendante** des PDF officiels de l'Imprimerie Officielle (`iort.tn`) | sommaires structurés des 3 derniers numéros (4 requêtes par jour) ; lien vers la version arabe et le PDF officiel | **Seul l'arabe fait foi** ; source tierce, sans garantie. Sur les 3 numéros testés, 0 texte sur les sujets suivis (nominations, ratifications) : **le filtrage est nécessaire** |
 | **JORTAGRI (ONAGRI)** | `onagri.nat.tn/Legislation-Jortagri` : ~5 400 textes du JORT agriculture, titres arabes et PDF | 60 dernières lignes pour la veille ; historique complet pour le corpus | page de ~5 Mo (1 requête par jour) |
-| **INSSPA** | flux RSS officiel `insspa.tn/feed/` | actualités : saisies, intoxications, contrôles | Le « système d'alerte rapide » INSSPA est annoncé **« en cours de création »** : il n'y a pas encore d'alertes à collecter |
+| **INSSPA** | flux RSS officiel `insspa.tn/feed/` | actualités : saisies, intoxications, contrôles | Le « système d'alerte rapide » INSSPA est annoncé **« en cours de création »** : il n'y a pas encore d'alertes à collecter. **insspa.tn ne répond pas depuis GitHub Actions** (IP étrangères / cloud refusées) |
+| **INSSPA (via presse)** | flux RSS publics Bing Actualités + Google Actualités (FR + AR) : « INSSPA » et nom complet | articles de presse citant l'INSSPA ou portant sur la sécurité des aliments en Tunisie (saisies, intoxications, avis) ; une même dépêche reprise par plusieurs médias est regroupée (« aussi relayé par ») | **Collecte indirecte** : la fiche le dit et renvoie à l'article de presse. Aucun contournement du blocage. Collecte directe possible via un runner GitHub auto-hébergé en Tunisie (§14) |
 | **INNORPI** | `innorpi.tn/fr/officiel-de-la-normalisation` | parution de chaque *Officiel de la normalisation* (normes homologuées, enquêtes publiques) | contenu des bulletins (PDF) non analysé avant la phase 2 ; acquisition des normes à la charge de l'utilisateur (A3) |
 | **CETTEX** | `cettex.com.tn/fr/veille-reglementaire` (HTTP uniquement) | bulletins de veille réglementaire | **Dernier bulletin : 04-2021**. La source est déclarée « stale » ; une autre source textile est à trouver |
 
@@ -286,6 +287,7 @@ L'explication de NOSR reste discrète : infobulle au survol du logo, encart dans
 - [ ] Validation de vigueur du **corpus** (socle et historique Jortagri)
 - [ ] Conditions d'utilisation de **jort.tn** (archive tierce) ; faisabilité d'un connecteur **iort.tn** (site officiel au contenu chargé dynamiquement)
 - [ ] Source textile alternative à CETTEX (bulletins arrêtés en 2021)
+- [ ] **INSSPA en direct** : insspa.tn refuse les serveurs GitHub (hors Tunisie). Options : runner GitHub auto-hébergé en Tunisie (PC ou serveur SGS Tunis) pour la collecte INSSPA, ou demande d'accès / de flux à l'INSSPA. D'ici là : collecte indirecte par la presse (Bing / Google Actualités) — conditions d'usage de ces flux à confirmer
 - [ ] **Textes tunisiens** chimie / pesticides **textiles** à fournir par les consultants (avec URL officielle)
 - [ ] Liste des **sujets prioritaires** retenus hors origine Tunisie (`trend_themes`) et volume acceptable (aujourd'hui ~30 alertes / semaine)
 - [ ] Éditions en vigueur d'OEKO-TEX, ZDHC MRSL et GOTS

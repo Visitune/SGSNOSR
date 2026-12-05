@@ -660,7 +660,8 @@ export function AboutPanel() {
         normes NT, QHSE &amp; environnement, textile. Priorité aux <strong>rappels et alertes produit</strong>, aux{' '}
         <strong>nouveaux textes</strong> et aux <strong>mises à jour</strong> de textes (un texte qui modifie un texte
         du corpus de base est signalé). Sources : JORT (via l'archive jort.tn, PDF officiels de l'Imprimerie
-        Officielle — seul le texte arabe fait foi), Jortagri (ONAGRI), INSSPA, INNORPI, CETTEX.
+        Officielle — seul le texte arabe fait foi), Jortagri (ONAGRI), INSSPA (son site ne répondant pas à nos serveurs, ses actualités sont aussi suivies
+        indirectement par la presse tunisienne — fiches « INSSPA (via presse) »), INNORPI, CETTEX.
       </p>
       <p>
         <strong>Volet export (secondaire)</strong> — RASFF, Safety Gate, RappelConso et EUR-Lex, filtrés : seules les

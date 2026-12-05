@@ -16,7 +16,7 @@ obtenir auprès des sources officielles (A3). Service d'information non contract
 
 | Onglet | Contenu |
 |---|---|
-| **Veille** | Priorité aux **rappels / alertes produit**, **nouveaux textes** et **mises à jour** de textes (un texte qui modifie un texte du corpus est signalé). Sources : JORT (via jort.tn), Jortagri (ONAGRI), INSSPA, INNORPI (liste des normes NT de chaque bulletin), CETTEX ; international filtré : RASFF, Safety Gate, EUR-Lex, RappelConso, rappels mondiaux (Food Safety Horizon Scan) |
+| **Veille** | Priorité aux **rappels / alertes produit**, **nouveaux textes** et **mises à jour** de textes (un texte qui modifie un texte du corpus est signalé). Sources : JORT (via jort.tn), Jortagri (ONAGRI), INSSPA (+ collecte indirecte par la presse, son site bloquant les serveurs étrangers), INNORPI (liste des normes NT de chaque bulletin), CETTEX ; international filtré : RASFF, Safety Gate, EUR-Lex, RappelConso, rappels mondiaux (Food Safety Horizon Scan) |
 | **Actualités & études** | Actualités EFSA, ANSES, DGCCRF, presse spécialisée ; études récentes (Europe PMC : Tunisie, avis EFSA, chimie textile). Filtres : contaminants, pesticides, nouvelles réglementations UE, chimie textile, additifs |
 | **Corpus de base** | Textes de référence (TN + UE, vérifiés sur la source officielle) et référentiels privés textiles ; statut de vigueur validé par un consultant, exportable |
 

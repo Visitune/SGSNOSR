@@ -140,6 +140,12 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
       <dl>
         <dt>Aucun résultat : la veille est-elle en panne ?</dt>
         <dd>Pas forcément. Ouvrez <strong>Santé des sources</strong> : « à jour » = la source a été lue ce matin ; « plus mise à jour » = la source ne publie plus (ex. CETTEX depuis 2021) ; « échec » = la source n'a pas pu être lue. « Aucune alerte » ne signifie pas « panne ». Élargissez aussi la période ou la nature.</dd>
+        <dt>Que signifie « INSSPA (via presse) » ?</dt>
+        <dd>Le site de l'INSSPA n'accepte pas les connexions de nos serveurs de collecte (situés hors de Tunisie). NOSR
+          suit donc aussi ce que la <strong>presse tunisienne</strong> publie sur l'INSSPA (saisies, intoxications,
+          avis). Ces fiches sont <strong>indirectes</strong> : vérifiez l'information sur insspa.tn ou auprès de
+          l'INSSPA avant d'agir. Une même nouvelle reprise par plusieurs médias n'apparaît qu'une fois (« aussi
+          relayé par »).</dd>
         <dt>Pourquoi un texte du JORT n'apparaît-il pas ?</dt>
         <dd>Seuls les textes sur les sujets suivis sont retenus ; les nominations, concours, délégations, etc. sont écartés. Si un texte pertinent manque, signalez-le : les mots-clés seront complétés.</dd>
         <dt>La gravité me semble fausse.</dt>

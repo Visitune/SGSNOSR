@@ -61,6 +61,19 @@ SOURCES = [
         "default_themes": ["alim.securite_sanitaire"],
     },
     {
+        "name": "INSSPA (via presse)",
+        "kind": "rss",
+        "phase": 1,
+        "scope": "tn",
+        # Collecte INDIRECTE : insspa.tn ne répond pas depuis GitHub Actions (connexion refusée aux IP
+        # étrangères / cloud). Articles de presse citant l'INSSPA, via les flux RSS publics Bing et
+        # Google News (FR + AR). Aucun contournement du blocage. Voir sources/insspa_presse.py.
+        "candidates": ["https://www.bing.com/news/search?format=rss&q=INSSPA",
+                       "https://news.google.com/rss/search?q=INSSPA&hl=fr&gl=TN&ceid=TN:fr"],
+        "max_age_days": 30,
+        "default_themes": ["alim.securite_sanitaire"],
+    },
+    {
         "name": "CETTEX",
         "kind": "html",
         "phase": 1,

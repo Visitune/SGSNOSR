@@ -36,6 +36,7 @@ sys.path.insert(0, HERE)
 from config_sources import SOURCE_BY_NAME  # noqa: E402
 from sources.cettex import collect as collect_cettex  # noqa: E402
 from sources.eu_feeds import collect_eurlex, collect_insspa, collect_rasff, collect_safetygate  # noqa: E402
+from sources.insspa_presse import collect as collect_insspa_presse  # noqa: E402
 from sources.innorpi import collect as collect_innorpi  # noqa: E402
 from sources.jort import collect as collect_jort  # noqa: E402
 from sources.jortagri import collect as collect_jortagri  # noqa: E402
@@ -53,7 +54,7 @@ RETENTION_DAYS = 365
 
 # Ordre = priorité d'affichage dans les logs et la santé des sources : Tunisie d'abord
 COLLECTORS = [
-    collect_jort, collect_jortagri, collect_innorpi, collect_insspa, collect_cettex,  # Tunisie
+    collect_jort, collect_jortagri, collect_innorpi, collect_insspa, collect_insspa_presse, collect_cettex,  # Tunisie
     collect_rasff, collect_safetygate, collect_eurlex, collect_rappelconso,          # export (secondaire)
     collect_hs_recalls,                                                               # rappels mondiaux filtrés
     collect_hs_news, collect_tunisia, collect_efsa, collect_textile,                  # actualités & études
