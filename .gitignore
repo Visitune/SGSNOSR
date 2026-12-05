@@ -26,3 +26,4 @@ ingest/clean_demo.py
 
 .vercel
 .env*
+*.tsbuildinfo
