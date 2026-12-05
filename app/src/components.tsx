@@ -12,7 +12,8 @@ import {
 import {
   DEFAULT_FILTERS, DEFAULT_NEWS_FILTERS, NEWS_FOCUS, dateValue, filterNews, isNewSinceLastRun, type Filters, type NewsFilters,
 } from './lib'
-import { Icon, useOverlay } from './layout'
+import { Icon } from './icons'
+import { useOverlay } from './layout'
 
 // ---------- Bloc de marque + explication discrète de SHAMAR (PRD §9.2) ----------
 
@@ -28,36 +29,29 @@ export function Logo() {
 
 // ---------- Badges : couleur + icône + libellé (jamais la couleur seule) ----------
 
-const SEVERITY_ICON: Record<Severity, string> = { CRITICAL: '✕', HIGH: '▲', MEDIUM: '■', LOW: '○' }
-
 export function SeverityBadge({ severity, reason }: { severity: Severity; reason?: string }) {
   return (
     <span className={`badge badge-${severity.toLowerCase()}`} title={reason}>
-      <span aria-hidden="true" className="badge-icon">{SEVERITY_ICON[severity]}</span>
+      <Icon name={severity} size={14} />
       {SEVERITY_LABEL[severity]}
     </span>
   )
 }
 
-const NATURE_ICON: Record<Nature, string> = {
-  rappel: '⚠', nouveau_texte: '§', mise_a_jour: '↻', evenement: '!', information: 'i', actualite: '✎', etude: '⚗',
-}
-
 export function NatureBadge({ nature }: { nature: Nature }) {
   return (
     <span className={`nature nature-${nature}`}>
-      <span aria-hidden="true" className="nature-icon">{NATURE_ICON[nature]}</span>
+      <Icon name={nature} size={14} />
       {NATURE_LABEL[nature]}
     </span>
   )
 }
 
-const VIGUEUR_ICON: Record<Vigueur, string> = { en_vigueur: '✓', a_verifier: '?', abroge: '✕' }
-
 export function VigueurBadge({ vigueur }: { vigueur: Vigueur }) {
   return (
     <span className={`vigueur vigueur-${vigueur}`}>
-      <span aria-hidden="true">{VIGUEUR_ICON[vigueur]}</span> {VIGUEUR_LABEL[vigueur]}
+      <Icon name={vigueur === 'en_vigueur' ? 'applicable' : vigueur === 'abroge' ? 'close' : 'a_verifier'} size={14} />
+      {VIGUEUR_LABEL[vigueur]}
     </span>
   )
 }
@@ -99,7 +93,7 @@ export function HealthBadges({ health, expanded = false }: { health: SourceHealt
         h.collected !== undefined ? `${h.collected} collecté(s), ${h.retained ?? 0} retenu(s) sur les sujets suivis` : '',
       ].filter(Boolean).join(' — ')}
     >
-      <span aria-hidden="true">{h.status === 'ok' ? '●' : h.status === 'stale' ? '◐' : '✕'}</span>{' '}
+      <Icon name={h.status === 'ok' ? 'applicable' : h.status === 'stale' ? 'action' : 'close'} size={13} />{' '}
       {h.source} — {h.status === 'ok' ? 'ok' : h.status === 'stale' ? 'plus mise à jour' : 'échec'}
       {h.relais_de && !health.some((x) => x.source === h.relais_de) && <> (relais du site {h.relais_de})</>}
       {h.retained !== undefined && <> · {h.retained} retenu{h.retained > 1 ? 's' : ''}</>}
@@ -156,7 +150,7 @@ export function NatureShortcuts({ counts, value, onChange }: {
           aria-pressed={value === id}
           onClick={() => onChange(id)}
         >
-          {id && id !== 'prioritaire' && <span aria-hidden="true" className="nature-icon">{NATURE_ICON[id as Nature]}</span>}
+          {id && id !== 'prioritaire' && <span className="nature-icon"><Icon name={id} size={15} /></span>}
           {label} <span className="shortcut-count">{count(id)}</span>
         </button>
       ))}
@@ -313,6 +307,60 @@ export function FiltersBar({
 
 // ---------- Carte article + suivi de traitement (F5/F6) ----------
 
+/** En-tête de fiche : pictogramme de nature, nature, source et date ; élément de droite (gravité…). */
+function CardTop({ nature, source, date, isNew, scope, aside }: {
+  nature: Nature
+  source: string
+  date: string
+  isNew: boolean
+  scope?: 'tn' | 'export' | null
+  aside?: ReactNode
+}) {
+  const [y, m, d] = date.slice(0, 10).split('-')
+  return (
+    <header className="card-top">
+      <span className={`tile nature-${nature}`}><Icon name={nature} size={22} /></span>
+      <div className="card-id">
+        <span className="card-kind">
+          <span className={`kind kind-${nature}`}>{NATURE_LABEL[nature]}</span>
+          {isNew && <span className="new-pill">Nouveau</span>}
+        </span>
+        <span className="card-meta">
+          <span className="card-source">{source}</span>
+          <time dateTime={date}>{d ? `${d}/${m}/${y}` : date}</time>
+          {scope === 'export' && <span className="meta-scope"><Icon name="globe" size={13} /> International</span>}
+          {scope === 'tn' && <span className="scope-tn">Tunisie</span>}
+        </span>
+      </div>
+      {aside && <div className="card-aside">{aside}</div>}
+    </header>
+  )
+}
+
+/** Statut de traitement : pastille compacte ; la liste native (invisible, par-dessus) garde le sélecteur du téléphone. */
+function StatusPill({ value, onChange }: { value: TreatmentStatus; onChange: (s: TreatmentStatus) => void }) {
+  return (
+    <span className={`status-pill status-${value}`}>
+      <Icon name={value} size={15} />
+      <span aria-hidden="true">{STATUS_LABEL[value]}</span>
+      <Icon name="chevron" size={14} />
+      <select value={value} onChange={(e) => onChange(e.target.value as TreatmentStatus)} aria-label="Statut de traitement">
+        {(Object.keys(STATUS_LABEL) as TreatmentStatus[]).map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
+      </select>
+    </span>
+  )
+}
+
+function Themes({ ids, reasons, themes }: { ids: string[]; reasons?: string[]; themes: Map<string, ThemeDef> }) {
+  return (
+    <div className="card-themes">
+      <span className="line-icon" title="Sujets"><Icon name="sujet" size={15} /></span>
+      <span className="sr-only">Sujets : </span>
+      <ThemeChips ids={ids} reasons={reasons} themes={themes} />
+    </div>
+  )
+}
+
 export function ArticleCard({
   article, treatment, matched, isNew, themes, query, onTreatment, onOverride,
 }: {
@@ -326,28 +374,18 @@ export function ArticleCard({
   onOverride: (s: Severity) => void
 }) {
   const [expanded, setExpanded] = useState(false)
+  const [suivi, setSuivi] = useState(Boolean(treatment?.owner || treatment?.comment || treatment?.severity_override))
   const long = article.summary.length > 320
   const status = treatment?.status ?? 'nouveau'
   const severity = treatment?.severity_override ?? article.severity
   const now = () => new Date().toISOString()
   return (
     <article className={`card card-${status}`} lang={article.lang}>
-      <header className="card-head">
-        <SeverityBadge severity={severity} reason={treatment?.severity_override ? `Gravité corrigée manuellement (initiale : ${article.severity}) — ${article.severity_reason}` : article.severity_reason} />
-        <NatureBadge nature={article.nature} />
-        {isNew && <span className="new-pill">Nouveau</span>}
-        <span className="card-source">{article.source}</span>
-        {article.scope === 'export' && <span className="scope-export">International / export</span>}
-        <time dateTime={article.published_at}>{article.published_at.slice(0, 10)}</time>
-        <select
-          className={`status status-${status}`}
-          value={status}
-          onChange={(e) => onTreatment({ status: e.target.value as TreatmentStatus, updated_at: now() })}
-          aria-label="Statut de traitement"
-        >
-          {(Object.keys(STATUS_LABEL) as TreatmentStatus[]).map((s) => <option key={s} value={s}>{STATUS_LABEL[s]}</option>)}
-        </select>
-      </header>
+      <CardTop
+        nature={article.nature} source={article.source} date={article.published_at} isNew={isNew}
+        scope={article.scope === 'export' ? 'export' : null}
+        aside={<SeverityBadge severity={severity} reason={treatment?.severity_override ? `Gravité corrigée manuellement (initiale : ${article.severity}) — ${article.severity_reason}` : article.severity_reason} />}
+      />
 
       <h3 className="card-title" dir="auto">{article.title}</h3>
       <p className={`card-summary ${long && !expanded ? 'clamped' : ''}`} dir="auto">{article.summary}</p>
@@ -360,32 +398,43 @@ export function ArticleCard({
 
       {article.corpus_refs?.length > 0 && (
         <p className="card-corpus-update">
-          <strong>Modifie ou cite un texte du corpus de base :</strong> {article.corpus_refs.join(' ; ')}
-          {' '}— vérifier la version consolidée et le statut de vigueur dans l'onglet Corpus.
+          <Icon name="mise_a_jour" size={16} />
+          <span>
+            <strong>Modifie ou cite un texte du corpus de base :</strong> {article.corpus_refs.join(' ; ')}
+            {' '}— vérifier la version consolidée et le statut de vigueur dans le Corpus.
+          </span>
         </p>
       )}
-      <p className="card-themes"><strong>Sujets :</strong> <ThemeChips ids={article.themes} reasons={article.theme_reasons} themes={themes} /></p>
+      <Themes ids={article.themes} reasons={article.theme_reasons} themes={themes} />
       <p className="card-reason">
-        <strong>Gravité :</strong> {article.severity_reason}
-        {treatment?.severity_override && <> — <em>corrigée manuellement</em></>}
+        <span className="line-icon" title="Motif de la gravité"><Icon name="balance" size={15} /></span>
+        <span>
+          <span className="sr-only">Gravité : </span>{article.severity_reason}
+          {treatment?.severity_override && <> — <em>corrigée manuellement</em></>}
+        </span>
       </p>
       {matched.length > 0 && (
         <p className="card-matched">Pertinence pour le profil : {matched.slice(0, 6).map((m) => <mark key={m}>{m}</mark>)}</p>
       )}
+      {(article.source === 'JORT' || article.source.startsWith('JORTAGRI')) && (
+        <p className="card-note">Seul le texte arabe du JORT fait foi.</p>
+      )}
+      {(article.refs?.length ?? 0) > 0 && <p className="card-ref">{article.refs!.join(' · ')}</p>}
 
       <footer className="card-foot">
-        <a className="link-official" href={article.url} target="_blank" rel="noreferrer">Source →</a>
-        <span className="hint">
-          {article.source === 'JORT' || article.source.startsWith('JORTAGRI')
-            ? 'Seul le texte arabe du JORT fait foi. '
-            : ''}
-          L'obtention du texte intégral reste à votre charge (A3).
-        </span>
-        <span className="card-ref">{article.refs?.join(' · ')}</span>
+        <a className="link-official" href={article.url} target="_blank" rel="noreferrer"
+          title="L'obtention du texte intégral reste à votre charge (A3)">
+          Voir la source <Icon name="externe" size={16} />
+        </a>
+        <button type="button" className={`foot-btn ${suivi ? 'on' : ''}`} aria-expanded={suivi} onClick={() => setSuivi(!suivi)}
+          title="Responsable, commentaire, correction de gravité">
+          <Icon name="suivi" size={16} /> <span className="foot-btn-txt">Suivi</span>
+          {(treatment?.owner || treatment?.comment) && <span className="dot" aria-label="renseigné" />}
+        </button>
+        <StatusPill value={status} onChange={(st) => onTreatment({ status: st, updated_at: now() })} />
       </footer>
 
-      <details className="card-suivi" open={Boolean(treatment?.owner || treatment?.comment || treatment?.severity_override)}>
-        <summary>Suivi : responsable, commentaire, correction de gravité</summary>
+      {suivi && (
       <div className="card-treatment">
         <label>
           Responsable
@@ -404,7 +453,7 @@ export function ArticleCard({
           </select>
         </label>
       </div>
-      </details>
+      )}
     </article>
   )
 }
@@ -515,18 +564,16 @@ export function NewsPanel({ articles, generatedAt, themes }: {
       {list.length === 0 && <p className="empty">Rien pour ces filtres. Élargissez la période ou le thème.</p>}
       {list.map((a) => (
         <article key={a.id} className={`card news-card news-${a.nature}`} lang={a.lang}>
-          <header className="card-head">
-            <NatureBadge nature={a.nature} />
-            {isNewSinceLastRun(a, generatedAt) && <span className="new-pill">Nouveau</span>}
-            <span className="card-source">{a.source}</span>
-            {(a.scope === 'tn' || a.themes.includes('exp.alertes_origine_tn')) && <span className="scope-tn">Tunisie</span>}
-            <time dateTime={a.published_at}>{a.published_at.slice(0, 10)}</time>
-          </header>
-          <h3 className="card-title" dir="auto">
-            <a href={a.url} target="_blank" rel="noreferrer">{a.title}</a>
-          </h3>
+          <CardTop nature={a.nature} source={a.source} date={a.published_at} isNew={isNewSinceLastRun(a, generatedAt)}
+            scope={a.scope === 'tn' || a.themes.includes('exp.alertes_origine_tn') ? 'tn' : null} />
+          <h3 className="card-title" dir="auto">{a.title}</h3>
           <p className="card-summary" dir="auto">{a.summary}</p>
-          <p className="card-themes"><ThemeChips ids={a.themes} reasons={a.theme_reasons} themes={themes} /></p>
+          <Themes ids={a.themes} reasons={a.theme_reasons} themes={themes} />
+          <footer className="card-foot">
+            <a className="link-official" href={a.url} target="_blank" rel="noreferrer">
+              {a.nature === 'etude' ? "Lire l'étude" : "Lire l'article"} <Icon name="externe" size={16} />
+            </a>
+          </footer>
         </article>
       ))}
     </section>
@@ -664,10 +711,12 @@ function CorpusCard({ entry, themes, validation, onValidate }: {
       </header>
       <h3 className="card-title"><span className="corpus-ref">{entry.ref}</span></h3>
       <p className="card-summary" dir="auto">{entry.title}</p>
-      <p className="card-themes"><strong>Sujets :</strong> <ThemeChips ids={entry.themes} reasons={entry.theme_reasons} themes={themes} /></p>
+      <Themes ids={entry.themes} reasons={entry.theme_reasons} themes={themes} />
       {entry.note && <p className="card-reason">{entry.note}</p>}
       <footer className="card-foot">
-        <a className="link-official" href={entry.url} target="_blank" rel="noreferrer">Texte officiel →</a>
+        <a className="link-official" href={entry.url} target="_blank" rel="noreferrer">
+          Texte officiel <Icon name="externe" size={16} />
+        </a>
         <span className="hint">
           {entry.verifie_par ? `Statut indiqué le ${entry.verifie_le} (${entry.verifie_par}). ` : ''}
           Vérifiez la version consolidée avant tout usage.

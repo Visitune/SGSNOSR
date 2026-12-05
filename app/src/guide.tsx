@@ -29,7 +29,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
         <li>Le <strong>menu</strong> est à gauche sur ordinateur ; sur téléphone, touchez <strong>☰</strong> en haut à gauche. Ouvrez <button className="link-btn" onClick={() => onGo('veille')}>Veille</button>. Par défaut, il montre les éléments <strong>prioritaires</strong> des <strong>90 derniers jours</strong> : rappels / alertes, nouveaux textes, mises à jour.</li>
         <li>Touchez un <strong>raccourci</strong> (« Rappels / alertes », « Nouveaux textes »…) pour n'afficher qu'une catégorie. Le chiffre indique combien d'éléments correspondent.</li>
         <li>Tapez un mot dans la <strong>recherche</strong> : produit, danger, numéro de texte ou de norme (« aflatoxine », « 2019-25 », « NT 14 »), en français ou en arabe.</li>
-        <li>Ouvrez la <strong>Source →</strong> pour lire le texte officiel. Pour le JORT, seul le texte arabe fait foi.</li>
+        <li>Ouvrez la <strong>Voir la source</strong> pour lire le texte officiel. Pour le JORT, seul le texte arabe fait foi.</li>
         <li>Notez votre analyse dans <strong>Suivi</strong> (statut, responsable, commentaire), puis <strong>exportez</strong> le suivi comme preuve d'audit (menu → <em>Exporter le suivi</em>).</li>
       </ol>
       <p className="guide-note">
@@ -40,12 +40,12 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
       <h3 id="g-fiche">Lire une fiche</h3>
       <div className="guide-grid">
         <div className="guide-card">
-          <strong>Gravité</strong> (couleur + icône + libellé)
-          <p>✕ Critique · ▲ Élevée · ■ Moyenne · ○ Information. Le <strong>motif</strong> de la gravité est toujours affiché (« Gravité : … détecté : … »). Vous pouvez la corriger dans <em>Suivi</em>.</p>
+          <strong>Gravité</strong> (pastille en haut à droite de la fiche)
+          <p>Critique · Élevée · Moyenne · Information, avec une icône et une couleur. Le <strong>motif</strong> de la gravité est toujours affiché (« Gravité : … détecté : … »). Vous pouvez la corriger dans <em>Suivi</em>.</p>
         </div>
         <div className="guide-card">
           <strong>Nature</strong>
-          <p>⚠ Rappel / alerte produit · § Nouveau texte · ↻ Mise à jour d'un texte · ! Événement (saisies, intoxications) · i Information.</p>
+          <p>Le pictogramme en haut à gauche : rappel / alerte produit, nouveau texte, mise à jour d'un texte, événement (saisies, intoxications), information.</p>
         </div>
         <div className="guide-card">
           <strong>Mise à jour d'un texte du corpus</strong>
@@ -82,8 +82,8 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
 
       <h3 id="g-suivi">Suivi de traitement et preuve d'audit</h3>
       <ul>
-        <li><strong>Statut</strong> (en haut à droite de chaque fiche) : Nouveau, Lu, Applicable, Non applicable, Action en cours.</li>
-        <li><strong>Suivi</strong> (en bas de fiche) : responsable, commentaire (« applicable au site X, mise à jour du plan HACCP »), correction de gravité.</li>
+        <li><strong>Statut</strong> (pastille en bas à droite de chaque fiche) : Nouveau, Lu, Applicable, Non applicable, Action en cours.</li>
+        <li><strong>Suivi</strong> (bouton au crayon, en bas de fiche) : responsable, commentaire (« applicable au site X, mise à jour du plan HACCP »), correction de gravité.</li>
         <li><strong>Exporter le suivi</strong> (menu, ou page <em>Profil &amp; export</em>) produit un fichier JSON daté (texte, source, gravité, statut, commentaire, dates) à joindre à votre dossier de veille pour l'audit (IFS, BRCGS, FSSC, ISO).</li>
       </ul>
       <p className="guide-note">
