@@ -1,4 +1,4 @@
-/* SGS NOSR — charte SGS : orange #FF6600, gris #999999, fond blanc.
+/* SGS SHAMAR — charte SGS : orange #FF6600, gris #999999, fond blanc.
    Accessibilité WCAG AA : jamais de texte blanc sur #FF6600 (contraste ~3:1).
    Gravité = couleur + icône + libellé (libellé toujours présent dans le DOM). */
 
@@ -27,7 +27,7 @@ body {
 }
 
 .logo-sgs { font-weight: 800; color: var(--sgs-grey); letter-spacing: 1px; }
-.logo-nosr { font-weight: 800; color: var(--sgs-orange); letter-spacing: 3px; }
+.logo-name { font-weight: 800; color: var(--sgs-orange); letter-spacing: 3px; }
 .pill {
   background: var(--sgs-ink); color: #fff; border-radius: 10px;
   font-size: 11px; padding: 1px 7px; margin-left: 6px;
@@ -150,7 +150,7 @@ input:focus, select:focus { outline: 2px solid var(--sgs-orange); outline-offset
   margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line);
   font-size: 12.5px; color: #555;
 }
-.foot-nosr { font-weight: 700; color: var(--sgs-ink); }
+.foot-name { font-weight: 700; color: var(--sgs-ink); }
 
 .empty { color: #666; font-style: italic; }
 

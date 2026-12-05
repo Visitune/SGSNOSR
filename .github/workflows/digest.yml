@@ -1,4 +1,4 @@
-# Collecte quotidienne SGS NOSR — PRD v0.3 §7 (ingestion 100 % côté CI).
+# Collecte quotidienne SGS SHAMAR — PRD v0.3 §7 (ingestion 100 % côté CI).
 # Veille Tunisie par sujets (digest.json) + corpus de réglementation de base (corpus.json).
 # Aucun profil client ni secret dans le dépôt (PRD §7). Chaque commit du digest redéclenche le déploiement Vercel.
 name: digest
@@ -43,8 +43,8 @@ jobs:
 
       - name: Commit du digest
         run: |
-          git config user.name "sgs-nosr-bot"
-          git config user.email "sgs-nosr@users.noreply.github.com"
+          git config user.name "sgs-shamar-bot"
+          git config user.email "sgs-shamar@users.noreply.github.com"
           git add -f app/public/data/digest.json app/public/data/corpus.json
           git diff --cached --quiet || git commit -m "digest: mise à jour quotidienne (veille + corpus)"
           git push

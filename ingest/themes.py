@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Taxonomie des SUJETS de veille SGS NOSR — source unique (PRD v0.3 §5.0).
+"""Taxonomie des SUJETS de veille SGS SHAMAR — source unique (PRD v0.3 §5.0).
 
 L'unité de veille est le sujet, pas la source : chaque article est tagué
 par un ou plusieurs sujets tunisiens ; le motif déclencheur est conservé

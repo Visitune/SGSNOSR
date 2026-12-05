@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """INNORPI — « Officiel de la normalisation » (PRD v0.3 §5.1, principe A3).
 
-NOSR SIGNALE la parution de chaque bulletin et en LISTE le contenu : pour chaque
+SHAMAR SIGNALE la parution de chaque bulletin et en LISTE le contenu : pour chaque
 norme NT, numéro, intitulé français, norme d'origine (ISO, CEI, EN…), norme
 remplacée et commission technique, extraits du PDF officiel. Aucune norme n'est
 fournie : l'acquisition des normes NT reste à la charge de l'utilisateur (A3).

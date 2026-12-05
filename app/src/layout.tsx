@@ -74,8 +74,8 @@ export function Sidebar({
       <div className={`scrim ${open ? 'show' : ''}`} onClick={onClose} aria-hidden="true" />
       <aside className={`sidebar ${open ? 'open' : ''}`} aria-label="Menu principal">
         <div className="side-head">
-          <div className="side-logo" title="NOSR — du punique N-Ṣ-R : « veiller, garder » (Carthage)">
-            <span className="logo-sgs">SGS</span> <span className="logo-nosr">NOSR</span>
+          <div className="side-logo" title="SHAMAR — du phénicien-punique šmr (𐤔𐤌𐤓) : « garder, protéger » (cf. le nom šmrbʿl)">
+            <span className="logo-sgs">SGS</span> <span className="logo-name">SHAMAR</span>
             <span className="side-tag">Veille réglementaire Tunisie</span>
           </div>
           <button className="icon-btn side-close" onClick={onClose} aria-label="Fermer le menu"><Icon name="close" /></button>
@@ -117,7 +117,7 @@ export function AppBar({ title, onMenu, action }: { title: string; onMenu: () =>
     <header className="appbar">
       <button className="icon-btn" onClick={onMenu} aria-label="Ouvrir le menu"><Icon name="menu" size={24} /></button>
       <div className="appbar-title">
-        <span className="appbar-brand"><span className="logo-sgs">SGS</span> <span className="logo-nosr">NOSR</span></span>
+        <span className="appbar-brand"><span className="logo-sgs">SGS</span> <span className="logo-name">SHAMAR</span></span>
         <span className="appbar-page">{title}</span>
       </div>
       {action}

@@ -1,4 +1,4 @@
-// SGS NOSR — écran principal : veille Tunisie (nouveautés) + corpus de base + à propos.
+// SGS SHAMAR — écran principal : veille Tunisie (nouveautés) + corpus de base + à propos.
 // Règle architecture : aucune source appelée depuis le navigateur (PRD §7 F1) ;
 // l'app lit seulement data/digest.json et data/corpus.json produits par la CI.
 import { useCallback, useEffect, useMemo, useState } from 'react'
@@ -296,9 +296,9 @@ export default function App() {
         </main>
 
         <footer className="foot">
-          <p className="foot-nosr">NOSR — « Celui qui veille » (punique N-Ṣ-R, Carthage)</p>
+          <p className="foot-name">SHAMAR — « celui qui garde » (phénicien-punique šmr, « garder, protéger »)</p>
           <p>
-            SGS NOSR est une aide à la veille réglementaire : il signale l'existence des textes et vous oriente
+            SGS SHAMAR est une aide à la veille réglementaire : il signale l'existence des textes et vous oriente
             vers les sources officielles (JORT, INSSPA, INNORPI, Jortagri…). Il ne garantit ni l'exhaustivité des sources,
             ni la mise à jour immédiate de tous les textes. L'obtention des textes intégraux reste à votre charge auprès
             des organismes compétents ; pour le JORT, seul le texte arabe fait foi. Service d'information non contractuel.

@@ -1,7 +1,7 @@
-# SGS NOSR — Veille réglementaire Tunisie
+# SGS SHAMAR — Veille réglementaire Tunisie
 
-> **« NOSR »** — du punique **N-Ṣ-R** (𐤑 = tsadé) : *veiller, garder*.
-> Formule gravée à Carthage : *« Smr wnsr »* = « ait veillé et gardé » (RES 19–20).
+> **« SHAMAR »** — du verbe phénicien et punique **šmr** (𐤔𐤌𐤓) : *garder, protéger*
+> (attesté notamment dans les noms *šmrbʿl*, *bʿlšmr*).
 
 Veille réglementaire **tunisienne par sujets** — sécurité sanitaire des aliments, normes NT (INNORPI), QHSE &
 environnement, textile — avec un volet international secondaire, un onglet *Actualités & études* et un
@@ -10,7 +10,7 @@ environnement, textile — avec un volet international secondaire, un onglet *Ac
 **Aide à la veille — avertir et orienter (A1). Non garantie d'exhaustivité (A2). Les textes intégraux restent à
 obtenir auprès des sources officielles (A3). Service d'information non contractuel (A4).**
 
-📖 PRD : [`PRD-SGS-NOSR.md`](PRD-SGS-NOSR.md) (v0.3)
+📖 PRD : [`PRD-SGS-SHAMAR.md`](PRD-SGS-SHAMAR.md) (v0.3)
 
 ## Ce que fait l'outil
 
@@ -23,7 +23,7 @@ obtenir auprès des sources officielles (A3). Service d'information non contract
 ## Structure
 
 ```
-├── PRD-SGS-NOSR.md
+├── PRD-SGS-SHAMAR.md
 ├── vercel.json                 ← build de l'app (dossier app/) pour Vercel
 ├── app/                        ← React + Vite + TS, 100 % statique (aucun appel aux sources depuis le navigateur)
 │   └── public/data/            ← digest.json + corpus.json, générés par la CI
@@ -65,6 +65,6 @@ le suivi de traitement et les validations du corpus restent dans le navigateur (
 
 ## À valider avant diffusion (PRD §14)
 
-Accord du groupe SGS (nom, logo, couleurs) · relecture juriste (A4) · épigraphiste (« Smr wnsr ») · CGU RASFF ·
+Accord du groupe SGS (nom, logo, couleurs) · relecture juriste (A4) · épigraphiste (étymologie *šmr*) · CGU RASFF ·
 conditions de jort.tn · réutilisation des données Food Safety Horizon Scan · textes tunisiens textiles à fournir par
 les consultants.

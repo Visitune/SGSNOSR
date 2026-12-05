@@ -14,7 +14,7 @@ from themes import fold, mentions_tunisia
 SOURCE_NAME = "Safety Gate"
 LIST_URL = "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/list/xml/en"
 
-# Niveau Safety Gate → gravité NOSR (non-alimentaire : plafond HIGH)
+# Niveau Safety Gate → gravité SHAMAR (non-alimentaire : plafond HIGH)
 LEVEL_MAP = {
     "serious risk": ("HIGH", "Niveau Safety Gate : risque sérieux"),
     "alert": ("MEDIUM", "Niveau Safety Gate : alerte"),

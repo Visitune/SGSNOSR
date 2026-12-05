@@ -1,13 +1,13 @@
-# PRD — SGS NOSR — Veille réglementaire tunisienne par sujets
+# PRD — SGS SHAMAR — Veille réglementaire tunisienne par sujets
 
 | | |
 |---|---|
 | **Version** | **0.3** — Déc. 2026 (recentrage Tunisie par sujets + corpus de base) |
 | **Statut** | MVP codé : ingestion + app ; points du §14 à valider avant diffusion |
 | **Porteur** | SGS Tunisie |
-| **Nom du produit** | **SGS NOSR** |
-| **Étymologie** | Racine punique **N-Ṣ-R** (𐤍𐤑𐤓, 𐤑 = tsadé) : « veiller, garder », attestée à Carthage : *« Smr wnsr »* = « ait veillé et gardé » (RES 19–20 ; *Phoenician-Punic Dictionary*, Krahmalkov 2000, s.v. SMR II / NSR). **Formule et références à faire valider par un épigraphiste avant publication.** |
-| **Vocalisation** | *No-sir* |
+| **Nom du produit** | **SGS SHAMAR** |
+| **Étymologie** | Verbe phénicien et punique **šmr** (𐤔𐤌𐤓) : « garder, protéger », bien attesté dans l'onomastique, notamment avec *bʿl* : *šmrbʿl*, *bʿlšmr*. (Le nom précédent, SHAMAR, reposait sur une racine *nṣr* non retenue : c'est *šmr* qui est attesté pour « garder ».) **À faire valider par un épigraphiste avant publication.** |
+| **Vocalisation** | *Cha-mar* |
 | **Inspiration** | architecture de [Visitune/VISIwatch](https://github.com/Visitune/VISIwatch). **Licence à vérifier avant toute réutilisation de code.** Le code actuel est une réécriture. |
 
 ### Historique
@@ -28,7 +28,7 @@ SGS Tunisie accompagne des entreprises tunisiennes (agroalimentaire, textile, in
 - QHSE et environnement ;
 - textile.
 
-**SGS NOSR** répond à deux besoins :
+**SGS SHAMAR** répond à deux besoins :
 
 1. **Veille (priorité n° 1).** Signaler rapidement, avec un lien vers la source officielle, sur les sujets suivis :
    - les **rappels et alertes produit** (RappelConso, RASFF, Safety Gate) ;
@@ -44,11 +44,11 @@ C'est une **aide à la veille** qui avertit et oriente. Ce n'est ni un service d
 
 Bandeau d'accueil, page « À propos » et pied de page :
 
-> **A1 — Avertir et orienter.** NOSR signale l'existence d'un texte ou d'un événement et fournit le lien vers la source officielle.
+> **A1 — Avertir et orienter.** SHAMAR signale l'existence d'un texte ou d'un événement et fournit le lien vers la source officielle.
 
-> **A2 — Non-garantie d'exhaustivité.** La couverture des sources n'est ni exhaustive ni en temps réel. NOSR complète la vérification réglementaire de l'utilisateur, sans la remplacer.
+> **A2 — Non-garantie d'exhaustivité.** La couverture des sources n'est ni exhaustive ni en temps réel. SHAMAR complète la vérification réglementaire de l'utilisateur, sans la remplacer.
 
-> **A3 — L'utilisateur obtient ses textes lui-même.** Pas de textes intégraux ni de normes payantes. Pour les normes NT, NOSR signale la parution de l'*Officiel de la normalisation* et renvoie à l'INNORPI.
+> **A3 — L'utilisateur obtient ses textes lui-même.** Pas de textes intégraux ni de normes payantes. Pour les normes NT, SHAMAR signale la parution de l'*Officiel de la normalisation* et renvoie à l'INNORPI.
 
 > **A4 — Service d'information non contractuel.** **À faire relire par un juriste** : un disclaimer n'annule pas toute responsabilité.
 
@@ -216,12 +216,12 @@ Mesure du 2026-12-05 : 28 actualités retenues sur 635, 6 études Tunisie, 41 av
 ## 9. Identité produit
 
 ```
-SGS NOSR
+SGS SHAMAR
 Veille réglementaire Tunisie — Aliments · Normes NT · QHSE · Textile
-« Celui qui veille » — 𐤍𐤑𐤓
+« Celui qui garde » — 𐤔𐤌𐤓
 ```
 
-L'explication de NOSR reste discrète : infobulle au survol du logo, encart dans « À propos », ligne de pied de page.
+L'explication de SHAMAR reste discrète : infobulle au survol du logo, encart dans « À propos », ligne de pied de page.
 
 ## 10. Données personnelles et conformité
 
@@ -294,7 +294,7 @@ L'explication de NOSR reste discrète : infobulle au survol du logo, encart dans
 - [ ] Conditions de réutilisation des données **Food Safety Horizon Scan** (dépôt sans licence déclarée) — accord de l'auteur
 - [ ] Usage raisonnable de l'API **Europe PMC** (quelques requêtes par jour) et pertinence des requêtes d'études (revue par un consultant)
 - [ ] CGU du flux RASFF
-- [ ] Épigraphiste : formule « Smr wnsr » et références (RES 19–20)
+- [ ] Épigraphiste : étymologie *šmr* « garder, protéger » et exemples onomastiques (*šmrbʿl*, *bʿlšmr*)
 - [ ] Accord du groupe SGS (nom, logo, couleurs) ; relecture par un juriste de A4 et des mentions légales
 - [ ] Conditions d'hébergement (usage commercial)
 - [ ] Licence VISIwatch (ou maintien de la réécriture)

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Client HTTP partagé par tous les connecteurs SGS NOSR.
+"""Client HTTP partagé par tous les connecteurs SGS SHAMAR.
 
 - User-Agent et timeout communs (politesse réseau, PRD §7).
 - Vérification TLS TOUJOURS active. Certains sites publics tunisiens

@@ -1,5 +1,5 @@
 {
-  "_note": "Copiez, renommez (jamais dans un dépôt public : liste de clients = donnée confidentielle), adaptez, puis importez le fichier dans NOSR. 'sujets' = ids de sujets (onglet À propos / ingest/themes.py) ; liste vide = tous les sujets. 'inclure_export' = afficher le volet secondaire UE (alertes mentionnant la Tunisie, watchlist UE). 'sources_include' vide = toutes les sources. 'seuil_gravite' = gravité minimale affichée.",
+  "_note": "Copiez, renommez (jamais dans un dépôt public : liste de clients = donnée confidentielle), adaptez, puis importez le fichier dans SHAMAR. 'sujets' = ids de sujets (onglet À propos / ingest/themes.py) ; liste vide = tous les sujets. 'inclure_export' = afficher le volet secondaire UE (alertes mentionnant la Tunisie, watchlist UE). 'sources_include' vide = toutes les sources. 'seuil_gravite' = gravité minimale affichée.",
   "client": "Exemple — conserverie de tomate exportatrice (à renommer)",
   "sujets": [
     "alim.securite_sanitaire",

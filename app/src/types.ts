@@ -1,4 +1,4 @@
-// Modèle de données — SGS NOSR v0.3 : veille réglementaire TUNISIENNE par sujets
+// Modèle de données — SGS SHAMAR v0.3 : veille réglementaire TUNISIENNE par sujets
 // + corpus de réglementation de base (PRD v0.3 §4, §5.4).
 
 export type Severity = 'CRITICAL' | 'HIGH' | 'MEDIUM' | 'LOW'

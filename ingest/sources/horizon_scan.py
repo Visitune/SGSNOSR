@@ -20,7 +20,7 @@ NEWS_SOURCE = "Horizon Scan — actualités"
 RECALLS_SOURCE = "Horizon Scan — rappels mondiaux"
 RECALL_DAYS = 90
 FR_SOURCES = {"ANSES", "DGCCRF"}
-DIRECT_SOURCES = ("rasff", "rappelconso")  # déjà collectées par NOSR
+DIRECT_SOURCES = ("rasff", "rappelconso")  # déjà collectées par SHAMAR
 
 
 def collect_news() -> dict:

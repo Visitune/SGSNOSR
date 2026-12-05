@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Catalogue des sources SGS NOSR (PRD v0.3 §5).
+"""Catalogue des sources SGS SHAMAR (PRD v0.3 §5).
 
 Recentrage : veille réglementaire TUNISIENNE par sujets. Les sources UE
 restent en volet SECONDAIRE (scope « export ») et ne passent le filtre de
@@ -212,4 +212,4 @@ SOURCE_BY_NAME = {s["name"]: s for s in SOURCES}
 # Politesse réseau (PRD §7) : quelques requêtes par source et par jour, timeout 30 s.
 # ATTENTION : les en-têtes HTTP doivent être ASCII/latin-1 — pas de tiret long ni d'accents.
 TIMEOUT = 30
-USER_AGENT = "SGS-NOSR-veille/0.3 (veille reglementaire Tunisie - collecte quotidienne, robots.txt respecte)"
+USER_AGENT = "SGS-SHAMAR-veille/0.3 (veille reglementaire Tunisie - collecte quotidienne, robots.txt respecte)"

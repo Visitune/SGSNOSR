@@ -1,4 +1,4 @@
-// Logique métier SGS NOSR v0.3 : pertinence par SUJET, filtres, persistance (PRD §4)
+// Logique métier SGS SHAMAR v0.3 : pertinence par SUJET, filtres, persistance (PRD §4)
 // Aucune règle de classement ici : sujets et gravité sont calculés à l'ingestion (ingest/).
 import type {
   Article, Corpus, CorpusEntry, CorpusValidations, Profile, Severity, ThemeDef, Treatment, Treatments,
@@ -187,6 +187,7 @@ export function sortArticles(articles: Article[], treatments: Treatments): Artic
 
 // ---------- Persistance locale ----------
 
+// Clés conservées depuis l'ancien nom (NOSR) : ne pas renommer, sinon le suivi déjà saisi serait perdu
 const TREATMENTS_KEY = 'sgs-nosr:treatments'
 const CORPUS_KEY = 'sgs-nosr:corpus-validations'
 
@@ -215,7 +216,7 @@ function download(name: string, data: unknown): void {
 
 /** Export pour preuve d'audit (JSON) — F5 */
 export function exportTreatments(t: Treatments, articles: Article[], themes: Map<string, ThemeDef>): void {
-  download('sgs-nosr-traitement', articles.map((a) => ({
+  download('sgs-shamar-traitement', articles.map((a) => ({
     id: a.id,
     titre: a.title,
     source: a.source,
@@ -238,7 +239,7 @@ export function exportTreatments(t: Treatments, articles: Article[], themes: Map
 
 /** Export du corpus avec les validations du consultant (vigueur confirmée / abrogée) */
 export function exportCorpus(corpus: Corpus, v: CorpusValidations, themes: Map<string, ThemeDef>): void {
-  download('sgs-nosr-corpus', corpus.entries.map((e: CorpusEntry) => ({
+  download('sgs-shamar-corpus', corpus.entries.map((e: CorpusEntry) => ({
     reference: e.ref,
     titre: e.title,
     date: e.date,

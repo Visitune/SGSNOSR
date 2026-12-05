@@ -1,4 +1,4 @@
-// Composants SGS NOSR v0.3 — charte SGS (orange #FF6600, gris #999999, blanc)
+// Composants SGS SHAMAR v0.3 — charte SGS (orange #FF6600, gris #999999, blanc)
 // Accessibilité : texte foncé sur orange (jamais blanc sur #FF6600) ; gravité, nature et vigueur =
 // couleur + icône + libellé. Titres arabes : dir="auto" (RTL automatique).
 import { useCallback, useEffect, useMemo, useState, type ChangeEvent, type ReactNode } from 'react'
@@ -14,13 +14,13 @@ import {
 } from './lib'
 import { Icon, useOverlay } from './layout'
 
-// ---------- Bloc de marque + explication discrète de NOSR (PRD §9.2) ----------
+// ---------- Bloc de marque + explication discrète de SHAMAR (PRD §9.2) ----------
 
 export function Logo() {
   return (
-    <div className="logo" title="NOSR — du punique N-Ṣ-R (𐤍𐤑𐤓) : « veiller, garder » ; formule gravée à Carthage : « Smr wnsr » = « ait veillé et gardé » (RES 19–20)">
+    <div className="logo" title="SHAMAR — du phénicien-punique šmr (𐤔𐤌𐤓) : « garder, protéger » (cf. le nom šmrbʿl)">
       <span className="logo-sgs">SGS</span>
-      <span className="logo-nosr">NOSR</span>
+      <span className="logo-name">SHAMAR</span>
       <span className="logo-tag">Veille réglementaire Tunisie — Aliments · Normes NT · QHSE · Textile</span>
     </div>
   )
@@ -695,22 +695,22 @@ function CorpusCard({ entry, themes, validation, onValidate }: {
 export function AboutPanel() {
   return (
     <section className="about">
-      <h2>À propos de SGS NOSR</h2>
+      <h2>À propos de SGS SHAMAR</h2>
 
       <div className="about-name">
         <p className="about-etymo">
-          <strong>NOSR</strong> — du punique <strong>N-Ṣ-R</strong> (𐤑 = tsadé)&nbsp;: « veiller, garder ».
-          Formule gravée sur les stèles de Carthage&nbsp;: <em>« Smr wnsr »</em> = « ait veillé et gardé »
-          <span className="ref"> (RES 19–20 — <em>Phoenician-Punic Dictionary</em>, Krahmalkov 2000, s.v. SMR II / NSR ; formule à faire valider par un épigraphiste)</span>.
+          <strong>SHAMAR</strong> — du verbe phénicien et punique <strong>šmr</strong> (𐤔𐤌𐤓)&nbsp;: « garder, protéger ».
+          Bien attesté dans l'onomastique, notamment avec <em>bʿl</em>&nbsp;: <em>šmrbʿl</em>, <em>bʿlšmr</em>
+          <span className="ref"> (à faire valider par un épigraphiste)</span>.
         </p>
-        <p className="about-pron">Prononciation&nbsp;: <em>No-sir</em></p>
+        <p className="about-pron">Prononciation&nbsp;: <em>Cha-mar</em></p>
       </div>
 
       <h3>Ce que fait — et ne fait pas — cet outil</h3>
       <div className="principles">
-        <div className="principle"><strong>A1 — Avertir et orienter.</strong> NOSR signale l'existence d'un texte ou d'un événement et fournit le lien vers la source officielle.</div>
-        <div className="principle"><strong>A2 — Non-garantie d'exhaustivité.</strong> La couverture des sources n'est ni exhaustive ni en temps réel. NOSR est une <strong>aide à la veille</strong> : elle complète, mais ne remplace pas, votre vérification réglementaire.</div>
-        <div className="principle"><strong>A3 — Vous obtenez vos textes vous-même.</strong> L'outil ne fournit pas les textes intégraux ni les normes payantes. Pour les normes tunisiennes (NT), NOSR signale la parution de l'Officiel de la normalisation et renvoie à l'INNORPI ; l'acquisition reste à votre charge.</div>
+        <div className="principle"><strong>A1 — Avertir et orienter.</strong> SHAMAR signale l'existence d'un texte ou d'un événement et fournit le lien vers la source officielle.</div>
+        <div className="principle"><strong>A2 — Non-garantie d'exhaustivité.</strong> La couverture des sources n'est ni exhaustive ni en temps réel. SHAMAR est une <strong>aide à la veille</strong> : elle complète, mais ne remplace pas, votre vérification réglementaire.</div>
+        <div className="principle"><strong>A3 — Vous obtenez vos textes vous-même.</strong> L'outil ne fournit pas les textes intégraux ni les normes payantes. Pour les normes tunisiennes (NT), SHAMAR signale la parution de l'Officiel de la normalisation et renvoie à l'INNORPI ; l'acquisition reste à votre charge.</div>
         <div className="principle"><strong>A4 — Service d'information non contractuel.</strong> Les contenus sont fournis à titre d'information.</div>
       </div>
 

@@ -13,7 +13,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
     <section className="guide">
       <h2>Guide d'utilisation</h2>
       <p>
-        <strong>SGS NOSR</strong> vous signale chaque jour les <strong>rappels de produits</strong>, les{' '}
+        <strong>SGS SHAMAR</strong> vous signale chaque jour les <strong>rappels de produits</strong>, les{' '}
         <strong>nouveaux textes réglementaires</strong> et les <strong>mises à jour de textes</strong> sur vos sujets
         (sécurité des aliments, normes NT, QHSE, textile), avec un lien vers la source officielle. Il ne remplace pas
         votre vérification réglementaire : il vous avertit et vous oriente.
@@ -135,7 +135,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
         <li>Le menu <strong>☰</strong> (en haut à gauche) donne accès à toutes les pages : Veille, Actualités, Corpus, Profil &amp; export, Santé des sources, Guide.</li>
         <li>Les nouvelles s'affichent juste sous la recherche ; les raccourcis (Rappels, Nouveaux textes…) défilent du doigt.</li>
         <li>Le bouton <strong>Filtres</strong> (entonnoir) ouvre les filtres depuis le bas de l'écran ; la liste des normes s'affiche en fiches.</li>
-        <li><strong>Ajouter à l'écran d'accueil</strong> : sur iPhone (Safari) bouton Partager → « Sur l'écran d'accueil » ; sur Android (Chrome) menu ⋮ → « Ajouter à l'écran d'accueil ». NOSR s'ouvre alors comme une application.</li>
+        <li><strong>Ajouter à l'écran d'accueil</strong> : sur iPhone (Safari) bouton Partager → « Sur l'écran d'accueil » ; sur Android (Chrome) menu ⋮ → « Ajouter à l'écran d'accueil ». SHAMAR s'ouvre alors comme une application.</li>
         <li>Le suivi saisi sur le téléphone reste sur le téléphone : exportez-le si vous l'utilisez pour l'audit.</li>
       </ul>
 
@@ -144,7 +144,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
         <dt>Aucun résultat : la veille est-elle en panne ?</dt>
         <dd>Pas forcément. Ouvrez <strong>Santé des sources</strong> (menu) : « à jour » = la source a été lue ce matin ; « plus mise à jour » = la source ne publie plus (ex. CETTEX depuis 2021) ; « échec » = la source n'a pas pu être lue. « Aucune alerte » ne signifie pas « panne ». Élargissez aussi la période ou la nature.</dd>
         <dt>Que signifie « INSSPA (via presse) » ?</dt>
-        <dd>Le site de l'INSSPA n'accepte pas les connexions de nos serveurs de collecte (situés hors de Tunisie). NOSR
+        <dd>Le site de l'INSSPA n'accepte pas les connexions de nos serveurs de collecte (situés hors de Tunisie). SHAMAR
           suit donc aussi ce que la <strong>presse tunisienne</strong> publie sur l'INSSPA (saisies, intoxications,
           avis). Ces fiches sont <strong>indirectes</strong> : vérifiez l'information sur insspa.tn ou auprès de
           l'INSSPA avant d'agir. Une même nouvelle reprise par plusieurs médias n'apparaît qu'une fois (« aussi
@@ -154,7 +154,7 @@ export function GuidePanel({ onGo }: { onGo: (tab: 'veille' | 'actualites' | 'co
         <dt>La gravité me semble fausse.</dt>
         <dd>Elle est calculée par des règles, dont le motif est affiché. Corrigez-la dans <em>Suivi</em> : la correction est conservée et apparaît dans l'export.</dd>
         <dt>Puis-je me fier au texte affiché ?</dt>
-        <dd>NOSR affiche un titre et un résumé ; seule la source officielle fait foi (pour le JORT, la version arabe). Les textes intégraux et les normes restent à obtenir auprès des organismes compétents.</dd>
+        <dd>SHAMAR affiche un titre et un résumé ; seule la source officielle fait foi (pour le JORT, la version arabe). Les textes intégraux et les normes restent à obtenir auprès des organismes compétents.</dd>
       </dl>
     </section>
   )
