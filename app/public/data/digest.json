@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-05T19:40:49Z",
+  "generated_at": "2026-12-05T19:52:02Z",
   "daily_available": true,
   "domains": {
     "alim": "Sécurité sanitaire des aliments",
@@ -1519,18 +1519,18 @@
       "contenu": []
     },
     {
-      "id": "c293a47770710e91e47d4c1d",
+      "id": "fe6d763567c81ee6070c5399",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://africanmanager.com/vers-le-lancement-dune-plateforme-numerique-pour-renforcer-le-controle-et-la-tracabilite-des-produits-alimentaires/",
-      "title": "Vers le lancement d’une plateforme numérique pour renforcer le contrôle et la traçabilité des produits alimentaires",
-      "summary": "L'Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) a entamé la digitalisation de ses activités et s'apprête à lancer une ... Article de presse (African Manager) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://www.msn.com/fr-xl/finance/g%C3%A9n%C3%A9ral/s%C3%A9curit%C3%A9-alimentaire-l-insspa-pr%C3%A9pare-une-plateforme-num%C3%A9rique-pour-renforcer-le-contr%C3%B4le/ar-AA2i8U8C",
+      "title": "Sécurité alimentaire : l’INSSPA prépare une plateforme numérique pour renforcer le contrôle",
+      "summary": "⏱ 2 min de lectureL’Instance Nationale de la Sécurité Sanitaire des Produits Alimentaires (INSSPA) prépare le lancement d’une plateforme numérique destinée à dématérialiser l’ensemble de ses opération ... Article de presse (La Presse de Tunisie on MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-11-24",
-      "collected_at": "2026-12-05T19:40:49Z",
+      "collected_at": "2026-12-05T19:52:02Z",
       "domains": [
         "alim"
       ],
@@ -1701,6 +1701,36 @@
       "refs": [
         "DOI 10.2903/j.efsa.2026.10418"
       ],
+      "contenu": []
+    },
+    {
+      "id": "c293a47770710e91e47d4c1d",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://africanmanager.com/vers-le-lancement-dune-plateforme-numerique-pour-renforcer-le-controle-et-la-tracabilite-des-produits-alimentaires/",
+      "title": "Vers le lancement d’une plateforme numérique pour renforcer le contrôle et la traçabilité des produits alimentaires",
+      "summary": "L'Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) a entamé la digitalisation de ses activités et s'apprête à lancer une ... Article de presse (African Manager) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-11-24",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
       "contenu": []
     },
     {
@@ -1988,7 +2018,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFVYX2NCZXFlWmpGek81M1VCdHFIRFRDVy1kbFJYQ1lidkVNaUxfRWRqRU5CeWpIWTBGNy1OU1hyS1JWUHdFRHRvLUZRZ0hBa2cydFN1Zlo0R1E5cFlVRHE0X096Q0ViQjVDcEo3WHZBVlpDTXJkcFpBMkt2Z3hjR2ZEaEFERWIwdXVmWTROSGRSNjh3Z2RBVE1GaEJVZnpSSEt4QnctVEU4RDJNYjVzaDI3SENZUi1pNGpsaTlDNm55MWM?oc=5",
       "title": "Tunisie : 60 foyers d’intoxication alimentaire enregistrés depuis début 2026",
-      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numerique.",
       "lang": "fr",
       "published_at": "2026-11-18",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -3607,6 +3637,36 @@
       "lang": "fr",
       "published_at": "2026-10-12",
       "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "c29aebb11f3db141f2f20bf4",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTXY3QXROdjlTcHJkSmVNTG5IbnlLbmxIMlpodHI1M3JOeTc5dWlSRHp0NXItNUFxTEo3NlFPazVtX0hXZGdHdVBmLUs2WXZpczNDUHlCeUhqMk1LYWx3T2lzd1Q2NHFkTGg2d05SZ0ZrX3hMdkRtdnVNRFFxSTh5c3lhUGRuaTVsZGQxMm1ZN2gxV2xlV2RGb2NoTGhyUU1WNVJ6M3p1bHNaSVEyVGNCZHgyUU5tazlMaXM3REs1ZXlFZzR5aEE?oc=5",
+      "title": "Tunisie : saisies massives de produits alimentaires, fermetures et sanctions… Le bilan de l’INSSPA",
+      "summary": "Article de presse (Tunisie Numerique) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-10-12",
+      "collected_at": "2026-12-05T19:52:02Z",
       "domains": [
         "alim"
       ],
@@ -5852,6 +5912,36 @@
       "contenu": []
     },
     {
+      "id": "ebdc0acfb8fb446e4d2eb246",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNclF2eUs1ZVVGVXFNMXgyS0VwNVdSQ1JtYXlJcEJaSV9VNEFudng3cTZBMkZhLWtTcFl1TDQ5M1JKdWhob3FfdE1wbGcxUHFTbWtieFJncjM4Q3JFVi1IUmUzbEZKQlQ4UTBHWWVVSHJxemlIcUpmY2JLOVNDSTFNTmVqVWpISEx4RGJadV9jdVZhTkVaT3BqRDJWeEdNSnE4T3FQOWVxMG9SQmdfOHpWOG0waGp1T1h4V3EwaUowd1dvVXlxNFJFX3hpUmxOR3FKUndYMHFaLTE4X3hscF93dHBwUURHcXlwOUpEYmlRVUZ1bFI1T1d2VHVPY1VzOTZ5d3pDTU5FN1k3VFVVUEk1M0E0T2t4allzT2xUOGdjVVA5djVlbWM2azRpU0pmczMxSGc?oc=5",
+      "title": "Entretien avec Mohamed Rebhi, président de l’INSSPA : «Tous les fruits disponibles sur le marché sont sains",
+      "summary": "Article de presse (La Presse de Tunisie) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-06-17",
+      "collected_at": "2026-12-05T19:52:02Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "9adf7f4fe19c37caba7d94a4",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -6417,6 +6507,36 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « وحجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "45dd0999f6f341c81708c9f2",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://www.msn.com/fr-xl/afrique-du-nord/actualite/l-insspa-met-%C3%A0-la-disposition-du-public-une-%C3%A9quipe-de-v%C3%A9t%C3%A9rinaires-pendant-toute-la-p%C3%A9riode-de-l-aid-el-adha/ar-AA23RW5y",
+      "title": "L’INSSPA met à la disposition du public une équipe de vétérinaires pendant toute la période de l’Aid El Adha",
+      "summary": "L’Instance nationale de sécurité sanitaire des produits alimentaires (INSSPA) met à la disposition du public, pendant toute la période de l’Aid El Adha qui coincide avec le 27 mai courant, une équipe ... Article de presse (MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-05-23",
+      "collected_at": "2026-12-05T19:52:02Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -8829,7 +8949,7 @@
       "source": "JORT",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 122,
@@ -8840,7 +8960,7 @@
       "source": "JORTAGRI (ONAGRI)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 60,
@@ -8851,7 +8971,7 @@
       "source": "INNORPI (Officiel de la normalisation)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 6,
@@ -8859,32 +8979,23 @@
       "latest_publication": "2026-10-01"
     },
     {
-      "source": "INSSPA",
-      "scope": "tn",
-      "group": "tn",
-      "last_success": "2026-12-05T19:11:38Z",
-      "status": "failed",
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='insspa.tn', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='insspa.tn', port=443) at 0x75918e985580>, 'Connection to insspa.tn timed out. (connect timeout=30)'))",
-      "collected": 0,
-      "retained": 0,
-      "latest_publication": null
-    },
-    {
       "source": "INSSPA (via presse)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
-      "collected": 121,
+      "collected": 118,
       "retained": 100,
-      "latest_publication": "2026-12-05"
+      "latest_publication": "2026-12-01",
+      "relais_de": "INSSPA",
+      "note": "Site officiel INSSPA injoignable depuis les serveurs de collecte (hors Tunisie) : actualités suivies par la presse (relais). Information indirecte, à confirmer à la source. Dernière lecture directe réussie : 2026-12-05T19:11:38Z."
     },
     {
       "source": "CETTEX",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2021-12-31 (> 365 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 10,
@@ -8895,7 +9006,7 @@
       "source": "RASFF",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 100,
@@ -8906,7 +9017,7 @@
       "source": "Safety Gate",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 101,
@@ -8917,7 +9028,7 @@
       "source": "EUR-Lex",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 100,
@@ -8928,7 +9039,7 @@
       "source": "RappelConso",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 60,
@@ -8939,7 +9050,7 @@
       "source": "Horizon Scan — rappels mondiaux",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-11-20 (> 7 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 27,
@@ -8950,7 +9061,7 @@
       "source": "Horizon Scan — actualités",
       "scope": "export",
       "group": "actualites",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 635,
@@ -8961,7 +9072,7 @@
       "source": "Études Tunisie (Europe PMC)",
       "scope": "tn",
       "group": "science",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-06-04 (> 120 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 7,
@@ -8972,7 +9083,7 @@
       "source": "EFSA Journal (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 83,
@@ -8983,7 +9094,7 @@
       "source": "Études textile (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-05T19:40:49Z",
+      "last_success": "2026-12-05T19:52:02Z",
       "status": "ok",
       "error": null,
       "collected": 15,
