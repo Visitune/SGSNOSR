@@ -1,0 +1,25 @@
+# Dépendances et builds
+node_modules/
+app/dist/
+__pycache__/
+*.pyc
+.vercel/
+
+# Secrets et environnement — jamais dans le dépôt
+.env
+.env.*
+
+# Profils clients : importés localement dans l'app, jamais versionnés (PRD §7)
+profiles/*.json
+!profiles/_template.json
+app/public/profiles/*.json
+!app/public/profiles/_template.json
+
+# Scripts de développement
+ingest/clean_demo.py
+
+# Fichiers d'audit / clients (confidentialité)
+*.docx
+*.xlsx
+*.ifs
+*.pdf

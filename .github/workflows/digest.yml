@@ -1,0 +1,50 @@
+# Collecte quotidienne SGS NOSR — PRD v0.3 §7 (ingestion 100 % côté CI).
+# Veille Tunisie par sujets (digest.json) + corpus de réglementation de base (corpus.json).
+# Aucun profil client ni secret dans le dépôt (PRD §7). Chaque commit du digest redéclenche le déploiement Vercel.
+name: digest
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # quotidien 05:30 UTC (06:30 Tunis)
+  workflow_dispatch:        # relance manuelle (PRD §11 : défaillance cron)
+
+permissions:
+  contents: write   # commit quotidien de digest.json et corpus.json
+
+concurrency:
+  group: digest
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r ingest/requirements.txt
+
+      # Diagnostic seulement : une source en panne ne bloque pas la collecte (elle apparaît « échec » dans l'app)
+      - name: Test d'accès des sources (phase 1)
+        run: python ingest/test_sources.py --phase 1
+        continue-on-error: true
+
+      # Corpus d'abord : le digest s'en sert pour repérer les MISES À JOUR des textes de base
+      - name: Générer le corpus de base (contaminants, pesticides — aliments et textile)
+        run: python ingest/build_corpus.py
+
+      - name: Générer le digest (veille — rappels, nouveaux textes, mises à jour)
+        run: python ingest/build_digest.py
+
+      - name: Commit du digest
+        run: |
+          git config user.name "sgs-nosr-bot"
+          git config user.email "sgs-nosr@users.noreply.github.com"
+          git add -f app/public/data/digest.json app/public/data/corpus.json
+          git diff --cached --quiet || git commit -m "digest: mise à jour quotidienne (veille + corpus)"
+          git push

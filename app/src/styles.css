@@ -1,0 +1,293 @@
+/* SGS NOSR — charte SGS : orange #FF6600, gris #999999, fond blanc.
+   Accessibilité WCAG AA : jamais de texte blanc sur #FF6600 (contraste ~3:1).
+   Gravité = couleur + icône + libellé (libellé toujours présent dans le DOM). */
+
+:root {
+  --sgs-orange: #ff6600;
+  --sgs-orange-dark: #cc5200;   /* variante si texte blanc nécessaire */
+  --sgs-grey: #999999;
+  --sgs-ink: #1b1b1b;
+  --bg: #ffffff;
+  --bg-soft: #f6f6f6;
+  --line: #e4e4e4;
+  --crit: #c62828;
+  --high: #ff6600;
+  --med: #5d6d7e;
+  --low: #eeeeee;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--sgs-ink);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+.app { max-width: 1040px; margin: 0 auto; padding: 0 20px 48px; }
+
+/* ---------- En-tête ---------- */
+.top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 18px 0 12px; border-bottom: 3px solid var(--sgs-orange);
+  flex-wrap: wrap;
+}
+.logo { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; cursor: help; }
+.logo-sgs { font-weight: 800; font-size: 26px; color: var(--sgs-grey); letter-spacing: 1px; }
+.logo-nosr { font-weight: 800; font-size: 26px; color: var(--sgs-orange); letter-spacing: 3px; }
+.logo-tag { font-size: 13px; color: #555; width: 100%; }
+
+nav { display: flex; gap: 8px; }
+nav button {
+  border: 1px solid var(--line); background: var(--bg); color: var(--sgs-ink);
+  padding: 8px 14px; border-radius: 4px; cursor: pointer; font-size: 14px;
+}
+nav button.active { background: var(--sgs-orange); color: var(--sgs-ink); border-color: var(--sgs-orange); font-weight: 700; }
+.pill {
+  background: var(--sgs-ink); color: #fff; border-radius: 10px;
+  font-size: 11px; padding: 1px 7px; margin-left: 6px;
+}
+
+/* ---------- Bandeau principes ---------- */
+.banner {
+  background: var(--bg-soft); border-left: 4px solid var(--sgs-orange);
+  padding: 10px 14px; font-size: 13.5px; margin: 14px 0;
+}
+
+/* ---------- Profil / filtres ---------- */
+.profile-bar {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  background: var(--bg-soft); padding: 10px 14px; border-radius: 6px; font-size: 14px;
+}
+.profile-label { font-weight: 700; }
+.profile-meta { color: #555; font-size: 13px; }
+.file-btn {
+  background: var(--sgs-orange); color: var(--sgs-ink); font-weight: 700;
+  padding: 7px 12px; border-radius: 4px; cursor: pointer; font-size: 13.5px;
+}
+.profile-bar button {
+  border: 1px solid var(--line); background: #fff; padding: 6px 10px;
+  border-radius: 4px; cursor: pointer;
+}
+.hint { color: #666; font-size: 12.5px; }
+.error { color: var(--crit); font-size: 13.5px; font-weight: 600; }
+
+.health { margin: 10px 0; font-size: 12.5px; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; background: #fff; }
+.health > summary { cursor: pointer; font-size: 13px; list-style-position: inside; }
+.health-group { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 8px; }
+.health-stale-txt { color: var(--sgs-orange-dark); }
+.health-title { font-weight: 700; }
+.health-badge {
+  border: 1px solid var(--line); border-radius: 12px; padding: 3px 10px; background: #fff;
+}
+.health-ok { border-color: #2e7d32; color: #2e7d32; }
+.health-stale { border-color: var(--sgs-orange-dark); color: var(--sgs-orange-dark); }
+.health-failed { border-color: var(--crit); color: var(--crit); font-weight: 700; }
+
+.filters { display: flex; gap: 8px; flex-wrap: wrap; margin: 12px 0; }
+.filters input[type='search'] { flex: 2 1 220px; }
+.filters input, .filters select {
+  padding: 8px 10px; border: 1px solid var(--line); border-radius: 4px;
+  font-size: 14px; background: #fff; color: var(--sgs-ink);
+}
+.filters input:focus, .filters select:focus, .card-treatment input:focus, .card-treatment select:focus {
+  outline: 2px solid var(--sgs-orange); outline-offset: 1px;
+}
+
+.toolbar { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+.toolbar .count { font-weight: 700; margin-right: auto; }
+.toolbar button {
+  border: 1px solid var(--line); background: #fff; padding: 7px 12px;
+  border-radius: 4px; cursor: pointer; font-size: 13.5px;
+}
+.toolbar button:hover { border-color: var(--sgs-orange); }
+
+/* ---------- Cartes ---------- */
+.card {
+  border: 1px solid var(--line); border-left-width: 5px; border-radius: 6px;
+  padding: 14px 16px; margin-bottom: 14px; background: #fff;
+}
+.card-nouveau { border-left-color: var(--sgs-orange); }
+.card-lu { border-left-color: var(--sgs-grey); }
+.card-applicable { border-left-color: #2e7d32; }
+.card-non_applicable { border-left-color: #9e9e9e; }
+.card-action { border-left-color: var(--med); }
+
+.card-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; }
+.card-source { font-weight: 700; color: #444; }
+.card-head time { color: #666; }
+.status {
+  margin-left: auto; padding: 5px 8px; border: 1px solid var(--line);
+  border-radius: 4px; font-size: 13px; background: #fff;
+}
+.status-applicable { border-color: #2e7d32; color: #2e7d32; font-weight: 700; }
+.status-action { border-color: var(--med); color: var(--med); font-weight: 700; }
+
+.card-title { margin: 10px 0 6px; font-size: 17px; }
+.card-summary { margin: 0 0 8px; font-size: 14.5px; color: #333; }
+.card-reason { font-size: 13px; color: #555; margin: 6px 0; }
+.card-matched { font-size: 13px; margin: 6px 0; }
+.card-matched mark { background: #fff3e0; border: 1px solid var(--sgs-orange); border-radius: 3px; padding: 0 5px; margin-right: 4px; }
+
+.card-foot { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 8px; font-size: 13.5px; }
+.link-official {
+  color: var(--sgs-ink); background: var(--sgs-orange); font-weight: 700;
+  padding: 6px 12px; border-radius: 4px; text-decoration: none;
+}
+.link-official:hover { background: var(--sgs-orange-dark); color: #fff; }
+.card-ref { color: #666; font-size: 12.5px; }
+
+.card-treatment {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--line);
+}
+.card-treatment label { display: flex; flex-direction: column; gap: 4px; font-size: 12.5px; font-weight: 700; color: #555; }
+.card-treatment input, .card-treatment select {
+  padding: 7px 9px; border: 1px solid var(--line); border-radius: 4px;
+  font-size: 14px; font-weight: 400; color: var(--sgs-ink);
+}
+
+/* ---------- Badges gravité : couleur + icône + libellé ---------- */
+.badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12px; font-weight: 800; letter-spacing: 0.4px;
+  padding: 4px 10px; border-radius: 4px; text-transform: uppercase;
+}
+.badge-icon { font-size: 11px; }
+/* Fond foncé + texte blanc (contraste AA) */
+.badge-critical { background: var(--crit); color: #fff; }
+/* Orange SGS + texte FONCÉ (jamais blanc sur #FF6600) */
+.badge-high { background: var(--high); color: var(--sgs-ink); }
+.badge-medium { background: var(--med); color: #fff; }
+.badge-low { background: var(--low); color: #424242; border: 1px solid #d0d0d0; }
+
+/* ---------- À propos ---------- */
+.about { max-width: 860px; }
+.about h2 { border-bottom: 3px solid var(--sgs-orange); padding-bottom: 8px; }
+.about-name { background: var(--bg-soft); border-left: 4px solid var(--sgs-orange); padding: 14px 16px; border-radius: 4px; }
+.about-etymo { font-size: 15.5px; margin: 0 0 6px; }
+.about-etymo .ref { color: #666; font-size: 12.5px; }
+.about-pron { margin: 0; color: #555; font-size: 13.5px; }
+.principles { display: grid; gap: 10px; }
+.principle {
+  border: 1px solid var(--line); border-left: 4px solid var(--sgs-orange);
+  padding: 10px 14px; border-radius: 4px; font-size: 14px; background: #fff;
+}
+
+/* ---------- Pied de page ---------- */
+.foot {
+  margin-top: 36px; padding-top: 16px; border-top: 1px solid var(--line);
+  font-size: 12.5px; color: #555;
+}
+.foot-nosr { font-weight: 700; color: var(--sgs-ink); }
+
+.empty { color: #666; font-style: italic; }
+
+/* ---------- v0.3 : nature, sujets, nouveauté, périmètre (couleur + icône/libellé) ---------- */
+.nature {
+  display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 700;
+  padding: 3px 9px; border-radius: 4px; border: 1px solid;
+}
+.nature-icon { font-weight: 900; }
+.nature-rappel { color: #8a1c1c; border-color: #8a1c1c; background: #fdecea; }
+.nature-nouveau_texte { color: #0d47a1; border-color: #0d47a1; background: #e8f0fe; }
+.nature-mise_a_jour { color: #4a148c; border-color: #6a1b9a; background: #f3e5f5; }
+.nature-evenement { color: #6d4c00; border-color: #a67c00; background: #fff8e1; }
+.nature-information { color: #555; border-color: #bbb; background: #fafafa; }
+
+.new-pill {
+  background: var(--sgs-orange); color: var(--sgs-ink); font-weight: 800; font-size: 11.5px;
+  padding: 2px 8px; border-radius: 10px; text-transform: uppercase; letter-spacing: .4px;
+}
+.scope-export {
+  font-size: 11.5px; font-weight: 700; color: #4a4a4a; border: 1px dashed #888;
+  padding: 1px 7px; border-radius: 10px;
+}
+
+.card-themes { font-size: 13px; margin: 6px 0; }
+.chips { display: inline-flex; flex-wrap: wrap; gap: 6px; vertical-align: middle; }
+.chip {
+  font-size: 12px; padding: 2px 9px; border-radius: 12px; border: 1px solid; background: #fff; cursor: help;
+}
+.chip-alim { color: #1b5e20; border-color: #2e7d32; background: #edf7ee; }
+.chip-nt { color: #4a148c; border-color: #6a1b9a; background: #f5eefa; }
+.chip-qhse { color: #004d40; border-color: #00695c; background: #e8f5f3; }
+.chip-tex { color: #6d3a00; border-color: #a35400; background: #fff4e5; }
+.chip-export { color: #37474f; border-color: #607d8b; background: #f1f4f5; }
+
+.health-secondary { margin-left: 8px; color: #666; }
+
+[dir='auto'], .card-title { unicode-bidi: plaintext; }
+
+/* ---------- Corpus de base ---------- */
+.corpus h2 { border-bottom: 3px solid var(--sgs-orange); padding-bottom: 8px; }
+.corpus-intro { font-size: 14px; color: #333; background: var(--bg-soft); border-left: 4px solid var(--sgs-orange); padding: 10px 14px; }
+.corpus-ref { font-weight: 800; }
+.corpus-en_vigueur { border-left-color: #2e7d32; }
+.corpus-a_verifier { border-left-color: var(--sgs-orange); }
+.corpus-abroge { border-left-color: #9e9e9e; opacity: .85; }
+.vigueur { display: inline-flex; gap: 5px; align-items: center; font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 4px; }
+.vigueur-en_vigueur { background: #2e7d32; color: #fff; }
+.vigueur-a_verifier { background: var(--sgs-orange); color: var(--sgs-ink); }
+.vigueur-abroge { background: #616161; color: #fff; text-decoration: line-through; }
+.origine { font-size: 11.5px; font-weight: 700; padding: 1px 7px; border-radius: 10px; border: 1px solid #bbb; color: #444; }
+.origine-socle_cure { border-color: #2e7d32; color: #1b5e20; }
+
+@media (max-width: 640px) {
+  .top { flex-direction: column; align-items: flex-start; }
+  .status { margin-left: 0; }
+}
+
+/* Mise à jour d'un texte du corpus de base (F16) */
+.card-corpus-update { margin: 6px 0; padding: 6px 10px; border-left: 4px solid #6a1b9a; background: #f3e5f5; color: #311b92; font-size: 13.5px; }
+/* Sujet du corpus sans texte tunisien (à fournir par les consultants) */
+.corpus-gap { margin: 8px 0 12px; padding: 8px 12px; border: 1px dashed #a67c00; background: #fff8e1; color: #4e3600; font-size: 13.5px; }
+.origine-referentiel_prive { border-color: #6a1b9a; color: #4a148c; }
+
+/* ---------- Raccourcis par nature / thème ---------- */
+.shortcuts { display: flex; gap: 6px; flex-wrap: wrap; margin: 4px 0 12px; }
+.shortcut {
+  border: 1px solid var(--line); background: #fff; color: var(--sgs-ink); border-radius: 16px;
+  padding: 4px 12px; font-size: 13px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center;
+}
+.shortcut:hover:not(:disabled) { border-color: var(--sgs-orange); }
+.shortcut:disabled { opacity: .45; cursor: default; }
+.shortcut.active { background: var(--sgs-orange); border-color: var(--sgs-orange); font-weight: 700; }
+.shortcut-count { background: var(--bg-soft); border-radius: 10px; padding: 0 7px; font-size: 12px; font-weight: 700; }
+.shortcut.active .shortcut-count { background: #fff; }
+.shortcut-rappel .nature-icon { color: #8a1c1c; }
+.shortcut-mise_a_jour .nature-icon { color: #6a1b9a; }
+.shortcut-nouveau_texte .nature-icon { color: #0d47a1; }
+:focus-visible { outline: 2px solid var(--sgs-ink); outline-offset: 2px; }
+
+/* ---------- Carte : résumé replié, suivi repliable ---------- */
+.card-summary.clamped { display: -webkit-box; -webkit-line-clamp: 3; line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.link-btn { background: none; border: none; padding: 0; color: #0d47a1; cursor: pointer; font-size: 13px; text-decoration: underline; margin-bottom: 6px; }
+.card-suivi { margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 6px; }
+.card-suivi > summary { cursor: pointer; font-size: 12.5px; color: #555; }
+.card-suivi[open] .card-treatment { margin-top: 8px; }
+
+/* ---------- Contenu d'un bulletin (normes NT) ---------- */
+.contenu { margin: 8px 0; border: 1px solid #d9c9e6; border-radius: 6px; background: #fbf8fd; padding: 6px 10px; }
+.contenu > summary { cursor: pointer; font-weight: 700; color: #4a148c; font-size: 13.5px; }
+.contenu-hit { font-weight: 400; color: #333; }
+.contenu-search { width: 100%; margin: 8px 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: 4px; font-size: 13.5px; }
+.contenu-wrap { max-height: 420px; overflow: auto; border: 1px solid var(--line); background: #fff; }
+.contenu-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.contenu-table th, .contenu-table td { text-align: left; vertical-align: top; padding: 5px 8px; border-bottom: 1px solid #eee; }
+.contenu-table thead th { position: sticky; top: 0; background: #f3eef8; z-index: 1; }
+.contenu-ct th { background: #faf6fd; color: #4a148c; font-weight: 700; }
+.contenu-table .nowrap { white-space: nowrap; }
+.contenu-table .chip { font-size: 10.5px; padding: 0 5px; }
+.empty-cell { color: #666; font-style: italic; }
+
+/* ---------- Actualités & études ---------- */
+.nature-actualite { color: #01579b; border-color: #0277bd; background: #e1f5fe; }
+.nature-etude { color: #33691e; border-color: #558b2f; background: #f1f8e9; }
+.news-card { border-left-color: #0277bd; }
+.news-etude { border-left-color: #558b2f; }
+.news-card .card-title a { color: var(--sgs-ink); text-decoration: none; }
+.news-card .card-title a:hover { text-decoration: underline; color: var(--sgs-orange-dark); }
+.scope-tn { font-size: 11.5px; font-weight: 700; padding: 1px 7px; border-radius: 10px; border: 1px solid #c62828; color: #8a1c1c; background: #fdecea; }

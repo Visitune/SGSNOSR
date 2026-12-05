@@ -1,0 +1,522 @@
+{
+  "_note": "Socle CURÉ du corpus de base (PRD v0.3 §5.4). N'ajouter qu'un texte dont l'URL officielle a été ouverte et vérifiée (pour EUR-Lex : intitulé officiel FR et indicateur « En vigueur » lus sur la page CELEX). 'vigueur' : en_vigueur | a_verifier | abroge — à confirmer par un consultant SGS (champ verifie_par). Les textes extraits automatiquement de Jortagri sont ajoutés par build_corpus.py avec vigueur = a_verifier. 'origine' : socle_cure (réglementaire, par défaut) ou referentiel_prive (OEKO-TEX, ZDHC, GOTS… non réglementaire). Textes TUNISIENS textiles (chimie, pesticides) : aucun identifié dans les sources accessibles au 2026-12-05 — à fournir par les consultants SGS, avec URL officielle.",
+  "entries": [
+    {
+      "ref": "Loi n° 2019-25 du 26 février 2019",
+      "title": "Loi relative à la sécurité sanitaire des denrées alimentaires et des aliments pour animaux",
+      "date": "2019-02-26",
+      "scope": "tn",
+      "themes": [
+        "alim.securite_sanitaire",
+        "alim.contaminants",
+        "alim.pesticides",
+        "alim.residus_veterinaires"
+      ],
+      "source": "INSSPA",
+      "url": "https://insspa.tn//wp-content/uploads/2023/07/Loi-n°-2019-25-Fr.pdf",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Loi-cadre : fonde l'INSSPA et les obligations des exploitants (traçabilité, retrait, contrôles officiels). Version française pour information."
+    },
+    {
+      "ref": "Décret n° 2024-716 du 30 décembre 2024",
+      "title": "Décret fixant les modalités et procédures de contrôle officiel de la chaîne alimentaire",
+      "date": "2024-12-30",
+      "scope": "tn",
+      "themes": [
+        "alim.securite_sanitaire",
+        "alim.controle_import_export"
+      ],
+      "source": "INSSPA",
+      "url": "https://insspa.tn/wp-content/uploads/2025/03/Décret-n°-2024-716-du-30-décembre-2024-fixant-les-modalités-et-procédures-de-contrôle-officiel-de-la-chaîne-alimentaire..pdf",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Texte d'application de la loi 2019-25 (contrôles officiels)."
+    },
+    {
+      "ref": "Règlement (UE) 2023/915",
+      "title": "Teneurs maximales pour certains contaminants dans les denrées alimentaires (abroge le règlement (CE) 1881/2006)",
+      "date": "2023-04-25",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R0915",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Référence UE contaminants (mycotoxines, métaux, dioxines, HAP…). Consulter la version consolidée sur EUR-Lex."
+    },
+    {
+      "ref": "Règlement (CE) n° 396/2005",
+      "title": "Limites maximales applicables aux résidus de pesticides (LMR) dans ou sur les denrées alimentaires",
+      "date": "2005-02-23",
+      "scope": "export",
+      "themes": [
+        "alim.pesticides",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32005R0396",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "LMR UE : annexes modifiées très fréquemment — consulter la version consolidée et la base de données « EU Pesticides Database »."
+    },
+    {
+      "ref": "Règlement (CE) n° 1107/2009",
+      "title": "Mise sur le marché des produits phytopharmaceutiques",
+      "date": "2009-10-21",
+      "scope": "export",
+      "themes": [
+        "alim.pesticides",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32009R1107",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Substances actives approuvées dans l'UE (utile pour anticiper les retraits d'usage côté export)."
+    },
+    {
+      "ref": "Règlement (UE) n° 37/2010",
+      "title": "Substances pharmacologiquement actives et leur classification en ce qui concerne les limites maximales de résidus dans les aliments d'origine animale",
+      "date": "2009-12-22",
+      "scope": "export",
+      "themes": [
+        "alim.residus_veterinaires",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32010R0037",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "LMR des médicaments vétérinaires (produits d'origine animale exportés)."
+    },
+    {
+      "ref": "Règlement d'exécution (UE) 2019/1793",
+      "title": "Augmentation temporaire des contrôles officiels et mesures d'urgence à l'entrée dans l'Union de certains biens provenant de certains pays tiers",
+      "date": "2019-10-22",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "alim.pesticides",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R1793",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Annexes (pays / produits / dangers : aflatoxines, résidus de pesticides…) révisées environ tous les 6 mois : vérifier si des produits tunisiens y figurent."
+    },
+    {
+      "ref": "Règlement (CE) n° 1907/2006 (REACH) — annexe XVII",
+      "title": "Enregistrement, évaluation et autorisation des substances chimiques, et restrictions applicables (annexe XVII : colorants azoïques, chrome VI dans le cuir, nickel, HAP, phtalates, PFAS…)",
+      "date": "2006-12-18",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32006R1907",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Texte central pour les articles textiles et cuir mis sur le marché UE. Annexe XVII modifiée très souvent : consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2018/1513",
+      "title": "Modification de l'annexe XVII de REACH : restriction de substances CMR (cancérogènes, mutagènes, reprotoxiques) dans les vêtements, textiles et chaussures",
+      "date": "2018-10-10",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R1513",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Entrée 72 de l'annexe XVII : liste de substances CMR et concentrations maximales dans les articles textiles."
+    },
+    {
+      "ref": "Règlement (UE) 2019/1021",
+      "title": "Polluants organiques persistants (POP) — refonte",
+      "date": "2019-06-20",
+      "scope": "export",
+      "themes": [
+        "tex.pesticides_biocides",
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32019R1021",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Interdit ou limite des POP (dont certains pesticides organochlorés et PFOS) dans les articles, y compris textiles."
+    },
+    {
+      "ref": "Règlement (UE) n° 528/2012",
+      "title": "Mise à disposition sur le marché et utilisation des produits biocides (articles traités : textiles antibactériens, anti-acariens…)",
+      "date": "2012-05-22",
+      "scope": "export",
+      "themes": [
+        "tex.pesticides_biocides",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32012R0528",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "à confirmer par un consultant SGS",
+      "note": "Un textile traité par un biocide est un « article traité » : substance active approuvée UE et étiquetage obligatoires."
+    },
+    {
+      "origine": "referentiel_prive",
+      "ref": "OEKO-TEX® STANDARD 100",
+      "title": "Référentiel privé de certification des articles textiles testés pour les substances nocives (valeurs limites incluant pesticides, métaux lourds, colorants azoïques…)",
+      "date": "",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "tex.pesticides_biocides"
+      ],
+      "source": "OEKO-TEX",
+      "url": "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100",
+      "lang": "en",
+      "vigueur": "a_verifier",
+      "verifie_le": null,
+      "verifie_par": null,
+      "note": "Référentiel PRIVÉ (non réglementaire), souvent exigé par les donneurs d'ordre UE. Révision annuelle : vérifier l'édition en vigueur."
+    },
+    {
+      "origine": "referentiel_prive",
+      "ref": "ZDHC MRSL",
+      "title": "Manufacturing Restricted Substances List — substances interdites dans les procédés de fabrication textile et cuir",
+      "date": "",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "tex.pesticides_biocides"
+      ],
+      "source": "ZDHC",
+      "url": "https://mrsl.roadmaptozero.com/",
+      "lang": "en",
+      "vigueur": "a_verifier",
+      "verifie_le": null,
+      "verifie_par": null,
+      "note": "Référentiel PRIVÉ des marques (chimie des procédés : teinture, ennoblissement). Vérifier la version en vigueur."
+    },
+    {
+      "origine": "referentiel_prive",
+      "ref": "GOTS — Global Organic Textile Standard",
+      "title": "Référentiel privé des textiles biologiques (fibres issues de l'agriculture biologique, critères chimiques et pesticides)",
+      "date": "",
+      "scope": "export",
+      "themes": [
+        "tex.pesticides_biocides"
+      ],
+      "source": "Global Standard gGmbH",
+      "url": "https://global-standard.org/",
+      "lang": "en",
+      "vigueur": "a_verifier",
+      "verifie_le": null,
+      "verifie_par": null,
+      "note": "Référentiel PRIVÉ (non réglementaire). Vérifier la version en vigueur."
+    },
+    {
+      "ref": "Règlement (CE) n° 178/2002",
+      "title": "Règlement (CE) n° 178/2002 du Parlement européen et du Conseil du 28 janvier 2002 établissant les principes généraux et les prescriptions générales de la législation alimentaire, instituant l'Autorité européenne de sécurité des aliments et fixant des procédures relatives à la sécurité des denrées alimentaires",
+      "date": "2002-01-28",
+      "scope": "export",
+      "themes": [
+        "alim.securite_sanitaire",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32002R0178",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Législation alimentaire générale : principes, traçabilité, retrait / rappel, EFSA, RASFF. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 852/2004",
+      "title": "Règlement (CE) n° 852/2004 du Parlement européen et du Conseil du 29 avril 2004 relatif à l’hygiène des denrées alimentaires",
+      "date": "2004-04-29",
+      "scope": "export",
+      "themes": [
+        "alim.hygiene_haccp",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0852",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Hygiène des denrées : obligations des exploitants, principes HACCP. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 853/2004",
+      "title": "Règlement (CE) n° 853/2004 du Parlement européen et du Conseil du 29 avril 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires d’origine animale",
+      "date": "2004-04-29",
+      "scope": "export",
+      "themes": [
+        "alim.hygiene_haccp",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R0853",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Hygiène spécifique des denrées d'origine animale (agrément, marque d'identification). Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2017/625",
+      "title": "Règlement (UE) 2017/625 du Parlement européen et du Conseil du 15 mars 2017 concernant les contrôles officiels et les autres activités officielles servant à assurer le respect de la législation alimentaire et de la législation relative aux aliments pour animaux ainsi que des règles relatives à la santé et au bien-être des animaux, à la santé des végétaux et aux produits phytopharmaceutiques, modifiant les règlements du Parlement européen et du Conseil (CE) n° 999/2001, (CE) n° 396/2005, (CE) n° 1069/2009, (CE) n° 1107/2009, (UE) n° 1151/2012, (UE) n° 652/2014, (UE) 2016/429 et (UE) 2016/2031, les règlements du Conseil (CE) n° 1/2005 et (CE) n° 1099/2009 ainsi que les directives du Conseil 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE et 2008/120/CE, et abrogeant les règlements du Parlement européen et du Conseil (CE) n° 854/2004 et (CE) n° 882/2004, les directives du Conseil 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE et 97/78/CE ainsi que la décision 92/438/CEE du Conseil (règlement sur les contrôles officiels)",
+      "date": "2017-03-15",
+      "scope": "export",
+      "themes": [
+        "alim.controle_import_export",
+        "alim.securite_sanitaire",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R0625",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Contrôles officiels, y compris à l'entrée dans l'Union des produits importés (dont tunisiens). Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) n° 1169/2011",
+      "title": "Règlement (UE) n° 1169/2011 du Parlement européen et du Conseil du 25 octobre 2011 concernant l’information des consommateurs sur les denrées alimentaires, modifiant les règlements (CE) n° 1924/2006 et (CE) n° 1925/2006 du Parlement européen et du Conseil et abrogeant la directive 87/250/CEE de la Commission, la directive 90/496/CEE du Conseil, la directive 1999/10/CE de la Commission, la directive 2000/13/CE du Parlement européen et du Conseil, les directives 2002/67/CE et 2008/5/CE de la Commission et le règlement (CE) n° 608/2004 de la Commission Texte présentant de l'intérêt pour l'EEE",
+      "date": "2011-10-25",
+      "scope": "export",
+      "themes": [
+        "alim.etiquetage",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32011R1169",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "INCO : mentions obligatoires, allergènes, déclaration nutritionnelle, origine. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 1333/2008",
+      "title": "Règlement (CE) n° 1333/2008 du Parlement européen et du Conseil du 16 décembre 2008 sur les additifs alimentaires",
+      "date": "2008-12-16",
+      "scope": "export",
+      "themes": [
+        "alim.additifs",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1333",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Additifs autorisés et conditions d'emploi (annexe II modifiée fréquemment). Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 1334/2008",
+      "title": "Règlement (CE) n° 1334/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif aux arômes et à certains ingrédients alimentaires possédant des propriétés aromatisantes qui sont destinés à être utilisés dans et sur les denrées alimentaires et modifiant le règlement (CEE) n° 1601/91 du Conseil, les règlements (CE) n° 2232/96 et (CE) n° 110/2008 et la directive 2000/13/CE",
+      "date": "2008-12-16",
+      "scope": "export",
+      "themes": [
+        "alim.additifs",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32008R1334",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Arômes et ingrédients aromatisants. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 1935/2004",
+      "title": "Règlement (CE) n° 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et abrogeant les directives 80/590/CEE et 89/109/CEE",
+      "date": "2004-10-27",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32004R1935",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Règlement-cadre des matériaux au contact des denrées : inertie, migration, traçabilité. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) n° 10/2011",
+      "title": "Règlement (UE) n° 10/2011 de la Commission du 14 janvier 2011 concernant les matériaux et objets en matière plastique destinés à entrer en contact avec des denrées alimentaires Texte présentant de l’intérêt pour l’EEE",
+      "date": "2011-01-14",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32011R0010",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Plastiques au contact des denrées : liste positive, limites de migration. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (CE) n° 2073/2005",
+      "title": "Règlement (CE) n° 2073/2005 de la Commission du 15 novembre 2005 concernant les critères microbiologiques applicables aux denrées alimentaires",
+      "date": "2005-11-15",
+      "scope": "export",
+      "themes": [
+        "alim.hygiene_haccp",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32005R2073",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Critères microbiologiques (Listeria, Salmonella…) ; modifié notamment par 2024/2895. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2017/2158",
+      "title": "Règlement (UE) 2017/2158 de la Commission du 20 novembre 2017 établissant des mesures d'atténuation et des teneurs de référence pour la réduction de la présence d'acrylamide dans les denrées alimentaires (Texte présentant de l'intérêt pour l'EEE. )",
+      "date": "2017-11-20",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32017R2158",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Acrylamide : mesures d'atténuation et teneurs de référence. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2024/3190",
+      "title": "Règlement (UE) 2024/3190 de la Commission du 19 décembre 2024 relatif à l’utilisation du bisphénol A (BPA) et d’autres bisphénols et dérivés des bisphénols faisant l’objet d’une classification harmonisée en raison de propriétés dangereuses spécifiques dans certains matériaux et objets destinés à entrer en contact avec des denrées alimentaires, modifiant le règlement (UE) no 10/2011 et abrogeant le règlement (UE) 2018/213",
+      "date": "2024-12-19",
+      "scope": "export",
+      "themes": [
+        "alim.contaminants",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R3190",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Interdiction du bisphénol A (et encadrement des autres bisphénols) dans les matériaux au contact des denrées. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) n° 1007/2011",
+      "title": "Règlement (UE) n° 1007/2011 du Parlement européen et du Conseil du 27 septembre 2011 relatif aux dénominations des fibres textiles et à l'étiquetage et au marquage correspondants des produits textiles au regard de leur composition en fibres, et abrogeant la directive 73/44/CEE du Conseil et les directives 96/73/CE et 2008/121/CE du Parlement européen et du Conseil Texte présentant de l'intérêt pour l'EEE",
+      "date": "2011-09-27",
+      "scope": "export",
+      "themes": [
+        "tex.etiquetage",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32011R1007",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Dénominations des fibres textiles et étiquetage de la composition. Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2023/1464",
+      "title": "Règlement (UE) 2023/1464 de la Commission du 14 juillet 2023 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne le formaldéhyde et les substances libérant du formaldéhyde",
+      "date": "2023-07-14",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R1464",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "REACH annexe XVII : restriction du formaldéhyde et des donneurs de formaldéhyde (articles, dont textiles). Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2024/2462",
+      "title": "Règlement (UE) 2024/2462 de la Commission du 19 septembre 2024 modifiant l’annexe XVII du règlement (CE) no 1907/2006 du Parlement européen et du Conseil en ce qui concerne l’acide undécafluorohexanoïque (PFHxA), ses sels et les substances apparentées au PFHxA",
+      "date": "2024-09-19",
+      "scope": "export",
+      "themes": [
+        "tex.substances_chimiques",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32024R2462",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "REACH annexe XVII : restriction des PFHxA (PFAS) — textiles grand public, emballages alimentaires… Consulter la version consolidée."
+    },
+    {
+      "ref": "Règlement (UE) 2018/848",
+      "title": "Règlement (UE) 2018/848 du Parlement européen et du Conseil du 30 mai 2018 relatif à la production biologique et à l’étiquetage des produits biologiques, et abrogeant le règlement (CE) no 834/2007 du Conseil",
+      "date": "2018-05-30",
+      "scope": "export",
+      "themes": [
+        "alim.bio_signes_qualite",
+        "exp.watchlist_ue"
+      ],
+      "source": "EUR-Lex",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0848",
+      "lang": "fr",
+      "vigueur": "en_vigueur",
+      "verifie_le": "2026-12-05",
+      "verifie_par": "indicateur EUR-Lex « En vigueur » lu le 2026-12-05 — à confirmer par un consultant SGS",
+      "note": "Production biologique et étiquetage bio (importations des pays tiers). Consulter la version consolidée."
+    }
+  ]
+}
