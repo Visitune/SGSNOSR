@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-08T17:04:44Z",
+  "generated_at": "2026-12-09T19:19:05Z",
   "daily_available": true,
   "domains": {
     "alim": "Sécurité sanitaire des aliments",
@@ -166,6 +166,134 @@
   ],
   "articles": [
     {
+      "id": "67a06c966bcfd5270b534910",
+      "source": "EUR-Lex",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "nouveau_texte",
+      "corpus_refs": [],
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026H2698",
+      "title": "Commission Recommendation (EU) 2026/2698 of 8 December 2026 on the monitoring of mineral oil hydrocarbons in food",
+      "summary": "",
+      "lang": "en",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — mineral oil"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "08f380fcd01ad94aebf6269a",
+      "source": "EUR-Lex",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "mise_a_jour",
+      "corpus_refs": [],
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2696",
+      "title": "Commission Implementing Regulation (EU) 2026/2696 of 8 December 2026 amending Regulation (EC) No 333/2007 as regards the methods of sampling and analysis for the control of levels of mineral oil hydrocarbons in foodstuffs",
+      "summary": "",
+      "lang": "en",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — mineral oil"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "f153ea24e8ea925487b49653",
+      "source": "EUR-Lex",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "mise_a_jour",
+      "corpus_refs": [
+        "Règlement (UE) 2023/915"
+      ],
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026R2695",
+      "title": "Commission Regulation (EU) 2026/2695 of 8 December 2026 amending Regulation (EU) 2023/915 as regards maximum levels of mineral oil aromatic hydrocarbons in food",
+      "summary": "",
+      "lang": "en",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim",
+        "export"
+      ],
+      "themes": [
+        "exp.watchlist_ue",
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Watchlist UE pour les exportateurs tunisiens — 2023/915",
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — mineral oil"
+      ],
+      "severity": "MEDIUM",
+      "severity_reason": "Modifie ou cite un texte du corpus de base : Règlement (UE) 2023/915",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "933b4677db667c9298564b34",
+      "source": "RappelConso",
+      "source_type": "gov_fr",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24230/interne",
+      "title": "Rappel — voxorai qj-26 adjustable open ring, 18 carat gold finish, gold coin pattern, trendy, ideal for instagram, minimalist and stackable (voxor ai)",
+      "summary": "Catégorie : vêtements, mode, epi / bijouterie. Motif : des inspections récentes ont mis en évidence un relargage excessif de nickel, dépassant le seuil réglementaire. le nickel peut provoquer des réactions cutanées allergiques.. Risque : risque chimique.",
+      "lang": "fr",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — vetements, mode, epi / bijouterie. motif : des inspections r"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
+      "countries_origin": [],
+      "categories_produit": [
+        "vêtements, mode, epi",
+        "bijouterie"
+      ],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "9b850864b33f31f886c3a5ee",
       "source": "JORT",
       "source_type": "gov_tn",
@@ -316,6 +444,38 @@
       "contenu": []
     },
     {
+      "id": "e978d1f074e0346431784fc0",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.2903/j.efsa.2026.11263",
+      "title": "Safety evaluation of an extension of use of the food enzyme α-amylase from the genetically modified Bacillus licheniformis strain NZYM-AV",
+      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. DOI 10.2903/j.efsa.2026.11263. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.additifs"
+      ],
+      "theme_reasons": [
+        "Additifs, auxiliaires technologiques, arômes — food enzyme"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.11263"
+      ],
+      "contenu": []
+    },
+    {
       "id": "9cb0fbaa74c55ac7ab88c761",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -341,6 +501,36 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « وحجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "3e65edbed0b47564977431c6",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://www.msn.com/fr-xl/afrique-du-nord/tunisie-actualite/830-kg-de-viandes-et-de-poissons-impropres-%C3%A0-la-consommation-saisis-%C3%A0-gafsa/ar-AA2iUtn1",
+      "title": "830 kg de viandes et de poissons impropres à la consommation saisis à Gafsa",
+      "summary": "⏱ 1 min de lectureLes équipes de contrôle sanitaire de l’Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) à Gafsa ont effectué 83 visites d’inspection au cours du mois de ... Article de presse (La Presse de Tunisie on MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-12-05",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -576,6 +766,39 @@
       "contenu": []
     },
     {
+      "id": "20f2bc773d94dda7a924f77a",
+      "source": "RappelConso",
+      "source_type": "gov_fr",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
+      "title": "Rappel — roulade pistache fe (leclerc dainville)",
+      "summary": "Catégorie : alimentation / viandes. Motif : aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp. Risque : aflatoxines. alerte européenne rasff sur pistaches contenues dans les roulades pistaches",
+      "lang": "fr",
+      "published_at": "2026-12-03",
+      "collected_at": "2026-12-05T18:30:25Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — aflatoxine"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
+      "countries_origin": [],
+      "categories_produit": [
+        "alimentation",
+        "viandes"
+      ],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "8c159624634910d4e7c6d616",
       "source": "Horizon Scan — actualités",
       "source_type": "news",
@@ -670,39 +893,6 @@
       "contenu": []
     },
     {
-      "id": "20f2bc773d94dda7a924f77a",
-      "source": "RappelConso",
-      "source_type": "gov_fr",
-      "scope": "export",
-      "nature": "rappel",
-      "corpus_refs": [],
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne",
-      "title": "Rappel — roulade pistache fe (leclerc dainville)",
-      "summary": "Catégorie : alimentation / viandes. Motif : aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp. Risque : aflatoxines. alerte européenne rasff sur pistaches contenues dans les roulades pistaches",
-      "lang": "fr",
-      "published_at": "2026-12-03",
-      "collected_at": "2026-12-05T18:30:25Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.contaminants"
-      ],
-      "theme_reasons": [
-        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — aflatoxine"
-      ],
-      "severity": "CRITICAL",
-      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
-      "countries_origin": [],
-      "categories_produit": [
-        "alimentation",
-        "viandes"
-      ],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "d32b0815ddfcbfe1772bb07a",
       "source": "Études textile (Europe PMC)",
       "source_type": "science",
@@ -760,6 +950,39 @@
       "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
       "countries_origin": [],
       "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "feced4f12ff9956c5473478a",
+      "source": "RappelConso",
+      "source_type": "gov_fr",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+      "title": "Rappel — mélange salade la croquante (daco bello)",
+      "summary": "Catégorie : alimentation / fruits et légumes. Motif : présence de pesticides à une teneur supérieure à la règlementation en vigueur.. Risque : dépassement des limites autorisées de pesticides.",
+      "lang": "fr",
+      "published_at": "2026-12-02",
+      "collected_at": "2026-12-05T18:30:25Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.pesticides"
+      ],
+      "theme_reasons": [
+        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — pesticides"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
+      "countries_origin": [],
+      "categories_produit": [
+        "alimentation",
+        "fruits et légumes"
+      ],
       "dangers": [],
       "refs": [],
       "contenu": []
@@ -919,39 +1142,6 @@
       "contenu": []
     },
     {
-      "id": "feced4f12ff9956c5473478a",
-      "source": "RappelConso",
-      "source_type": "gov_fr",
-      "scope": "export",
-      "nature": "rappel",
-      "corpus_refs": [],
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
-      "title": "Rappel — mélange salade la croquante (daco bello)",
-      "summary": "Catégorie : alimentation / fruits et légumes. Motif : présence de pesticides à une teneur supérieure à la règlementation en vigueur.. Risque : dépassement des limites autorisées de pesticides.",
-      "lang": "fr",
-      "published_at": "2026-12-02",
-      "collected_at": "2026-12-05T18:30:25Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.pesticides"
-      ],
-      "theme_reasons": [
-        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — pesticides"
-      ],
-      "severity": "CRITICAL",
-      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
-      "countries_origin": [],
-      "categories_produit": [
-        "alimentation",
-        "fruits et légumes"
-      ],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "c402dd53f8be39f4af2b0102",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -977,6 +1167,39 @@
       "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « intoxications alimentaires »)",
       "countries_origin": [],
       "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "b3e65e54822318f28142e1ed",
+      "source": "RappelConso",
+      "source_type": "gov_fr",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24224/interne",
+      "title": "Rappel — jus de pomme 1l (la cabane à jus)",
+      "summary": "Catégorie : alimentation / boissons non alcoolisées. Motif : présence de patuline. Risque : autres contaminants biologiques. présence d'un taux trop élevé de patuline pouvant engendrer dans le cas d'une consomation quotidienne à forte dose des effets néfastes sur la santé.",
+      "lang": "fr",
+      "published_at": "2026-12-01",
+      "collected_at": "2026-12-05T18:30:25Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — patuline"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
+      "countries_origin": [],
+      "categories_produit": [
+        "alimentation",
+        "boissons non alcoolisées"
+      ],
       "dangers": [],
       "refs": [],
       "contenu": []
@@ -1042,36 +1265,67 @@
       "contenu": []
     },
     {
-      "id": "b3e65e54822318f28142e1ed",
-      "source": "RappelConso",
-      "source_type": "gov_fr",
+      "id": "1abae3ebd38bf3665e2a10b2",
+      "source": "Études textile (Europe PMC)",
+      "source_type": "science",
       "scope": "export",
-      "nature": "rappel",
+      "nature": "etude",
       "corpus_refs": [],
-      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24224/interne",
-      "title": "Rappel — jus de pomme 1l (la cabane à jus)",
-      "summary": "Catégorie : alimentation / boissons non alcoolisées. Motif : présence de patuline. Risque : autres contaminants biologiques. présence d'un taux trop élevé de patuline pouvant engendrer dans le cas d'une consomation quotidienne à forte dose des effets néfastes sur la santé.",
-      "lang": "fr",
+      "url": "https://doi.org/10.1021/acs.est.6c07646",
+      "title": "Per- and Polyfluoroalkyl Substances (PFAS) in Textiles: Attributing the Fluorine Inventory via Polymer-Specific Analysis",
+      "summary": "Étude publiée dans « Environ Sci Technol ». Auteurs : Ramamurthy R, Glover CM, Munoz G, Sauvé S, Liu J.. DOI 10.1021/acs.est.6c07646. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
       "published_at": "2026-12-01",
-      "collected_at": "2026-12-05T18:30:25Z",
+      "collected_at": "2026-12-05T19:06:11Z",
       "domains": [
-        "alim"
+        "tex"
       ],
       "themes": [
-        "alim.contaminants"
+        "tex.substances_chimiques"
       ],
       "theme_reasons": [
-        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — patuline"
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — pfas) in textiles"
       ],
-      "severity": "CRITICAL",
-      "severity_reason": "Rappel produit — chaque entrée du jeu RappelConso est un rappel (source officielle DGCCRF)",
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
       "countries_origin": [],
-      "categories_produit": [
-        "alimentation",
-        "boissons non alcoolisées"
-      ],
+      "categories_produit": [],
       "dangers": [],
-      "refs": [],
+      "refs": [
+        "DOI 10.1021/acs.est.6c07646"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "fbcd4ad740c66e214ee24270",
+      "source": "Études textile (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.1021/acs.analchem.6c07260",
+      "title": "Linkage Hydrophosphonylation-Mediated Fabrication of Hollow Phosphonic Acid-Functionalized Covalent Organic Frameworks for Highly Efficient Enrichment and Detection of Organochlorine Pesticides",
+      "summary": "Étude publiée dans « Anal Chem ». Auteurs : Yu Q, Zhang W, Zheng J, Gu Q, Xie S, Zhu S, Wu X, Zhang L.. DOI 10.1021/acs.analchem.6c07260. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-01",
+      "collected_at": "2026-12-05T19:06:11Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.pesticides_biocides"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : pesticides, biocides, polluants organiques persistants — fabrication of hollow phosphonic acid-functionalized covalen"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.1021/acs.analchem.6c07260"
+      ],
       "contenu": []
     },
     {
@@ -1128,36 +1382,6 @@
       ],
       "severity": "MEDIUM",
       "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "55c631bd4150dc54e013a56d",
-      "source": "Horizon Scan — actualités",
-      "source_type": "news",
-      "scope": "export",
-      "nature": "actualite",
-      "corpus_refs": [],
-      "url": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors",
-      "title": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
-      "summary": "Publié par Food Safety News (News / Outbreak). Danger cité : Salmonella spp.. Actualité relayée par Food Safety Horizon Scan — vérifier la source.",
-      "lang": "en",
-      "published_at": "2026-11-30",
-      "collected_at": "2026-12-05T19:06:11Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.pesticides"
-      ],
-      "theme_reasons": [
-        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — pesticides"
-      ],
-      "severity": "CRITICAL",
-      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « salmonell »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -1231,6 +1455,36 @@
       "contenu": []
     },
     {
+      "id": "55c631bd4150dc54e013a56d",
+      "source": "Horizon Scan — actualités",
+      "source_type": "news",
+      "scope": "export",
+      "nature": "actualite",
+      "corpus_refs": [],
+      "url": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors",
+      "title": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
+      "summary": "Publié par Food Safety News (News / Outbreak). Danger cité : Salmonella spp.. Actualité relayée par Food Safety Horizon Scan — vérifier la source.",
+      "lang": "en",
+      "published_at": "2026-11-30",
+      "collected_at": "2026-12-05T19:06:11Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.pesticides"
+      ],
+      "theme_reasons": [
+        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — pesticides"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « salmonell »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "c55838e3162c9e250224ba9d",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -1291,36 +1545,6 @@
       "contenu": []
     },
     {
-      "id": "fbdedc8b272ddd530cdf27c6",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://africanmanager.com/saisie-dune-grande-quantite-de-viande-rouge-impropre-a-la-consommation/",
-      "title": "Saisie d’une grande quantité de viande rouge impropre à la consommation",
-      "summary": "Les équipes de contrôle relevant de l'Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) au Kef ont saisi 333 kilogrammes de ... Article de presse (African Manager) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
-      "published_at": "2026-11-27",
-      "collected_at": "2026-12-05T19:40:49Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
-      ],
-      "severity": "HIGH",
-      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "e58bab92c32ea72bfd973d44",
       "source": "RASFF",
       "source_type": "gov_eu",
@@ -1348,68 +1572,6 @@
       "categories_produit": [],
       "dangers": [],
       "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "b7ab2dc9f3b3ad30950f2174",
-      "source": "EUR-Lex",
-      "source_type": "gov_eu",
-      "scope": "export",
-      "nature": "mise_a_jour",
-      "corpus_refs": [],
-      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)",
-      "title": "Berichtigung der Verordnung (EU) 2025/40 des Europäischen Parlaments und des Rates vom 19. Dezember 2024 über Verpackungen und Verpackungsabfälle, zur Änderung der Verordnung (EU) 2019/1020 und der Richtlinie (EU) 2019/904 sowie zur Aufhebung der Richtlinie 94/62/EG (ABl. L, 2025/40, 22.1.2025)",
-      "summary": "The corrigendum does not concern the English version.",
-      "lang": "en",
-      "published_at": "2026-11-27",
-      "collected_at": "2026-12-05T18:30:25Z",
-      "domains": [
-        "export"
-      ],
-      "themes": [
-        "exp.watchlist_ue"
-      ],
-      "theme_reasons": [
-        "Watchlist UE pour les exportateurs tunisiens — 2025/40"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "17b4ba20e2d01e025816a5a1",
-      "source": "EFSA Journal (Europe PMC)",
-      "source_type": "science",
-      "scope": "export",
-      "nature": "etude",
-      "corpus_refs": [],
-      "url": "https://doi.org/10.2903/j.efsa.2026.10946",
-      "title": "Safety evaluation of the food enzyme stem bromelain from Ananas comosus (L.) Merr",
-      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. Accès libre. DOI 10.2903/j.efsa.2026.10946. Information scientifique : ni texte réglementaire ni obligation.",
-      "lang": "en",
-      "published_at": "2026-11-27",
-      "collected_at": "2026-12-05T19:06:11Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.additifs"
-      ],
-      "theme_reasons": [
-        "Additifs, auxiliaires technologiques, arômes — food enzyme"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [
-        "DOI 10.2903/j.efsa.2026.10946"
-      ],
       "contenu": []
     },
     {
@@ -1507,6 +1669,98 @@
         "alimentation",
         "boissons non alcoolisées"
       ],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "17b4ba20e2d01e025816a5a1",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.2903/j.efsa.2026.10946",
+      "title": "Safety evaluation of the food enzyme stem bromelain from Ananas comosus (L.) Merr",
+      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. Accès libre. DOI 10.2903/j.efsa.2026.10946. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-11-27",
+      "collected_at": "2026-12-05T19:06:11Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.additifs"
+      ],
+      "theme_reasons": [
+        "Additifs, auxiliaires technologiques, arômes — food enzyme"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.10946"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "fbdedc8b272ddd530cdf27c6",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://africanmanager.com/saisie-dune-grande-quantite-de-viande-rouge-impropre-a-la-consommation/",
+      "title": "Saisie d’une grande quantité de viande rouge impropre à la consommation",
+      "summary": "Les équipes de contrôle relevant de l'Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) au Kef ont saisi 333 kilogrammes de ... Article de presse (African Manager) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-11-27",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "b7ab2dc9f3b3ad30950f2174",
+      "source": "EUR-Lex",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "mise_a_jour",
+      "corpus_refs": [],
+      "url": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32025R0040R(08)",
+      "title": "Berichtigung der Verordnung (EU) 2025/40 des Europäischen Parlaments und des Rates vom 19. Dezember 2024 über Verpackungen und Verpackungsabfälle, zur Änderung der Verordnung (EU) 2019/1020 und der Richtlinie (EU) 2019/904 sowie zur Aufhebung der Richtlinie 94/62/EG (ABl. L, 2025/40, 22.1.2025)",
+      "summary": "The corrigendum does not concern the English version.",
+      "lang": "en",
+      "published_at": "2026-11-27",
+      "collected_at": "2026-12-05T18:30:25Z",
+      "domains": [
+        "export"
+      ],
+      "themes": [
+        "exp.watchlist_ue"
+      ],
+      "theme_reasons": [
+        "Watchlist UE pour les exportateurs tunisiens — 2025/40"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
+      "countries_origin": [],
+      "categories_produit": [],
       "dangers": [],
       "refs": [],
       "contenu": []
@@ -1664,6 +1918,36 @@
       "contenu": []
     },
     {
+      "id": "0dcbe7b0b3067d7cb9277837",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi2gVBVV95cUxNamNZQ2t3UUxHZVowLU9LTTNhcmxSVFNnT1IzTlZHOWN0emFsYWRGMm0zQ2xCN3FFaGM5eW9xVjY1ZmhpM25wMXBoR1hEdW9DSC1OdDVlZmkzTXU5VjRucHp3aFZZcEZjQlJ3Nl9DdFRVWVI0d2dVZmo5X20zRllMbU9LdXJ0ZEpna2RiVzBodzdJWTBCZFlKYzhoMzVDUGE5blNLeGF6bG90dnRMU2xtcUtGMEVkOW5uY3ZuVW1RZ3AzYUVkNW81TVJIVTYwd0Uxc3RBdGNSNnBab3VFTzZoNFpOWUIwLVc3YUtnV2VUUXNSd0syZ0tqcDhWc0MxdEZvMy1sU0VZOGw3TWxtZHRiSnFaeV9WZVdOSmM0eDlUQl9XLXZFZDNyODR5UnljbWEtVjBwNmYzaGRNZ296ejJpQ3NFbXQzVGFESTgzZ0JHVUtwWnFOaFhtMFpSZ2k0ZXRxSHFsdGY4WjVmMzdtbXcyT09Ud1VCSWRFUDJic0JyYktMb09zUlRUTlVkbTR3MjQtNTd0eFNndWt3SjcwdGlETGZ0Nkozb0RiQ25OR29BS2ZocTF2eTVmeUZnVHllV1BEaVJCODNjeFotV2czNkxPLTBmVERpU0paeWEyYW9zYzFiUHAxOVZlT1hyNDVYb2pBNzl5b0NvWXZyMFVFWmhOV3dCc0lwVWJOSU0zS2s4Ym9YVTlJclR4cGVObjJaaHRIS0k0RDhHZlc3aFlsZTlDd2FuVkczelRlaFhtWEtuTlNpRlhnWVZEcGlFcFNzUEF5UGtUN2lNeG5XYWlNLUMtYzlaZ3ZCcjRXVXpzcEJyLXJHN0RzcXpScmVKRGVaSUNZUkppOTZpVmtrazNnQU1RUW54ak42Sng1amlqS2lHRjlKc1VHOXd0em9JWDZINnI1cGw0QVhyYzRIbEVaYWpDZUZnakZ1a1dNTUpzcFlMcmZRZWlhd3AzUjBB0gHfBUFVX3lxTE0yaTBjX294azIxS3owT1hSQlNIZkZuMEROM2gwREdjZHJnV29MSE9RWWg1eks4UTFINXpRcnNJVHUwZ0hmTko2Q2JVOU1SUmpJX3Q3OG80WVQ4b1dDb1NhWDlwWDVtVGJfSFdGeURaMC0tbWFLZW53bTdOUTJMSXlBd19EbWw0R1dVd1pIZGNqR3hPM2pKNHVNdV9vTld0UXlXUW5WSXZXOW83RWRYajNIY3JOWjVnTy1WZnNJTDlMNkRlZWJYNmFJNmh6RXU2V3QwM3RSN0NJSjM5OGJVTmJCeEZWUEVGNzFwMFRFajRVYzA3ajNVTnIzak5zVXIzOE5rdUYyRnNpVnFZSjBrelNFTjFnMDl4d1hDdnFiRmlKdUh6LVFvbkdINFpSWXZCc1lFLXlSMThnRHoyNTA2YUFneUc2d0s4bHpWLUpGWVNrWUNQTXFKcTVmZlMxcTdSOVV4Wk9TeFhvbmQ2NmNoa3p5V0RQZVBjSGxIc0Z2UjROS0xFNm9QR0cwaTZZTHNPazdYRml5QnJWVVlMcmdlc2VHeGM1S21PSXJkVTEwUFp4TDhDSUZhaV9kZVVXUHBpRi1pbUxnU2dTazNOMzdIUmFwb0NzRkJBdnJSYjltM0lXY0lqY0JwS3BHeEF0c1Zub3gxOG9VZWNzNEUxLXJUb0haeHZWRjFjbTlqeWIwVGZvTnJpeUNkX1JqdmEyNGprU21lNzE1dHZKTnMtTE9xLXBsWE5icHp0OEtJVTZlTWwtYWpOSDl5V0dxVk14NEhlWVR1R2s4bzBKUWh6elM2WW9xZUJxYVBjQlVBUDd2cy1CX1NSQjlxYUJRdVBKa0x5NjRzdl9ySmtGVWhlSjhiN0IyMUw4dlJSclFDRHJtUmpxVldpcHd3MUlWZFNkaUs4RHg1amw1N3J6cFliOWs1OFpldVctNDE0YVZGMl9WekZKQjBNU05RN0o3ZnJZRUlQRQ?oc=5",
+      "title": "أريانة: غلق مطعمين وحجز كميات من المواد الغذائية خلال حملة مراقبة بحي النصر والمنزه",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-11-25",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « غلق »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "8d731e8c18d29bc5f12213af",
       "source": "EFSA Journal (Europe PMC)",
       "source_type": "science",
@@ -1729,68 +2013,6 @@
       "contenu": []
     },
     {
-      "id": "fbcd4ad740c66e214ee24270",
-      "source": "Études textile (Europe PMC)",
-      "source_type": "science",
-      "scope": "export",
-      "nature": "etude",
-      "corpus_refs": [],
-      "url": "https://doi.org/10.1021/acs.analchem.6c07260",
-      "title": "Linkage Hydrophosphonylation-Mediated Fabrication of Hollow Phosphonic Acid-Functionalized Covalent Organic Frameworks for Highly Efficient Enrichment and Detection of Organochlorine Pesticides",
-      "summary": "Étude publiée dans « Anal Chem ». Auteurs : Yu Q, Zhang W, Zheng J, Gu Q, Xie S, Zhu S, Wu X, Zhang L.. DOI 10.1021/acs.analchem.6c07260. Information scientifique : ni texte réglementaire ni obligation.",
-      "lang": "en",
-      "published_at": "2026-11-25",
-      "collected_at": "2026-12-05T19:06:11Z",
-      "domains": [
-        "tex"
-      ],
-      "themes": [
-        "tex.pesticides_biocides"
-      ],
-      "theme_reasons": [
-        "Textile / cuir : pesticides, biocides, polluants organiques persistants — fabrication of hollow phosphonic acid-functionalized covalen"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [
-        "DOI 10.1021/acs.analchem.6c07260"
-      ],
-      "contenu": []
-    },
-    {
-      "id": "b1b30d15aa8f45f57550e670",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "information",
-      "corpus_refs": [],
-      "url": "https://fr.allafrica.com/stories/202611240737.html",
-      "title": "Tunisie: Sécurité alimentaire - L'INSSPA prépare une plateforme numérique pour renforcer le contrôle",
-      "summary": "L'Instance Nationale de la Sécurité Sanitaire des Produits Alimentaires (INSSPA) prépare le lancement d'une plateforme numérique destinée à dématérialiser l'ensemble de ses opérations de contrôle et à ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
-      "published_at": "2026-11-24",
-      "collected_at": "2026-12-08T17:04:44Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "ec1f976b13443a5a653493bb",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -1844,6 +2066,36 @@
       ],
       "severity": "LOW",
       "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "88b8e6e6a7087d8fa216763b",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNSjNZcjM3S2NUS18zMFNiaFBDNnp3MW90NDUwS25Pcl9RcFpTVzZpb2RhUFh5NTFtM2Q2T2dXRkstUHkxWURZMDdXLUhaNXdfTzFZenBtb1NYV2d3MnlCMTM4Vkg1cUZLLWlQLVN1RDE0dG9qdlpyODNWLUlpdjVZWFdGbWNLNFZRUTVfRkdkYWpwZlVyZkIyLW95VXBHUnF2UURWZ0hoVEtfSXJBeDl3QUJRaDRXQzNHVTdLd0w5R3NFbkFWMXBMbVpEWHNUSHJjZjVDNGpIUmhSQUxnV1VZdWhUU2VmYTg2SVlWbE5vUlJqMjdCRnhmMlRZc1JOcmxFWmJXc3NuZ2pqdjE2YTNYMlJRLU44MUpNNW9mWWkxa3c4TktZczdpZWdvOTFqUDU2MkpROWh3T0d2TS1jejRfeGtJZzBDM19waFVGZWx6ZG96QnhWb2dEY3FiVGY5S3JsbC1SY2xQTVNISXk0M08tenFCS3lmX2hRLTM5bjJFRFh6U0FVLTB2czVVckRCckJMeXN2bUdYMG9LRk43cFozVUxqbzEwWXMzTXViTUJqZldhdEtwQ1Jkc2FRRlFjRUNZemRTbjZkT2xwV0k2bktnLUZ2R2piOWZfcE1SU0ZyNFNJbFF0TUNPeUtaem1ZSHI1R2dTNzROZURKMzdLNjBGWDFCV3hnN0QyeGI5WjJLTWU2dzZhQWthTU1RSkhmR0k4el9GN1hCU3dvNU8zXzZnVWV6eW80RE9kYTFV?oc=5",
+      "title": "هيئة السلامة الصحية: حجز أكثر من 1200 طن من المواد الغذائية منذ بداية السنة",
+      "summary": "Article de presse (JawharaFM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-11-24",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « حجز »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -1940,6 +2192,36 @@
       "refs": [
         "DOI 10.2903/j.efsa.2026.10418"
       ],
+      "contenu": []
+    },
+    {
+      "id": "b1b30d15aa8f45f57550e670",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://fr.allafrica.com/stories/202611240737.html",
+      "title": "Tunisie: Sécurité alimentaire - L'INSSPA prépare une plateforme numérique pour renforcer le contrôle",
+      "summary": "L'Instance Nationale de la Sécurité Sanitaire des Produits Alimentaires (INSSPA) prépare le lancement d'une plateforme numérique destinée à dématérialiser l'ensemble de ses opérations de contrôle et à ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-11-24",
+      "collected_at": "2026-12-08T17:04:44Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
       "contenu": []
     },
     {
@@ -2280,38 +2562,6 @@
       "contenu": []
     },
     {
-      "id": "1abae3ebd38bf3665e2a10b2",
-      "source": "Études textile (Europe PMC)",
-      "source_type": "science",
-      "scope": "export",
-      "nature": "etude",
-      "corpus_refs": [],
-      "url": "https://doi.org/10.1021/acs.est.6c07646",
-      "title": "Per- and Polyfluoroalkyl Substances (PFAS) in Textiles: Attributing the Fluorine Inventory via Polymer-Specific Analysis",
-      "summary": "Étude publiée dans « Environ Sci Technol ». Auteurs : Ramamurthy R, Glover CM, Munoz G, Sauvé S, Liu J.. DOI 10.1021/acs.est.6c07646. Information scientifique : ni texte réglementaire ni obligation.",
-      "lang": "en",
-      "published_at": "2026-11-19",
-      "collected_at": "2026-12-05T19:06:11Z",
-      "domains": [
-        "tex"
-      ],
-      "themes": [
-        "tex.substances_chimiques"
-      ],
-      "theme_reasons": [
-        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — pfas) in textiles"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [
-        "DOI 10.1021/acs.est.6c07646"
-      ],
-      "contenu": []
-    },
-    {
       "id": "41219ff84d8e573046a11aa3",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -2440,7 +2690,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFNfOERFN09MSzFtR3VONjl1TnU5eU9yakRWREZLeVFDOXBqa0ZsdFdVa0JvWXNEVG1kbHo0cXQ4UU9ydjdTVHJPT0dMZGV0dG13OTRBUGxyMXBjM0xJZmVqMEsydC1lSnQ4ZHRxMzI1N2xBSERvSGw1alNDeEI2UEtzNUVOUXUtTEFmbDdFZE9HNE9YaVZYLVRKa0xPZFE0SUZBQ1c4eXRxVVc0SHlZMmhfWXhGM2vSAbwBQVVfeXFMTWhfNzVmYktIX1V4TG5TU1ZpT0pGd05kdXlINGRDRlVNVHJwaE9EcDF2d0p3UHRBT3pjdDRRM0xJZGkwLXVzYVVmcmo2czI4QXkybjhLVGhyNXhRamZicmt1c1NFeHpkWFN1QkJ2VlRMbWNFdzhWbE5qYS01WFd6MUxjYm1JWlRsSmJ0eTdaa1ZiaTVtS3NsWkZzdWs3YlpadFc1THNXdWNWMHVKVWFVY25OYWl5R2FmdmhoMUM?oc=5",
       "title": "Destruction de 92 tonnes de denrées alimentaires impropres",
-      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Réalités Magazine, Mosaique FM.",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Réalités Magazine, المصدر تونس.",
       "lang": "fr",
       "published_at": "2026-11-17",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -5653,6 +5903,36 @@
       "contenu": []
     },
     {
+      "id": "f0643f09a463decb100165fa",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKYmxpOHZVWnN5LWdmcjFrZW9fUEpZLTF1QjkwMFlzNGlkWTkwMXVseDBaQm43ZDA4Qi0yM2paNTI4YnBCVXp5ZDA2Y1V1Vno5WUc5a3d3?oc=5",
+      "title": "رئيس هيئة السلامة الصحية: الزقوقو المتداول في المسالك المنظمة سليم",
+      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-08-17",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "58099795bab36c345dc91c01",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -5723,7 +6003,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMTNUTVVjMnFZc3lmUkQ5bUwwRWJqRVBfYnNHLWJSMlkwV3ZIczBoOFFLU2NMRm81XzNWQXZ2amxfdGxabXRjRUI0VkpsZFdVRW52UTFHa2lZRGlHdjJSOU85Wm95cElmcUUzMjRLZ0JXUy1NOHllTUpmUmRHZFRLMnFpMHQ1bzluU0xzZHFzeXhyWmdXeDZfSkxfZGdhRHdzQVJVRmh3RGtDcVA5My0tZXROVU1EMmc5Q0FPOGdvdndRQzJxSEtJbHE5OGlzaGZqZnRNLV93TktUXzRBUmNqYnJ6bm1tVmVQR3NsQWdyeGJUdnJQcDA0Z2NfRThCTW1JTUp1TTZfSHVaX3lGY3NuazdkaUVVMTlaWHN0c0xIaVE2azJtam1UUnhMRG4yOE5hdm1sZ0ZhZWwzVVFzdnA1ZjctM2gzYlRoRnJuV3JlQ2dVZHNOUkFiZXE3eWd0VkpvMVZ6dHRTa1pzclNOUGVhMEszakhrNVpfR2ZVU2dJNi0tT1RGb0R1MUhkTmp2d3g2ZDg2SG9LejVyUHc2bnhrM2FvS2xLa0dJak9JUVhMQ3RpZUlra1M1OVU3RUh6RlhTRjVoMFl0c3RpRnE3TTRBVjdnd3EyVzNxM3ZhdVkwYUI1NVpzUFJWSHVOZWxaaEhya3Fn?oc=5",
       "title": "حجز أكثر من 110 أطنان من الأغذية غير الآمنة خلال شهرين!",
-      "summary": "Article de presse (Mosaique FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : جريدة الصباح نيوز, Nessma TV.",
+      "summary": "Article de presse (Mosaique FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-07-19",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -6484,6 +6764,66 @@
       "contenu": []
     },
     {
+      "id": "7bb205b0734d1ef8eaa08fc4",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNWm9fLUhnekRjaXVSNFNTSmpxN01wenIzcXUwaUF6UmJHMHFBcllUMmVmMjRySnlndms4SWdxcERMaGtlajhqbjg4ZXg0bUw3R2ZhdFExSDBtd3A2TTMyWHVva1N6dFNybmc3T0syTUhVM1VoNFlkMDJrMzJORjJIaWZlNm9tT2lDbFJEU1YzRzZtTlBDSDJzQktydHlzazVFbnRyU0JFVnN0Y2FQM0tMbmxzaG1KbUZ3M0hXQ2tlZTYyeWRRVU1FaVI2TGV0SHFub2FCajdNY1o4SE4xN1RsMUJqTXAzdkl0Qmg5UjNkUXYtemNvcFg2c21LMGg2ZlRIUjlUcjFPUkd5STZfcTFkQlR5M2JSVEZxcmQySE1hTlg3MnU4VUdhTkdKalRlclhmM0ZBT3ZROFRyb08zRmlkMmpicE0wcWNwNmlHeGx3ek1NQk5IWEYtemxIb1E4RnNSeGVwTEF2bU8wQXMxWkw4SUphcVlYSXdESlVZb0Y2Y1QyWHRrM0FuZU02WmhhT09DUExrYlMxbVlHYjJPOFdlUjAzbHBzZkl0WnBjVWF4MDY5V2xBQnZZUHhZZ2lwa2RiOGdmdmZB?oc=5",
+      "title": "هيئة السلامة الصحية تحذر من مياه تُباع عبر شاحنات متجولة",
+      "summary": "Article de presse (Réalités Magazine) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-06-14",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "b2239faae81a61335fcc030c",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPc3A2WXhVaXo5cU5XWGx2UWkzLTQzQkhsRVE1SWd2Vm9FTllmUzh5UFBJSjJpLTJqbW5ua0xTOEVfb0xrSXlIcHo0VDd1ZTZ4dks3anZ5Mi12UXY0M2V4RTJhTkZFdVlQVXk0T2QzLXRnZG15SEtOSHJKRGVxS0JFbC1seTc2S2Z0aFlESmNQWG1tRjM0Wl9UdzBMUHpJU0FGczNNSGxaY1Z6eFRJY2pVX1FJR0xxbUNLWWJjV1QyTzlQUm01V1Jmdklta1Z5ZUlha0pCQm9WVHdVTlVMOTBVNHNCNS1kNnpyRVU2ZERLb21SOUFsT0ZsQkMxMTFDYnlSRjg5NkxUS3UwUllRamdhckloMklSNlBJdWlzMlExMTRsb0pyRlF1T2VqSVRBakdrRHZlbUdHTUhtNDNsVnFPUU00bVBKZjQ0VFI2cnRKSUJmcnlxU1JOdmJuRWpnLW52QlRKNkVPWGVkZmRuN2JYVm9fTW9KRTgzM1lQY1l3WG1xc0FweWpoWEJxdldmZTYwMmJsbW0xM2JzQ21kWk1GU3dCeGE3T3RPX2ZqcTcybUxnd0JKMUpTdVhxWjd4WkdyYkhuc2liVnprdk9LOWpNbUhJT3lzODNJWXBWYUwycjNZa0x5ZFFMNkxvbW9QV3gteU9lUkhQdFJnTzViSUgtZTV5bTRuZUQyYjBCbWcyRnhjaGRpY3FYQ1RWQVVQbVRGZzQ3bEhiblIzdThkZVFFTVpvcXd2S3MtckwxdS1fQ1E1M2xyOGRRRmY1R2U3d9IB0wRBVV95cUxQTWZ2bkNWZ3Jia3cwdUlSbkFjQVc1SUR5d2VZbVRFSVpTTUpfTVRjWmxMbVUyRGYwV3AwaGZmbkRWMUUtTUVjclVMaElySEJETlJkTWMwbnBySWZKR1Z5bmJpb3VPWlloVERkV3FoY0diT2ZYQ1BLQjF4cmFjUUVBTmpScEp6Q0IzTzR1ejB5enBRbExVcWxLZ3hTQlA1X3VXSnBuTWFqQ0FlZUZ0NkFiWUFydmdnM0czbV9uOG9ILXNLMUJtUWNBQmpNc3ZjZFF4VFE0MG1hVHVOM2dETEViT0MyOXVmV3pheUlpU0RURE51OVNCUmFzenR4NlhSYWJMMXVSTHYxMWNxVW5pYVlzVzM5UmlhaDlSQlBreldNREpVQnplSzQ5QWxHU3dMdVVUM0xWS3laa0EyZHJNVkdDN0x6UmpmaXppUnc4VC1NR3EtZHA4RWRTUHVMWWpTN2hXdWFZNldmNTVkekhOTTVzWWpFb0p2dUZTRzUzOU1PcTJSMXRKb09LM0hmUW52WTRGOFllREJrak5mTnNQSmRKaWUtWWFqazZPVUVaNmlha1BhLUFLOXFydExiQmJlcU9yNWJoeXRDUV9Cdm82azBEM2tGUnBrLUN3RHZzVVVfT09abHFOUTF4ZUZtUmdkLUc3d0M3T3AxY3lkU2dYNXotYkM1eGE0SUxVY1RreFhZX1hQSVhRZzJQNk1XVGRTc0JIWUlpaW1iTFcxQVo2Y1dNSG9pTEV6aWhjWU9XWlk3T29GVlBBbDNMZjItQ1RpOU9wLXpj?oc=5",
+      "title": "نابل: هيئة السلامة الصحيّة تحذر من استهلاك المياه مجهولة المصدر",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-06-14",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "9c1385ccf0effd53858d2a58",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -6514,18 +6854,18 @@
       "contenu": []
     },
     {
-      "id": "7bb205b0734d1ef8eaa08fc4",
+      "id": "309c90129f1c2d6a618ddc93",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNWm9fLUhnekRjaXVSNFNTSmpxN01wenIzcXUwaUF6UmJHMHFBcllUMmVmMjRySnlndms4SWdxcERMaGtlajhqbjg4ZXg0bUw3R2ZhdFExSDBtd3A2TTMyWHVva1N6dFNybmc3T0syTUhVM1VoNFlkMDJrMzJORjJIaWZlNm9tT2lDbFJEU1YzRzZtTlBDSDJzQktydHlzazVFbnRyU0JFVnN0Y2FQM0tMbmxzaG1KbUZ3M0hXQ2tlZTYyeWRRVU1FaVI2TGV0SHFub2FCajdNY1o4SE4xN1RsMUJqTXAzdkl0Qmg5UjNkUXYtemNvcFg2c21LMGg2ZlRIUjlUcjFPUkd5STZfcTFkQlR5M2JSVEZxcmQySE1hTlg3MnU4VUdhTkdKalRlclhmM0ZBT3ZROFRyb08zRmlkMmpicE0wcWNwNmlHeGx3ek1NQk5IWEYtemxIb1E4RnNSeGVwTEF2bU8wQXMxWkw4SUphcVlYSXdESlVZb0Y2Y1QyWHRrM0FuZU02WmhhT09DUExrYlMxbVlHYjJPOFdlUjAzbHBzZkl0WnBjVWF4MDY5V2xBQnZZUHhZZ2lwa2RiOGdmdmZB?oc=5",
-      "title": "هيئة السلامة الصحية تحذر من مياه تُباع عبر شاحنات متجولة",
-      "summary": "Article de presse (Réalités Magazine) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
-      "published_at": "2026-06-14",
-      "collected_at": "2026-12-05T19:40:49Z",
+      "url": "https://fr.allafrica.com/stories/202606110498.html",
+      "title": "Tunisie: L'INSSPA déclare la guerre aux commerçants qui stockent les boissons au soleil !",
+      "summary": "Face aux risques graves pour la santé des consommateurs, l'INSSPA, gendarme de la sécurité alimentaire menace les commerçants et les transporteurs négligents de lourdes sanctions. À l'orée de la ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-06-11",
+      "collected_at": "2026-12-09T19:19:05Z",
       "domains": [
         "alim"
       ],
@@ -6664,15 +7004,15 @@
       "contenu": []
     },
     {
-      "id": "71d11c5edc088183bdbc156b",
+      "id": "29bba0aedfc1c30e3291ad5d",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOeFNtN3k2WmpTa3pNWGVuY3BQNzlRZktyeS10emVXMk5xT1E0aWt2WGo1Q21OZXppbk8wQUN4VGMteWItc3l2YThHZGt3SHZfMi1VeHRCbjZzWDFjek5iaVlVV2hDeXpmSDhRa0M2Q1NQbmRSc1hDMktpMzk5RGFrSm1oaEpueGhsRGtJbEF2UmFQc2VPclRsYWNCRnpHWWhOTUh2dVNTc2cxRzBxNTc2YWlCNzNSZ2dqWFplczQwYjFJbGhpZWh2VmdPY0w0MkR0eDhpaVN6MXpLRWlxdWJzd3FvQlFLUkY4ZWNkWjI4ZVFTWTgwUnk5bklVU0x2LXJrNmJxQ2RFUzFDTDB5RDZZeEFGd0ZwU1FXT2xULTBrcnVDSVFOVC1UUEtaWjd0LURZdzNsaDJ2S1ktTUdIcEtDdVJiMmx3NlJSaVlWMjBNcG5INVFmMmFSa01HV1pBRE5TcnZFZS1ab2FKX1IyWEN4RjRnUXRFLXVBV3VGOUhoaXMtaHRTMi1KWGVDWldsYlZxaWhaQVFMSERScmNVRkFZbUg2XzlOaW5UYmNBcThPTHdkVzFkcGE2Nnd3S05zSld2M3lNWmFwV0cwVXhWZk91dUZ5S3BBRnRiWm9fRER2Y1RrY2tUUHRaek1vSVJwQmthbXBIV3hmY2xfUGhzb1FYSmNtOGRxYWQ1NG9SUnBwcDlDS0dMalNIbG9FZ0xBalh3dTdtYXFERF80cDVWTXphaEZ3QWt1ekZURWctWkxlR2kzcUdFXy1ybFp2YUNkblMxbzY5cFlnblQ1dmhSTG5ENVkwS3FWbVVRTWFwTGI1Q3VlQQ?oc=5",
-      "title": "هيئة السلامة الصحية تُؤكّد على احترام شروط نقل وعرض المياه والمشروبات",
-      "summary": "Article de presse (Mosaique FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxOZEpCMFJJeEpPODZ4dmsxQVdJZjBNX2k0eHVkR2xVT19uV0N5SlNjT2ExN1hndV9xSDQ0MkNPcHhnZDhYZmpDLXVucndZekRubEtRYzROeENuRUVSX2lQUGxCZUgxRXZvOEt2VFFpSW1oUnlzVTVYNzFWSUpMc1ZiNGVnYVFfTWoySXc1MVNxMzRZU2Ffd2hyalF6OGNWaVlRd19FTWpyOHJBY3pfbkNqSEN0OHRCcGk2QzVnOVd3c2pWYmFzaVZyVDRyczBjRExPREZqaHpFY0hiUEU0TUJ6LVotOXc3Q0Fwc3V6d2lUVkFwMTNoNzBiSjcwLXBUbzVHUUVtRFJoN3pSUDNjbUdFZkdXaml3eFJUNUVVakthVy1WNmJhQ2FyR2JEakFxWjQzblNrcXpPZU55SG9aVlJrZVYweElEMmIxMXFfRUNRQ3UtdzlVcExjSzhRelF4dnpyOWtTQUNwRmNXN09pbm5FeHZfZHNDVExoVy1FQ0I4ZWx1ajlWZk5LR3hpM21veDBrYjJka3lYMEdfSGVYNE96Y2dZRGlkNl9wdUtJUVVzQWdvZ0RkR1RmLXNwc1FPRkNyQjBaU295eHd1b1ZfT0tsV3VPZ0ZDNE50Sjg1WnJZR203VDFRTmRoOUJmeXUwVjExVkRRSnMycHhuR0ZBSnN4ajN0eUVDT1lTN2pnOUVvSkpfRHpWalVydGtDTERpN0o5UFFEcG5ncHBUU3lBSldvUUJ6TGkxaDJiRlhCanNrQzBDWUw4MTFIWWxvWGJsRUg3b1VKdE9TclNwdXowSm5ORFJWNlRwVTNKT1ZSZDJEOEk2bTFJTUNmamRzVWpqem5BQjd5czh4MDVRUUl5bG1uam9aMzFnMHVhRVFOSkJCRTNIbm1JNXZ1NnVOY0Y1bUxuNWpPSERuTmgySVHSAcAFQVVfeXFMT2pnRTVPcVZYN0RtZlFwR1l2Yzk4SjM4UHJuVHJPYXRKaE5CZEJoVXRLZzgyNUtIN1RXVUtSeW1tUEZvSUtoZENOSnE4NmgweTRaU0NzWUhMbV84RFBrSW5wTk8tQ21DQ2dnWmRoVWlGRHpJZEVjdEhqQWRJY0FGcWNHakd5V0VGcnNUZ05kMjlCNlhiN2tnMm12aWp2RDhQSjBCMUZtZ243OHdxLXB4UGtJc2EwSlhzWTBKNl9GalVvdS1wdjlFTzJuQS1uUnhaeTg5Z0dyUGhTNThnTFdPNlJQTHdSb3I3ZVpuTFBtZkQ5bmM0WFg5aDU3YllsY3k0SXZJRjc0elN0RjZ5Y2JpWEZHWkwzcVh0bGVPVGZQcy1BTUIwT2lEZmMwOWxVUHpXOVY5N2xtc2dNUXA5MnEtNUFuaXBBbGF5Qks5N2t2RzNsVjVPX2p4bmowb1RKcnVycVF6WWVSazk5VFg5X2xHSlBPSS1RbjU0TkN1WS10TGY4WThlc2FiVjBiMTBmWXpjU25ScHY2SV9wQkRJdDZzVGpLZDRMVEc3VFJDTFJXVDgzVXZDU0NqZGxzNGlRYld0NUh3N1htSUs2ZHFRVDB0aF93TmFHT0ZWZUFOZEFWeld6cFVKVDFaSkZQZzJKSGJwSlBoYzNmQ1VoWFVxUll3M25qQVYtRDBuYlRDRHdob1VPVnZCY3RFTUdqeGRLWUNmS2dPNkkydmlnX3JXOGxfUy1SeEFfSFU5dDg3WXlyN3BpMjN2clc2Zno3X3NlbVNlcktDMXNNbnpHVkdWZ011R0M1Ni05RjZrbkdyTm9maXBqRjJfTy1ZNWFBYzNVRzBqUURHMXlhOGl5Z3BQdGJ0UThobHljTTlMendremdNVG9TV2NYZjNGM052QjhqNVVFV3VqUUZKNXl5dFQ4WlYwQ0U?oc=5",
+      "title": "هيئة السلامة الصحية تحذّر من نقل و عرض المياه والمشروبات الغازية تحت أشعة الشمس",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-06-10",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -6694,15 +7034,45 @@
       "contenu": []
     },
     {
-      "id": "29bba0aedfc1c30e3291ad5d",
+      "id": "3adb57410095648a162b1d5f",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMiuwVBVV95cUxOZEpCMFJJeEpPODZ4dmsxQVdJZjBNX2k0eHVkR2xVT19uV0N5SlNjT2ExN1hndV9xSDQ0MkNPcHhnZDhYZmpDLXVucndZekRubEtRYzROeENuRUVSX2lQUGxCZUgxRXZvOEt2VFFpSW1oUnlzVTVYNzFWSUpMc1ZiNGVnYVFfTWoySXc1MVNxMzRZU2Ffd2hyalF6OGNWaVlRd19FTWpyOHJBY3pfbkNqSEN0OHRCcGk2QzVnOVd3c2pWYmFzaVZyVDRyczBjRExPREZqaHpFY0hiUEU0TUJ6LVotOXc3Q0Fwc3V6d2lUVkFwMTNoNzBiSjcwLXBUbzVHUUVtRFJoN3pSUDNjbUdFZkdXaml3eFJUNUVVakthVy1WNmJhQ2FyR2JEakFxWjQzblNrcXpPZU55SG9aVlJrZVYweElEMmIxMXFfRUNRQ3UtdzlVcExjSzhRelF4dnpyOWtTQUNwRmNXN09pbm5FeHZfZHNDVExoVy1FQ0I4ZWx1ajlWZk5LR3hpM21veDBrYjJka3lYMEdfSGVYNE96Y2dZRGlkNl9wdUtJUVVzQWdvZ0RkR1RmLXNwc1FPRkNyQjBaU295eHd1b1ZfT0tsV3VPZ0ZDNE50Sjg1WnJZR203VDFRTmRoOUJmeXUwVjExVkRRSnMycHhuR0ZBSnN4ajN0eUVDT1lTN2pnOUVvSkpfRHpWalVydGtDTERpN0o5UFFEcG5ncHBUU3lBSldvUUJ6TGkxaDJiRlhCanNrQzBDWUw4MTFIWWxvWGJsRUg3b1VKdE9TclNwdXowSm5ORFJWNlRwVTNKT1ZSZDJEOEk2bTFJTUNmamRzVWpqem5BQjd5czh4MDVRUUl5bG1uam9aMzFnMHVhRVFOSkJCRTNIbm1JNXZ1NnVOY0Y1bUxuNWpPSERuTmgySVHSAcAFQVVfeXFMT2pnRTVPcVZYN0RtZlFwR1l2Yzk4SjM4UHJuVHJPYXRKaE5CZEJoVXRLZzgyNUtIN1RXVUtSeW1tUEZvSUtoZENOSnE4NmgweTRaU0NzWUhMbV84RFBrSW5wTk8tQ21DQ2dnWmRoVWlGRHpJZEVjdEhqQWRJY0FGcWNHakd5V0VGcnNUZ05kMjlCNlhiN2tnMm12aWp2RDhQSjBCMUZtZ243OHdxLXB4UGtJc2EwSlhzWTBKNl9GalVvdS1wdjlFTzJuQS1uUnhaeTg5Z0dyUGhTNThnTFdPNlJQTHdSb3I3ZVpuTFBtZkQ5bmM0WFg5aDU3YllsY3k0SXZJRjc0elN0RjZ5Y2JpWEZHWkwzcVh0bGVPVGZQcy1BTUIwT2lEZmMwOWxVUHpXOVY5N2xtc2dNUXA5MnEtNUFuaXBBbGF5Qks5N2t2RzNsVjVPX2p4bmowb1RKcnVycVF6WWVSazk5VFg5X2xHSlBPSS1RbjU0TkN1WS10TGY4WThlc2FiVjBiMTBmWXpjU25ScHY2SV9wQkRJdDZzVGpLZDRMVEc3VFJDTFJXVDgzVXZDU0NqZGxzNGlRYld0NUh3N1htSUs2ZHFRVDB0aF93TmFHT0ZWZUFOZEFWeld6cFVKVDFaSkZQZzJKSGJwSlBoYzNmQ1VoWFVxUll3M25qQVYtRDBuYlRDRHdob1VPVnZCY3RFTUdqeGRLWUNmS2dPNkkydmlnX3JXOGxfUy1SeEFfSFU5dDg3WXlyN3BpMjN2clc2Zno3X3NlbVNlcktDMXNNbnpHVkdWZ011R0M1Ni05RjZrbkdyTm9maXBqRjJfTy1ZNWFBYzNVRzBqUURHMXlhOGl5Z3BQdGJ0UThobHljTTlMendremdNVG9TV2NYZjNGM052QjhqNVVFV3VqUUZKNXl5dFQ4WlYwQ0U?oc=5",
-      "title": "هيئة السلامة الصحية تحذّر من نقل و عرض المياه والمشروبات الغازية تحت أشعة الشمس",
-      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://news.google.com/rss/articles/CBMi3ARBVV95cUxNX2daVnA1Sko4SUJ1WFlLeFJHYVhDeXVWUFoza051SHQ4OFhWTGpyX2FwMGhrbGFzREF3cE1IdHk2V1VNWTkxY0VJcTFYamNYWkdaaENpNjNwMkFiZkw4RFFmaExFV3AzWUtzLWVEVHpqTTRKZGhqTmtLLUZmYzYzVC00cTc5ZE5PYUk1UDJjeWlIU0hLMF9HVFlmcTc4Slk2WDRGWWhiNUxzNHVjVzlwN1FTTGtmU2dLVkRzTzFtNWsxNDVWUzhlWUFQbzRCRHRqUDhvZDJhMVVVODk4a3lZRWFzOUMxbGxMaUNFRjhkTS16WV9CeFVYVHhpYXptQjBtbWgzWHRCTHhpazEtU2NmbmJpSnFOOENjQVBhc1oyMl85SUxKY3NYbnZMdDNnOVkyUzM3bjNkWTJpQ1o1cHpZeGtUdGhCcDlJS3JCOE03YmRlcWNsOU5MR0l4RXIycXh3ZjZkUE5kSjlPWmlmWWJSMVJEemcyLTVTRVp6VzVfNnoxS29Sam1uVGpXUmU2Sl9ldVF1dmdIaTg0TFkwa0xROUJRUUlFN0FVUk9qUlhLN2R6THIxMWxhZnNTb2NIX1ZVRWo5NURKVFI3YmUwdXFpMUJUdHJiUW1lT0ZFODBlbUd3YW9oOVR0T0NfUjE4SGI2NnREbVFZSm5MczdMLTlEUTZFb3pobXNpUW5ndEpydlZDWTRnYkd3VXRxMUZUQlJqalV4MnluWlRXR1ctVGVBbDZrQVU0RmhqUjhQbVFxUlA1NEZlbjR2Q01CNElTM0lEbjdDVzREZDc2dnFp?oc=5",
+      "title": "هيئة السلامة الصحية تدعو لحماية المياه المعلبة والمشروبات من أشعة الشمس",
+      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-06-10",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "71d11c5edc088183bdbc156b",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxOeFNtN3k2WmpTa3pNWGVuY3BQNzlRZktyeS10emVXMk5xT1E0aWt2WGo1Q21OZXppbk8wQUN4VGMteWItc3l2YThHZGt3SHZfMi1VeHRCbjZzWDFjek5iaVlVV2hDeXpmSDhRa0M2Q1NQbmRSc1hDMktpMzk5RGFrSm1oaEpueGhsRGtJbEF2UmFQc2VPclRsYWNCRnpHWWhOTUh2dVNTc2cxRzBxNTc2YWlCNzNSZ2dqWFplczQwYjFJbGhpZWh2VmdPY0w0MkR0eDhpaVN6MXpLRWlxdWJzd3FvQlFLUkY4ZWNkWjI4ZVFTWTgwUnk5bklVU0x2LXJrNmJxQ2RFUzFDTDB5RDZZeEFGd0ZwU1FXT2xULTBrcnVDSVFOVC1UUEtaWjd0LURZdzNsaDJ2S1ktTUdIcEtDdVJiMmx3NlJSaVlWMjBNcG5INVFmMmFSa01HV1pBRE5TcnZFZS1ab2FKX1IyWEN4RjRnUXRFLXVBV3VGOUhoaXMtaHRTMi1KWGVDWldsYlZxaWhaQVFMSERScmNVRkFZbUg2XzlOaW5UYmNBcThPTHdkVzFkcGE2Nnd3S05zSld2M3lNWmFwV0cwVXhWZk91dUZ5S3BBRnRiWm9fRER2Y1RrY2tUUHRaek1vSVJwQmthbXBIV3hmY2xfUGhzb1FYSmNtOGRxYWQ1NG9SUnBwcDlDS0dMalNIbG9FZ0xBalh3dTdtYXFERF80cDVWTXphaEZ3QWt1ekZURWctWkxlR2kzcUdFXy1ybFp2YUNkblMxbzY5cFlnblQ1dmhSTG5ENVkwS3FWbVVRTWFwTGI1Q3VlQQ?oc=5",
+      "title": "هيئة السلامة الصحية تُؤكّد على احترام شروط نقل وعرض المياه والمشروبات",
+      "summary": "Article de presse (Mosaique FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-06-10",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -7334,7 +7704,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTXc4S1BuMHNKOER1WmF1bXkwaE55WFNyci1RU3I2Z1N5MkNCdU1mWHRfckxuRFVhZHA5Z1otaWpqejVXUDVwZGhua1E4ajlFWXJXek83enVtRUZWUXN6cWp2cFhFRGs1NlZPYjh2NmF0ZzFub2t6a3ZjRThmOWxTOHBZRm5oZnR3RVh6SFpuUVVOS0hPTHdMV0RuRDE3SlVWZ291MUQyeVZRWmhaeWZoMGRkSDhJQ1BsVjJJeXNObjBZSkhncWpxdTkyVVd0N1BrN0dnYzFlN0JqZWFac2JXajB3?oc=5",
       "title": "Saisie de 2 tonnes et 160 litres de denrées alimentaires impropres à la consommation dans plusieurs gouvernorats",
-      "summary": "Article de presse (La Presse de Tunisie) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : موقع الصحفيين التونسيين بصفاقس.",
+      "summary": "Article de presse (La Presse de Tunisie) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-05-17",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -8326,16 +8696,16 @@
       "contenu": []
     },
     {
-      "id": "1b107aae5023753030767a8a",
+      "id": "28dc3e1489dab1105de44b04",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
-      "nature": "evenement",
+      "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdU8zUXltSy1YYlBpTVV1cmU1YWhIektjT2IwNXZUbXpDSmpQN0VNcGJ5Mk9mdGE3dV9mLUZsZHhFVlZKMzY5Nm9LVFJ5WVpWRTktM2huVXFFMVlIQm1na1U1V0x0UzduUUlFclUtNEFlTjBDNU1mQzJxdmJMR3Etd0t0SUZqN3BxRWwzb3FKdEJ6LVQ5bHdRQnE5VHA0dw?oc=5",
-      "title": "Alerte aux « fake news » : « vos fraises sont saines », confirme l’INSSPA - La Presse de Tunisie",
-      "summary": "Article de presse (La Presse.tn) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11VUpBQ3NPUmcyeW1RdDdfdnptamhTajVLT3pEQWpUc1g1bVNVN3QtNE5lRGI4bm5MVFY4UmJpTndXaE15bUo4WExrbS1QS002YWpvWWJvV08?oc=5",
+      "title": "هيئة السلامة الصحية للمنتجات الغذائية تؤكد أن الفراولة في تونس سليمة وصالحة للاستهلاك وتحذر من الانسياق وراء الاشاعات",
+      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
       "published_at": "2026-04-14",
       "collected_at": "2026-12-05T19:40:49Z",
       "domains": [
@@ -8356,16 +8726,16 @@
       "contenu": []
     },
     {
-      "id": "28dc3e1489dab1105de44b04",
+      "id": "1b107aae5023753030767a8a",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
-      "nature": "information",
+      "nature": "evenement",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11VUpBQ3NPUmcyeW1RdDdfdnptamhTajVLT3pEQWpUc1g1bVNVN3QtNE5lRGI4bm5MVFY4UmJpTndXaE15bUo4WExrbS1QS002YWpvWWJvV08?oc=5",
-      "title": "هيئة السلامة الصحية للمنتجات الغذائية تؤكد أن الفراولة في تونس سليمة وصالحة للاستهلاك وتحذر من الانسياق وراء الاشاعات",
-      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdU8zUXltSy1YYlBpTVV1cmU1YWhIektjT2IwNXZUbXpDSmpQN0VNcGJ5Mk9mdGE3dV9mLUZsZHhFVlZKMzY5Nm9LVFJ5WVpWRTktM2huVXFFMVlIQm1na1U1V0x0UzduUUlFclUtNEFlTjBDNU1mQzJxdmJMR3Etd0t0SUZqN3BxRWwzb3FKdEJ6LVQ5bHdRQnE5VHA0dw?oc=5",
+      "title": "Alerte aux « fake news » : « vos fraises sont saines », confirme l’INSSPA - La Presse de Tunisie",
+      "summary": "Article de presse (La Presse.tn) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
       "published_at": "2026-04-14",
       "collected_at": "2026-12-05T19:40:49Z",
       "domains": [
@@ -9784,6 +10154,36 @@
       "dangers": [],
       "refs": [],
       "contenu": []
+    },
+    {
+      "id": "a1d954e2d13c958033d860fb",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWjh3bVhlNFBhWHdObFY5b0ZRSFRLUWJCaDBPeDdiQXdQMmJRc3RQRTcwMjl3RDVWNDQ0VjRBdVBpaVNJMnpBRGMtMjJEVnNMTkFqa3NvQkZiQ0FjUjRiTDI3ZkpRNG81R1ZhU0xkTFQ0Zmx0TGdIZnNDWnpjV1VMSnN2ZUZzY1NLQWJJczBkbFJjTUJHVmV3emQ2eU91NkV5TTN3Und5ZnFrc28xUGctWjJzZ1BJSk9XQVBCV21rSzY2UQ?oc=5",
+      "title": "بداية من جانفي 2026: الهيئة الوطنية للسلامة الصحية تتولى حصريًا إصدار الشهادات الصحية للتصدير",
+      "summary": "Article de presse (Tunisie Telegraph) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2025-12-09",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
     }
   ],
   "sources_health": [
@@ -9792,17 +10192,17 @@
       "scope": "tn",
       "group": "tn",
       "last_success": "2026-12-08T17:04:44Z",
-      "status": "ok",
-      "error": null,
-      "collected": 130,
-      "retained": 1,
-      "latest_publication": "2026-12-08"
+      "status": "failed",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://jort.tn/browse/journal-officiel/2026/",
+      "collected": 0,
+      "retained": 0,
+      "latest_publication": null
     },
     {
       "source": "JORTAGRI (ONAGRI)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
       "collected": 60,
@@ -9813,7 +10213,7 @@
       "source": "INNORPI (Officiel de la normalisation)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
       "collected": 6,
@@ -9824,11 +10224,11 @@
       "source": "INSSPA (via presse)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
-      "collected": 133,
-      "retained": 104,
+      "collected": 136,
+      "retained": 99,
       "latest_publication": "2026-12-07",
       "relais_de": "INSSPA",
       "note": "Site officiel INSSPA injoignable depuis les serveurs de collecte (hors Tunisie) : actualités suivies par la presse (relais). Information indirecte, à confirmer à la source. Dernière lecture directe réussie : aucune."
@@ -9837,7 +10237,7 @@
       "source": "CETTEX",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2021-12-31 (> 365 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 10,
@@ -9848,18 +10248,18 @@
       "source": "RASFF",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
       "collected": 100,
-      "retained": 26,
-      "latest_publication": "2026-12-07"
+      "retained": 25,
+      "latest_publication": "2026-12-08"
     },
     {
       "source": "Safety Gate",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
       "collected": 101,
@@ -9870,29 +10270,29 @@
       "source": "EUR-Lex",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
       "collected": 100,
-      "retained": 1,
-      "latest_publication": "2026-12-08"
+      "retained": 3,
+      "latest_publication": "2026-12-09"
     },
     {
       "source": "RappelConso",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-08T17:04:44Z",
-      "status": "stale",
-      "error": "Collecte OK mais dernière publication le 2024-01-26 (> 7 j sans nouveauté) — la source semble ne plus être mise à jour",
-      "collected": 62,
-      "retained": 0,
-      "latest_publication": "2024-01-26"
+      "last_success": "2026-12-09T19:19:05Z",
+      "status": "ok",
+      "error": null,
+      "collected": 71,
+      "retained": 9,
+      "latest_publication": "2026-12-09"
     },
     {
       "source": "Horizon Scan — rappels mondiaux",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-11-20 (> 7 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 26,
@@ -9903,45 +10303,45 @@
       "source": "Horizon Scan — actualités",
       "scope": "export",
       "group": "actualites",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
-      "collected": 619,
+      "collected": 646,
       "retained": 15,
-      "latest_publication": "2026-12-07"
+      "latest_publication": "2026-12-09"
     },
     {
       "source": "Études Tunisie (Europe PMC)",
       "scope": "tn",
       "group": "science",
-      "last_success": "2026-12-07T17:28:11Z",
-      "status": "failed",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)",
-      "collected": 0,
-      "retained": 0,
-      "latest_publication": null
+      "last_success": "2026-12-09T19:19:05Z",
+      "status": "stale",
+      "error": "Collecte OK mais dernière publication le 2026-06-04 (> 120 j sans nouveauté) — la source semble ne plus être mise à jour",
+      "collected": 7,
+      "retained": 6,
+      "latest_publication": "2026-06-04"
     },
     {
       "source": "EFSA Journal (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-08T17:04:44Z",
+      "last_success": "2026-12-09T19:19:05Z",
       "status": "ok",
       "error": null,
-      "collected": 64,
-      "retained": 31,
-      "latest_publication": "2026-12-03"
+      "collected": 63,
+      "retained": 32,
+      "latest_publication": "2026-12-07"
     },
     {
       "source": "Études textile (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-06T14:39:24Z",
-      "status": "failed",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)",
-      "collected": 0,
-      "retained": 0,
-      "latest_publication": null
+      "last_success": "2026-12-09T19:19:05Z",
+      "status": "ok",
+      "error": null,
+      "collected": 16,
+      "retained": 10,
+      "latest_publication": "2026-12-03"
     }
   ]
 }
