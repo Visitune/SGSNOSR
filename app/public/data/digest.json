@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-17T11:52:35Z",
+  "generated_at": "2026-12-18T11:33:28Z",
   "daily_available": true,
   "domains": {
     "alim": "Sécurité sanitaire des aliments",
@@ -166,6 +166,636 @@
   ],
   "articles": [
     {
+      "id": "2e929d6d5573144daeef3bbc",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03688/26",
+      "title": "HOGWARTS [SR/03688/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Flip flops with Harry Potter design, size 28/29 Danger : The plastic material of the strap contains an excessive concentration of dibutyl phtalate (DBP) (measured value: 26,2 % by weight). This phthalate may harm the health, causing possible damage to the reproductive system or the unborn child. The product does not comply with the REACH Regulation. Pays notifiant : Norway. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: Unknown",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. flip flops with harry "
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "524ead4b44d69b714487a786",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03689/26",
+      "title": "Rubber boots Multicolor [SR/03689/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Rain boots in several colours. Danger : The plastic material of the product has an excessive concentration of dibutyl phthalate (DBP) and short chain chlorinated paraffins (SCCPs) (measured values up to 10.42 % and 28.04 % by weight respectively).DBP may harm the health by causing possible damage to the reproductive system. SCCPs persist in the environment, are toxic to aquatic organisms at low concentrations and bio-accumulate in wildlife and humans, posing a risk to human health and the environment. Prolonged exposure to them through the skin may cause cancer. The product does not comply with the REACH Regulation nor with the Persistent Organic Pollutants (POPs) Regulation. Pays notifiant : Sweden. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Removal of this product listing by the online marketplaceDate of entry into force: 20/10/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. rain boots in several "
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "e819bd1134f63096a75b51d0",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03687/26",
+      "title": "Dinosaur Inflatable Costume — Xingtongfushi [SR/03687/26]",
+      "summary": "Catégorie : Toys. Inflatable dinosaur costume Danger : The solders in the product have an excessive concentration of lead (measured value up to 53.3% by weight).The plastic material of the cable has an excessive concentration of bis(2-ethylhexyl) phthalate (DEHP), dibutyl phthalate (DBP) and short chain chlorinated paraffins (SCCPs) (measured values up to 2.44%, 4.16% and 3.32% by weight, respectively).Lead poses a risk to the environment. DEHP and DBP pose a risk to human health and the environment.SCCPs persist in the environment, are toxic to aquatic organisms at low concentrations and bio-accumulate in wildlife and humans, posing a risk to human health and the environment. Prolonged exposure to them through the skin may cause cancer. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive) nor with the Persistent Organic Pollutants (POPs) Regulation. Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Removal of this product listing by the online marketplaceDate of entry into force: 15/09/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — costume — xingtongfushi [sr/03687/26] categorie : toys. infl"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Toys"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "221bd91185282cad57cfd3f7",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03721/26",
+      "title": "Fiber Optic LED Light Up Sneakers — Partyking [SR/03721/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Black LED shoes with a patterned textile, black laces and white soles, supplied with a USB charging cable. Danger : The solders in the product have an excessive concentration of lead (measured values up to 68.0% by weight). The plastic material of the USB cable has excessive concentration of bis(2-ethylhexyl) phthalate (DEHP) and short chain chlorinated paraffins (SCCPs) (measured values up to 8.48% and 0.37% by weight, respectively).Lead poses a risk to the environment. DEHP poses a risk to human health. SCCPs persist in the environment, are toxic to aquatic organisms at low concentrations and bio-accumulate in wildlife and humans, posing a risk to human health and the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive) nor with the Persistent Organic Pollutants (POP) Regulation. Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Recall of the product from end usersDate of entry into force: 22/09/2026Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 12/09/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. black led shoes with a"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "29d9859510606db15ad834bd",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03695/26",
+      "title": "Women's New Summer Crystal Jelly Sandal Round Toe [SR/03695/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Pink flat jelly sandals made of PVC plastic Danger : The plastic material of the product has an excessive concentrations of bis(2-ethylhexyl) phthalate (DEHP) and dibutyl phthalate (DBP) (measured values: up to 17.95 % and 34.11% by weight, respectively).These phthalates may harm the health by causing possible damage to the reproductive system. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): OtherCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: Unknown",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. pink flat jelly sandal"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "7225951588b77f5289dc6636",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03734/26",
+      "title": "Volf Halsband Varg Amulett Fenrisulv Rem [SR/03734/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Leather necklace with a silver-coloured wolf pendant. Danger : The product has an excessive concentration of cadmium (measured value: up to 61.6% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 10/11/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. leather necklace with "
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "02aa864c2127a5266d490c79",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03730/26",
+      "title": "Toe rings [SR/03730/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Set of 12 toe rings. Danger : The product has an excessive concentration of cadmium (measured value: up to 54.8% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): ImporterCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 05/06/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. set of 12 toe rings. d"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "76192cb60e16cc5bab406433",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03738/26",
+      "title": "Ring [SR/03738/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Ring in shape of a skull. Danger : The product has an excessive concentration of cadmium (measured value: up to 78.6% by weight). Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Removal of this product listing by the online marketplaceDate of entry into force: 26/06/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. ring in shape of a sku"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "c30b988f248c15ab9c00779f",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03801/26",
+      "title": "Rubber cord [SR/03801/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Black rubber cord. Danger : The plastic material of the product has an excessive concentration of diisobutyl phthalate (DIBP) (measured value up to 0.32% by weight). This phthalate may harm the health by causing possible damage to the reproductive system. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: Unknown",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. black rubber cord. dan"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "2449f56d326f5fcb82e852dd",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03797/26",
+      "title": "Short leather necklace with a heart — Accessoires [SR/03797/26]",
+      "summary": "Catégorie : Jewellery. Short necklace in leather with a silver coloured heart pendant. Danger : The product has an excessive concentration of lead and cadmium (measured value up to 46.4% and 0.04% by weight, respectively). Lead is harmful to human health, accumulates in the body, can cause developmental neurotoxicity and may affect breast-fed or unborn children. Cadmium is harmful to human health because it accumulates in the body, can damage the kidneys and bones and it may cause cancer. The product does not comply with the REACH Regulation. Pays notifiant : Sweden. Pays d'origine : Unknown. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 25/09/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — leather necklace with a heart — accessoires [sr/03797/26] ca"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Jewellery"
+      ],
+      "dangers": [
+        "Chemical"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "628a933cdbbb199f7155cefb",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03781/26",
+      "title": "High-top sneakers with flashing soles — Lejon [SR/03781/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Children's LED flashing shoes in black, blue and white with a hook-and-loop strap, decorative lightning bolt motif and illuminated transparent soles. Danger : The solders in the product have an excessive concentration of lead (measured value up to 76.8 % by weight).Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive). Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 29/09/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. children's led flashin"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "fdedf43b3a8c93d3727e3eee",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03782/26",
+      "title": "Fashion shoes — Chao kid [SR/03782/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Children's LED shoes in blue with decorative duck-shaped plastic straps on the front, and illuminated transparent soles. Danger : A cable inside the product has an excessive concentration of bis(2-ethylhexyl) phthalate (DEHP) and diisobutyl phthalate (DIBP) (measured values up to 5.02 % and 0.27 % by weight, respectively). The plastic strap shaped like a duck has an excessive concentration of DEHP (measured value up to 36.9 % by weight).DEHP and DIBP pose a risk to human health and the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive). Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): OtherCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 14/10/2026Type of economic operator taking notified measure(s): OtherCategory of measure(s): Recall of the product from end usersDate of entry into force: 14/10/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. children's led shoes i"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "27034f66e3aac4a1c22e68e6",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03770/26",
+      "title": "Make up storage bags [SR/03770/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Toilet bag made of transparent PVC plastic. Danger : The plastic material of the product has excessive concentrations of bis(2-ethylhexyl) phthalate (DEHP) and short chain chlorinated paraffins (SCCPs) (measured values: up to 14.56% and 7.46% by weight, respectively).DEHP may harm the health by causing possible damage to the reproductive system. SCCPs persist in the environment, are toxic to aquatic organisms at low concentrations and bio-accumulate in wildlife and humans, posing a risk to human health and the environment. Prolonged exposure to them through the skin may cause cancer. The product does not comply with the REACH Regulation nor with the Persistent Organic Pollutants (POPs) Regulation. Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): DistributorCategory of measure(s): Removal of this product listing by the online marketplaceDate of entry into force: Unknown",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. toilet bag made of tra"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "3217ed5bf2498472b1230d31",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03777/26",
+      "title": "Bowknot Boots — MGO Kidss [SR/03777/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. Black flashing children's boots with colourful glitter bows on the front. Danger : A solder in the lamp of the product has an excessive concentration of lead (measured value up to 65.78 % by weight).The plastic material of the product has an excessive concentration of bis(2-ethylhexyl) phthalate (DEHP), and dibutyl phthalate (DBP) (measured values up to 4.35 % and 0.12 % by weight, respectively). The cable insulation in the product has an excessive concentration of DBP and DEHP (measured value up to 1.26 % and 5.19 % by weight, respectively). Lead poses a risk to the environment. DBP and DEHP pose a risk to human health and the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive). Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): OtherCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 06/11/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — clothing, textiles and fashion items. black flashing childre"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Chemical, Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "1547ae8b316451fc74574bcf",
+      "source": "Safety Gate",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://ec.europa.eu/safety-gate-alerts/api/download/weeklyReport/detail/xml/10000336?language=en&search=WEB_REPORT%7C:%7C10000336,#SR/03779/26",
+      "title": "Children's Skateboarding Shoes Hello Kitty — Yaosf [SR/03779/26]",
+      "summary": "Catégorie : Clothing, textiles and fashion items. White children's flashing sneakers featuring a pink Hello Kitty print and dial fastening system. Danger : The solders in the product have an excessive concentration of lead (measured value up to 66.3 % by weight).Lead poses a risk to the environment. The product does not comply with the requirements of the Directive on the restriction of the use of certain hazardous substances in electrical and electronic equipment (RoHS 2 Directive). Pays notifiant : Sweden. Pays d'origine : People's Republic of China. Mesures : Type of economic operator taking notified measure(s): ManufacturerCategory of measure(s): Withdrawal of the product from the marketDate of entry into force: 19/10/2026",
+      "lang": "en",
+      "published_at": "2026-12-18",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "tex"
+      ],
+      "themes": [
+        "tex.substances_chimiques"
+      ],
+      "theme_reasons": [
+        "Textile / cuir : substances chimiques et contaminants (azoïques, chrome VI, phtalates, PFAS…) — shoes hello kitty — yaosf [sr/03779/26] categorie : clothing"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Niveau Safety Gate : risque sérieux",
+      "countries_origin": [],
+      "categories_produit": [
+        "Clothing, textiles and fashion items"
+      ],
+      "dangers": [
+        "Environment"
+      ],
+      "refs": [
+        "Safety Gate Report-2026-50"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "9a87059cccb2a9acfb1b6e10",
+      "source": "RASFF",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893845",
+      "title": "Migration of Bisphenol A into Soup from Cans from China",
+      "summary": "Notified by Germany on 17/12/2026",
+      "lang": "en",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — bisphenol"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « migration of »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "5cb39dc00c1360d0f0ed989d",
+      "source": "Horizon Scan — actualités",
+      "source_type": "news",
+      "scope": "export",
+      "nature": "actualite",
+      "corpus_refs": [],
+      "url": "https://www.foodnavigator.com/Article/2026/12/17/antimicrobial-resistance-down-in-eu",
+      "title": "Antimicrobial resistance in the EU: How it can be combatted",
+      "summary": "Publié par Food Navigator (News / Regulatory). Actualité relayée par Food Safety Horizon Scan — vérifier la source.",
+      "lang": "en",
+      "published_at": "2026-12-17",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.residus_veterinaires"
+      ],
+      "theme_reasons": [
+        "Résidus de médicaments vétérinaires, antimicrobiens — antimicrobial"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "0ace523a4e66a6e46f8eec4b",
+      "source": "RASFF",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893803",
+      "title": "Exceedance of the LMR and ARfD for the active substance acetamiprid in a batch of table grapes.",
+      "summary": "Notified by France on 16/12/2026",
+      "lang": "en",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.pesticides"
+      ],
+      "theme_reasons": [
+        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — lmr"
+      ],
+      "severity": "MEDIUM",
+      "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "123f75a42720609a5d70183e",
       "source": "Horizon Scan — actualités",
       "source_type": "news",
@@ -189,36 +819,6 @@
       ],
       "severity": "LOW",
       "severity_reason": "Aucune règle déclenchée — classé information par défaut",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "0ca584cc028b1f9e909802f1",
-      "source": "Horizon Scan — actualités",
-      "source_type": "news",
-      "scope": "export",
-      "nature": "actualite",
-      "corpus_refs": [],
-      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.10892",
-      "title": "Safety evaluation of a food enzyme containing cellulase and endo-1,4-β-xylanase activities from the non-genetically modified Aspergillus luchuensis strain AE-C",
-      "summary": "Publié par EFSA (News / Regulatory). Actualité relayée par Food Safety Horizon Scan — vérifier la source.",
-      "lang": "en",
-      "published_at": "2026-12-16",
-      "collected_at": "2026-12-17T11:52:35Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.additifs"
-      ],
-      "theme_reasons": [
-        "Additifs, auxiliaires technologiques, arômes — food enzyme"
-      ],
-      "severity": "MEDIUM",
-      "severity_reason": "Évolution réglementaire à suivre (détecté : « modifi »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -256,6 +856,38 @@
       "contenu": []
     },
     {
+      "id": "c3567d20aab1c9c30a4bc01a",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.2903/j.efsa.2026.10892",
+      "title": "Safety evaluation of a food enzyme containing cellulase and endo-1,4-β-xylanase activities from the non-genetically modified Aspergillus luchuensis strain AE-C",
+      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. DOI 10.2903/j.efsa.2026.10892. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-16",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.additifs"
+      ],
+      "theme_reasons": [
+        "Additifs, auxiliaires technologiques, arômes — food enzyme"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.10892"
+      ],
+      "contenu": []
+    },
+    {
       "id": "de8f74f9490d08b79af42235",
       "source": "Horizon Scan — actualités",
       "source_type": "news",
@@ -286,18 +918,18 @@
       "contenu": []
     },
     {
-      "id": "aae2fb7c3e95dc452572f89d",
-      "source": "Horizon Scan — actualités",
-      "source_type": "news",
+      "id": "a672ca4c13354fa06657f983",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
       "scope": "export",
-      "nature": "actualite",
+      "nature": "etude",
       "corpus_refs": [],
-      "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2026.11022",
-      "title": "Antimicrobial consumption and resistance in bacteria from humans and food-producing animals",
-      "summary": "Publié par EFSA (News / Regulatory). Actualité relayée par Food Safety Horizon Scan — vérifier la source.",
+      "url": "https://doi.org/10.2903/j.efsa.2026.11022",
+      "title": "Antimicrobial consumption and resistance in bacteria from humans and food-producing animals: Fifth joint inter-agency report on integrated analysis of antimicrobial agent consumption and occurrence of antimicrobial resistance in bacteria from humans and food-producing animals in the EU/EEA JIACRA V - 2022-2024",
+      "summary": "Étude publiée dans « EFSA J ». Auteurs : European Centre for Disease Prevention and Control (ECDC), European Environment Agency (EEA), et al.. Accès libre. DOI 10.2903/j.efsa.2026.11022. Information scientifique : ni texte réglementaire ni obligation.",
       "lang": "en",
       "published_at": "2026-12-15",
-      "collected_at": "2026-12-16T16:16:26Z",
+      "collected_at": "2026-12-18T11:33:28Z",
       "domains": [
         "alim"
       ],
@@ -308,11 +940,45 @@
         "Résidus de médicaments vétérinaires, antimicrobiens — antimicrobial"
       ],
       "severity": "LOW",
-      "severity_reason": "Aucune règle déclenchée — classé information par défaut",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
-      "refs": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.11022"
+      ],
+      "contenu": []
+    },
+    {
+      "id": "510b7a95df75b25c9bc926ea",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.2903/j.efsa.2026.p241203",
+      "title": "Plain language summary of the Fifth joint inter-agency report on integrated analysis of antimicrobial consumption and occurrence of antimicrobial resistance in bacteria from humans and food-producing animals in the EU (JIACRA V - 2022-2024)",
+      "summary": "Étude publiée dans « EFSA J ». DOI 10.2903/j.efsa.2026.p241203. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.residus_veterinaires"
+      ],
+      "theme_reasons": [
+        "Résidus de médicaments vétérinaires, antimicrobiens — antimicrobial"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.p241203"
+      ],
       "contenu": []
     },
     {
@@ -716,6 +1382,38 @@
       "contenu": []
     },
     {
+      "id": "1be1538aac4cab9bdc491f7c",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://doi.org/10.2903/j.efsa.2026.10901",
+      "title": "Safety evaluation of a food enzyme containing endo-polygalacturonase, pectinesterase, pectin lyase and arabinan endo-1,5-α-l-arabinanase activities from the non-genetically modified Aspergillus niger strain CICC2214",
+      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. Accès libre. DOI 10.2903/j.efsa.2026.10901. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-09",
+      "collected_at": "2026-12-11T22:18:37Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.additifs"
+      ],
+      "theme_reasons": [
+        "Additifs, auxiliaires technologiques, arômes — food enzyme"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [
+        "DOI 10.2903/j.efsa.2026.10901"
+      ],
+      "contenu": []
+    },
+    {
       "id": "67a06c966bcfd5270b534910",
       "source": "EUR-Lex",
       "source_type": "gov_eu",
@@ -808,38 +1506,6 @@
       "categories_produit": [],
       "dangers": [],
       "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "1be1538aac4cab9bdc491f7c",
-      "source": "EFSA Journal (Europe PMC)",
-      "source_type": "science",
-      "scope": "export",
-      "nature": "etude",
-      "corpus_refs": [],
-      "url": "https://doi.org/10.2903/j.efsa.2026.10901",
-      "title": "Safety evaluation of a food enzyme containing endo-polygalacturonase, pectinesterase, pectin lyase and arabinan endo-1,5-α-l-arabinanase activities from the non-genetically modified Aspergillus niger strain CICC2214",
-      "summary": "Étude publiée dans « EFSA J ». Auteurs : EFSA Panel on Food Enzymes (FEZ), Zorn H, Barat Baviera JM, Bolognesi C, Catania F, Gadermaier G, Greiner R, Mayo B, et al.. Accès libre. DOI 10.2903/j.efsa.2026.10901. Information scientifique : ni texte réglementaire ni obligation.",
-      "lang": "en",
-      "published_at": "2026-12-09",
-      "collected_at": "2026-12-11T22:18:37Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.additifs"
-      ],
-      "theme_reasons": [
-        "Additifs, auxiliaires technologiques, arômes — food enzyme"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [
-        "DOI 10.2903/j.efsa.2026.10901"
-      ],
       "contenu": []
     },
     {
@@ -1718,6 +2384,96 @@
         "alimentation",
         "boissons non alcoolisées"
       ],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "f6b26471a8c0646c75c074bb",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://europepmc.org/article/PMC/PMC13879627",
+      "title": "Safety assessment of the substance subtilisin from the genetically modified Bacillus licheniformis strain NZFCM‐001, for use in food contact materials",
+      "summary": "Étude publiée dans « EFSA J ». Accès libre. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-01",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — food contact materials"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "49fd4b012842e93790d68ad6",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://europepmc.org/article/PMC/PMC13879625",
+      "title": "Modification of the existing maximum residue levels for zoxamide in leafy vegetables",
+      "summary": "Étude publiée dans « EFSA J ». Accès libre. Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-01",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.pesticides"
+      ],
+      "theme_reasons": [
+        "Pesticides : homologation, usages, limites maximales de résidus (LMR) — maximum residue levels"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "b752b746e652d9d369bfd1db",
+      "source": "EFSA Journal (Europe PMC)",
+      "source_type": "science",
+      "scope": "export",
+      "nature": "etude",
+      "corpus_refs": [],
+      "url": "https://europepmc.org/article/PMC/PMC13871211",
+      "title": "Plain language summary of the Fifth joint inter‐agency report on integrated analysis of antimicrobial consumption and occurrence of antimicrobial resistance in bacteria from humans and food‐producing animals in the EU (JIACRA V – 2022‐2024)",
+      "summary": "Étude publiée dans « EFSA J ». Information scientifique : ni texte réglementaire ni obligation.",
+      "lang": "en",
+      "published_at": "2026-12-01",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.residus_veterinaires"
+      ],
+      "theme_reasons": [
+        "Résidus de médicaments vétérinaires, antimicrobiens — antimicrobial"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Étude scientifique — information, sans valeur réglementaire",
+      "countries_origin": [],
+      "categories_produit": [],
       "dangers": [],
       "refs": [],
       "contenu": []
@@ -3330,7 +4086,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFVYX2NCZXFlWmpGek81M1VCdHFIRFRDVy1kbFJYQ1lidkVNaUxfRWRqRU5CeWpIWTBGNy1OU1hyS1JWUHdFRHRvLUZRZ0hBa2cydFN1Zlo0R1E5cFlVRHE0X096Q0ViQjVDcEo3WHZBVlpDTXJkcFpBMkt2Z3hjR2ZEaEFERWIwdXVmWTROSGRSNjh3Z2RBVE1GaEJVZnpSSEt4QnctVEU4RDJNYjVzaDI3SENZUi1pNGpsaTlDNm55MWM?oc=5",
       "title": "Tunisie : 60 foyers d’intoxication alimentaire enregistrés depuis début 2026",
-      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numerique.",
+      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numerique, Tuniscope.",
       "lang": "fr",
       "published_at": "2026-11-18",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -3412,36 +4168,6 @@
       "contenu": []
     },
     {
-      "id": "3983f85e8b7aae943bda16b4",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlpLU3c5SGJuNW9vd3ltYUNPNW4zQl9wOG5RR1haSXZrSmlLdXRyMnNDUTdoMmROUXNEMG5FeEo2OFJNSnB3SXFSQWVUOUlOYzh5ck5KN0N0cjR2eHl3TWNxdllIcjg0RmFpQjRreXlpVmZ6cnRTaV9GeUlxMlhhc3VKSVBOZjlNTlpjY2JnWTZDT2haRXJnWmQ3akx5S2xoNVlEMVZ3M3RPeEE?oc=5",
-      "title": "90 tonnes de denrées alimentaires inconsommables saisies",
-      "summary": "Article de presse (African Manager) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : diwanfm.net, حقائق اون لاين, Tuniscope.",
-      "lang": "fr",
-      "published_at": "2026-11-17",
-      "collected_at": "2026-12-05T19:40:49Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "HIGH",
-      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "7c9f2f8816cd21ae67419f1a",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -3465,6 +4191,36 @@
       ],
       "severity": "LOW",
       "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "3983f85e8b7aae943bda16b4",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQlpLU3c5SGJuNW9vd3ltYUNPNW4zQl9wOG5RR1haSXZrSmlLdXRyMnNDUTdoMmROUXNEMG5FeEo2OFJNSnB3SXFSQWVUOUlOYzh5ck5KN0N0cjR2eHl3TWNxdllIcjg0RmFpQjRreXlpVmZ6cnRTaV9GeUlxMlhhc3VKSVBOZjlNTlpjY2JnWTZDT2haRXJnWmQ3akx5S2xoNVlEMVZ3M3RPeEE?oc=5",
+      "title": "90 tonnes de denrées alimentaires inconsommables saisies",
+      "summary": "Article de presse (African Manager) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : diwanfm.net, حقائق اون لاين.",
+      "lang": "fr",
+      "published_at": "2026-11-17",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -3817,7 +4573,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNelBBYjFCVmZGSndiZ0JtVl9XS0N0UzBnc0Yta0trcGJFYUZpSW1ZR2o1R1hQN3NQSWw0N0liQURPM1FDMnlueV9Sb2lHMXV1ZWJxSmdpRXltOUxnYzJYTkdEZTdfbS1fU252VU1pdjhtRjRXNmdHWTBCVFZCQi1TZ2hVUERzYWRFYVJITXM0aEhjbWJm0gGaAUFVX3lxTE95Q19HekdBdm1UYnluNkc0cWRYRTlqbm9JUTlOay1VcTBCNHg1cGtMTFl5NUhuREp5REl5SzU5M2YxUWM1NUQwY3JwNVFHeE1ySTVpc0VUeFhJWEJQd3NZTjRLQ0tsQzFlOWE1TmFxOGRua3RQT2pQVFlEMnRmNTZwNVpTTERBSUdDTUM4SmdFVWo0VzBTdS1Rb2c?oc=5",
       "title": "Siliana : 11 lycéens victimes d’une intoxication alimentaire",
-      "summary": "Article de presse (Le Temps News) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Nessma TV, Webmanagercenter.",
+      "summary": "Article de presse (Le Temps News) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Webmanagercenter, Nessma TV.",
       "lang": "fr",
       "published_at": "2026-11-10",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -3869,36 +4625,6 @@
       "contenu": []
     },
     {
-      "id": "591c58f018cab45f2d8c5361",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzlmSzU2Mmk4d3R2UkoteXZuMGo0QWJqUDl6QThMQXhCejdFQWh3ZWI2UTdEVDNJVFo4ZVc3ZmZobWNpWnJSbVRCWHdWMHpuVlF4VGZtLWlBejd4UFM1WEhIa2ViXzRXdHVoNTdTUUdIZkNSNXdxMmNZSWZ2MmwwYl81cXU0eER0MnVxbDdkcExySDZUWjFCSFhGWUZZU1F6ejBQeHpFX1lkT25GUGtIMmVzcWtKVVJhWjBWcW9ZTjY?oc=5",
-      "title": "Siliana : 11 cas d’intoxication alimentaire dans un établissement scolaire",
-      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Le Temps News, Nessma TV, La Presse de Tunisie.",
-      "lang": "fr",
-      "published_at": "2026-11-10",
-      "collected_at": "2026-12-14T23:12:26Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "CRITICAL",
-      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « intoxication alimentaire »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "7fa518bd5441f76d0ed15f86",
       "source": "EFSA Journal (Europe PMC)",
       "source_type": "science",
@@ -3928,6 +4654,36 @@
       "refs": [
         "DOI 10.2903/j.efsa.2026.10396"
       ],
+      "contenu": []
+    },
+    {
+      "id": "591c58f018cab45f2d8c5361",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzlmSzU2Mmk4d3R2UkoteXZuMGo0QWJqUDl6QThMQXhCejdFQWh3ZWI2UTdEVDNJVFo4ZVc3ZmZobWNpWnJSbVRCWHdWMHpuVlF4VGZtLWlBejd4UFM1WEhIa2ViXzRXdHVoNTdTUUdIZkNSNXdxMmNZSWZ2MmwwYl81cXU0eER0MnVxbDdkcExySDZUWjFCSFhGWUZZU1F6ejBQeHpFX1lkT25GUGtIMmVzcWtKVVJhWjBWcW9ZTjY?oc=5",
+      "title": "Siliana : 11 cas d’intoxication alimentaire dans un établissement scolaire",
+      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Le Temps News, Nessma TV, La Presse de Tunisie.",
+      "lang": "fr",
+      "published_at": "2026-11-10",
+      "collected_at": "2026-12-14T23:12:26Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « intoxication alimentaire »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
       "contenu": []
     },
     {
@@ -4579,36 +5335,6 @@
       "contenu": []
     },
     {
-      "id": "0049c75b897194ba5b6385fb",
-      "source": "RASFF",
-      "source_type": "gov_eu",
-      "scope": "export",
-      "nature": "rappel",
-      "corpus_refs": [],
-      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-      "title": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-      "summary": "Notified by Switzerland on 02/11/2026",
-      "lang": "en",
-      "published_at": "2026-11-02",
-      "collected_at": "2026-12-05T19:06:11Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.contaminants"
-      ],
-      "theme_reasons": [
-        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — 3-mcpd"
-      ],
-      "severity": "MEDIUM",
-      "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "1a72c57ca25b829b7d6fbd5b",
       "source": "Études textile (Europe PMC)",
       "source_type": "science",
@@ -4638,6 +5364,36 @@
       "refs": [
         "DOI 10.20944/preprints202611.0051.v1"
       ],
+      "contenu": []
+    },
+    {
+      "id": "0049c75b897194ba5b6385fb",
+      "source": "RASFF",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
+      "title": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
+      "summary": "Notified by Switzerland on 02/11/2026",
+      "lang": "en",
+      "published_at": "2026-11-02",
+      "collected_at": "2026-12-05T19:06:11Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.contaminants"
+      ],
+      "theme_reasons": [
+        "Contaminants (mycotoxines, métaux lourds, contaminants chimiques) — 3-mcpd"
+      ],
+      "severity": "MEDIUM",
+      "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
       "contenu": []
     },
     {
@@ -5185,7 +5941,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxQTzJsRy1abGxUS0RSOWtOVVV1UVc3TENLRDhvbG1Sd0VFaHpMS1Fxd0Z1Sl8zMlZVaGU5aVJWZ01ma2FEOFo5UFhVTWxOTW10NnhZUloxT0pMSTJzVGliWm9pYU9VaUpzX1VQTFZYaTZWTHhBT0RBTW5nbFJvWWZXZDNsSDE2SjNBdkFjOGt2UmU0bG9nTFVtMUREWmc4QkRRdnBLanc5ZlIwaXJib3RENjB0QlV2NHdrdkQwQUJTVWUxSUNGVVVudjdfY0sxTE83QTBFRnZaUjVLZzAxY0VsN044Z05CTDcwc05KQWRDWndQWXc2OUFuTElRUUhjUXVxNXVGcVBFeVVWZlZ6Zm9lYXlUX2Y1SmRzcEZOWUZzb1JGZGdMRFhvTjY2OFI2NEVtdXhvdnJ0OGNXdUJXc0NuZjRvVU1relBvVXpNUV9CSTAyM2dOQ1pwRDN5Tlp0NHEzYlVLaDBoeXZUaGI5aXBqdjNHck9zdEIybG45ZUgwQ2ZVd3MwYkswcVFoRFJjMUJodnRRODZtWERnV2NGYmRadC1LUDQxZkplSXBHcEROMGY2Z21DWEtvajRpc1BuRC11b0xkdG83dWlaYUpKSGNtZzRkczlCX1N5MEp6N3JGbkxGSlJBU3kyZ1lMN2FZM0k0a0d5TEMxdFJoVlFaVWNSVUJ0MHhqcXVubHpUZlVxaERwY2xVVnJGVmROV2xvd0M0NEZzMXNIQ0ZvODdJTFFMV0lmNm12WlZHWkhrcTJ0WFNmUVFjdVpmMGtKYWJrR0tlaUZ2SUFyZU9BREo4aS1qbGNmMlNEd01EMWc?oc=5",
       "title": "منذ بداية السنة: حجز وإتلاف 1120 طنًا من المنتجات الغذائية غير الصالحة للاستهلاك",
-      "summary": "Article de presse (JawharaFM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Babnet, diwanfm.net, Tuniscope.",
+      "summary": "Article de presse (Jawhara FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Babnet, diwanfm.net, Tuniscope.",
       "lang": "ar",
       "published_at": "2026-10-12",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -5200,6 +5956,36 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « حجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "2100a0900e87e07383056e34",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPdjhpdFRXenBTdGx4Mzl6WTFxX3VLVV9BWVlTUlZYc2FqOVFTQy0zS0NTSGJ0LUkyWXdzQlV6N3NuczhZdExzSXJLZG1UaGh4RC1VLW5PV2ctZThQZTlRWnBvdnNmTDhlbjNIWURHenlyRDFweFNhM2o0dDlsbGJRMHpNX2c3dWh3SF9GRzVKS00tM1lUYXpHWEd2SjBKZ3VpSVItSElmdE9uMk4yQ19RbUxQTXhhNTdvbHZFZmhtVVFhQWVNakNYQUN0RmlzandZM3NhTU9BamxVNjJ2ZkRnOUlZbXZ0ZFhJRW1scU9HNXpmYnl2VXk2UWstMGRHZmN1U0h6UHVGRHk1OVZqdUhYeDd0UjVJbVlDNUVOUlFaU2lqdTFwVld6c0lnaUt3MFRWaVVCVVlIRUQ0Ym4yZmVxd0pHeWZsbWRlVjhLWjdlUkRIVFplbW9RWDZZeDNYRFRKcURSRkd3?oc=5",
+      "title": "إتلاف أطنان من الأغذية الفاسدة وغلق 125 محلاً في تونس منذ بداية 2026..",
+      "summary": "Article de presse (المصدر تونس) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-10-12",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « وغلق »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -6238,18 +7024,18 @@
       "contenu": []
     },
     {
-      "id": "f236ca67b140cf4215f2e344",
+      "id": "5eab175796bc5950240337e0",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4VW1WMDV0TVgyY0FSdTFSb0N3cWJBbXBVR2xJbDJFbUstZlcyN1NXaEg4a3hlcTJrdTkzSFFtb1ZsUXhUWmp3MThfM29pTk1nUUJzeXpB?oc=5",
-      "title": "رئيس هيئة السلامة الصحية: مياه «السبالة» صالحة للشرب.. والمياه مجهولة المصدر أخطر من ماء الحنفية",
-      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://news.google.com/rss/articles/CBMiiwVBVV95cUxOVWlnVHd4Zm9HbUFTMUtBbWJwOXV1UzhYdDdPdGFiREFzSlgtNGhCcE1vdHQtTkN0TmFQTEU3UmM0djVEWUc4b1h6WHU2cnh1Q0FmMDBJY3dreFZsLTdZRzVnanZBTnZ3d3g0V0FaeFZoejhyUVpYMmFVZG5tQ0liZl9TWGdzWE9vR2xONjFudGdjVWVQUXowbkUwby1wRG5HdkJqZWo1RWJpSmVPaVgtUVBCT0lKd0R0OGxET0hnSXVoNnJPbzRQLW9jbGJCLVYtbzh5dUdIUDdGd29jZVMwRFNkYll3d090bTRCU3YxaFhKTC1yVWhrOVo5S2xGVHRhOE1ZRTFmTjdOX2hpMzVSRUt0Wk9aazRQVWM0Rk1VUy1BZmJrck5tN0laQm5QMHR4VjhqMGthME84OUZiUEJJRGVWck1Wd0lzZ0dHQmpDTlJiaXpfdHV5UTdiRFRmSk9lbEhfYkV1MFZST2wtc3ZaLUZDcXhzMnRNNDJXb1Y0OFhsal8yd29xZ2ZDZTlKVG1mdUI0Q1BaLXM0OTdfWVphNkhZUnJhM3dqUUliUmJKWEtJTkNwSm9QaG14RlgtdTJDY0JxeTh3U1VDWWVBblN2eHlYTDNBSmt5OWhYdF9SVERma0JQTkRaZFQ1SkYxY0J0V2xiRk1Gb2dBNUlPUktDMDdTU0JGTDdxZFVQSC1fRnBWM0lTN2k3aHU3bzQ5T3VvMFpJdlg3NWVsZGdxQTNyeUVZUm51TDN1THBhdEZkLXZpVlNQY2FlY3BBQkZIRFE4MkhwTkcyMlROMm1Vc2JOd2w0R3ZOWmx0RTN5QlhnNVpNYTl2ZWxVeDc5T01LS1lzS0hNc3VxanBvU0U?oc=5",
+      "title": "رئيس هيئة السلامة الصحية للمنتجات الغذائية: ماء الحنفية مراقب ولا يشكل أي خطورة",
+      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-09-02",
-      "collected_at": "2026-12-06T14:39:24Z",
+      "collected_at": "2026-12-18T11:33:28Z",
       "domains": [
         "alim"
       ],
@@ -6298,18 +7084,18 @@
       "contenu": []
     },
     {
-      "id": "cd8ea07206d1d9014f455a93",
+      "id": "f236ca67b140cf4215f2e344",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://www.webmanagercenter.com/tag/insspa/",
-      "title": "MOTS CLES: INSSPA",
-      "summary": "La Sonede et l’Instance nationale de sécurité sanitaire affirment que l’eau distribuée par le réseau public tunisien est potable. Une affirmation importante dans un... L’Instance nationale de la ... Article de presse (Webmanagercenter.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
-      "published_at": "2026-09-01",
-      "collected_at": "2026-12-05T19:40:49Z",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4VW1WMDV0TVgyY0FSdTFSb0N3cWJBbXBVR2xJbDJFbUstZlcyN1NXaEg4a3hlcTJrdTkzSFFtb1ZsUXhUWmp3MThfM29pTk1nUUJzeXpB?oc=5",
+      "title": "رئيس هيئة السلامة الصحية: مياه «السبالة» صالحة للشرب.. والمياه مجهولة المصدر أخطر من ماء الحنفية",
+      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-09-02",
+      "collected_at": "2026-12-06T14:39:24Z",
       "domains": [
         "alim"
       ],
@@ -6317,7 +7103,7 @@
         "alim.securite_sanitaire"
       ],
       "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
       ],
       "severity": "LOW",
       "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
@@ -6448,36 +7234,6 @@
       "contenu": []
     },
     {
-      "id": "dfe8a466776fa3bc5469625a",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "information",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNMHkzQm5ZWGVPeXNVWEx1bXY3c0hBNHFtYXhjRWVQdDZhTzRFcG9RRk1aZXluR3Flc2FkcjBzUlVWVUtQZ21CaU9yQmxmNjVMUVNXUTh2clJPVjVITWM2VXg1VmFNdHRuZzlSempnVlZWTWw5UWhNTlJJUDNmSzJRZk5kamoxbEZzNHZCRDBJN3pZNVRZVGJoRmViSEpxR2NrT1NvX210Wk9KWW1FUjVic1JESWJkbjIyR0hmOVlMSGgzc3I0X3BJalhad1gtRm5fSi14cWpDVDZscklndFAwQktyS0x3TmVIb0gzN2FlVkVDVHJRbXZrbzZ5X1VoM0w2a1lvYTlBR2RLRk14NG1Td1BLamhweHNqLUZrSmw1NEsxaTFLVkVuT2JuYXdkNFo2WFZWOFpXT2dha0ZaMVZzLUFfUGQ2bWxZdV9KdW15cnQybVpyMUtpMXRoRkotaFFjMHpYU1pISE9CeEV3ZzdoUFhiRzhtOUNOeVRBYnNwT21ud2piTjlFMDdyaXNiMkgzM3BvdXd0R0FIanJKUTNHal9KcVZPLVRVM1UwRE93U1ZDSFAzaXVyMjNaTy1QY3kxSUN4LVkxd0pNcFVwVy1BT05pZjRiVjdCdUNCTE9PMXhMdWhFWmhRU1BWalc1TUJpNzE5a21HUQ?oc=5",
-      "title": "الهيئة الوطنية للسلامة الصحية تؤكد سلامة مياه شبكة الصوناد",
-      "summary": "Article de presse (JawharaFM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
-      "published_at": "2026-09-01",
-      "collected_at": "2026-12-05T19:40:49Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "9e6074f85b9d106931c48ce8",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -6520,6 +7276,96 @@
       "lang": "ar",
       "published_at": "2026-09-01",
       "collected_at": "2026-12-11T22:18:37Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "8b1f7e032a836cc66639cb3d",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13aVN4TGhZSmVoNHg4bDBEaHBLOXhXMkRLY1VSaEdURG0xQUxyX0hDZzJqa3ExVzRnY3MtWVJFU2p4eE42ME4yQUxwVWw1WlJucGVfMEw0UnE?oc=5",
+      "title": "الهيئة الوطنية للسلامة الصحية تؤكد سلامة مياه شبكة الصوناد وصلاحيتها للاستهلاك",
+      "summary": "Article de presse (Babnet) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-09-01",
+      "collected_at": "2026-12-18T11:33:28Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "cd8ea07206d1d9014f455a93",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://www.webmanagercenter.com/tag/insspa/",
+      "title": "MOTS CLES: INSSPA",
+      "summary": "La Sonede et l’Instance nationale de sécurité sanitaire affirment que l’eau distribuée par le réseau public tunisien est potable. Une affirmation importante dans un... L’Instance nationale de la ... Article de presse (Webmanagercenter.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-09-01",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "dfe8a466776fa3bc5469625a",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxNMHkzQm5ZWGVPeXNVWEx1bXY3c0hBNHFtYXhjRWVQdDZhTzRFcG9RRk1aZXluR3Flc2FkcjBzUlVWVUtQZ21CaU9yQmxmNjVMUVNXUTh2clJPVjVITWM2VXg1VmFNdHRuZzlSempnVlZWTWw5UWhNTlJJUDNmSzJRZk5kamoxbEZzNHZCRDBJN3pZNVRZVGJoRmViSEpxR2NrT1NvX210Wk9KWW1FUjVic1JESWJkbjIyR0hmOVlMSGgzc3I0X3BJalhad1gtRm5fSi14cWpDVDZscklndFAwQktyS0x3TmVIb0gzN2FlVkVDVHJRbXZrbzZ5X1VoM0w2a1lvYTlBR2RLRk14NG1Td1BLamhweHNqLUZrSmw1NEsxaTFLVkVuT2JuYXdkNFo2WFZWOFpXT2dha0ZaMVZzLUFfUGQ2bWxZdV9KdW15cnQybVpyMUtpMXRoRkotaFFjMHpYU1pISE9CeEV3ZzdoUFhiRzhtOUNOeVRBYnNwT21ud2piTjlFMDdyaXNiMkgzM3BvdXd0R0FIanJKUTNHal9KcVZPLVRVM1UwRE93U1ZDSFAzaXVyMjNaTy1QY3kxSUN4LVkxd0pNcFVwVy1BT05pZjRiVjdCdUNCTE9PMXhMdWhFWmhRU1BWalc1TUJpNzE5a21HUQ?oc=5",
+      "title": "الهيئة الوطنية للسلامة الصحية تؤكد سلامة مياه شبكة الصوناد",
+      "summary": "Article de presse (JawharaFM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-09-01",
+      "collected_at": "2026-12-05T19:40:49Z",
       "domains": [
         "alim"
       ],
@@ -8554,7 +9400,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYkctaXhwYmU1bndyZ083M1V0UmdIQ2x4YjZmUlVaeW1mUEVfVjJyU0pRdE15WF9WUE9YMl9Xa3FHVFVLeG9PdzFmRzNld3l1UktFeWNBNlBkQXk1eTR3UFJUdVNPZVhUUi1Nbkx2MTZOYm4xNHZueGxoQkNPTm44emhtZVhYTWRUQkxUV3dWU2dBVU5PT2ZPYnE1aDM0c1AzR3Rz?oc=5",
       "title": "Aïd El-Adha | Saisies de 1.2 tonne de viandes avariées (INSSPA)",
-      "summary": "Article de presse (Kapitalis) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : La Presse de Tunisie.",
+      "summary": "Article de presse (Kapitalis) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-05-25",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -11714,7 +12560,7 @@
       "source": "JORTAGRI (ONAGRI)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
       "collected": 60,
@@ -11725,7 +12571,7 @@
       "source": "INNORPI (Officiel de la normalisation)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
       "collected": 6,
@@ -11736,11 +12582,11 @@
       "source": "INSSPA (via presse)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
-      "collected": 124,
-      "retained": 104,
+      "collected": 132,
+      "retained": 100,
       "latest_publication": "2026-12-01",
       "relais_de": "INSSPA",
       "note": "Site officiel INSSPA injoignable depuis les serveurs de collecte (hors Tunisie) : actualités suivies par la presse (relais). Information indirecte, à confirmer à la source. Dernière lecture directe réussie : aucune."
@@ -11749,7 +12595,7 @@
       "source": "CETTEX",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2021-12-31 (> 365 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 10,
@@ -11760,40 +12606,40 @@
       "source": "RASFF",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
       "collected": 97,
-      "retained": 27,
-      "latest_publication": "2026-12-16"
+      "retained": 28,
+      "latest_publication": "2026-12-17"
     },
     {
       "source": "Safety Gate",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
-      "collected": 102,
-      "retained": 6,
-      "latest_publication": "2026-12-11"
+      "collected": 157,
+      "retained": 15,
+      "latest_publication": "2026-12-18"
     },
     {
       "source": "EUR-Lex",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
       "collected": 100,
-      "retained": 1,
-      "latest_publication": "2026-12-17"
+      "retained": 0,
+      "latest_publication": "2026-12-18"
     },
     {
       "source": "RappelConso",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
       "collected": 66,
@@ -11804,10 +12650,10 @@
       "source": "Horizon Scan — rappels mondiaux",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-11-20 (> 7 j sans nouveauté) — la source semble ne plus être mise à jour",
-      "collected": 20,
+      "collected": 17,
       "retained": 1,
       "latest_publication": "2026-11-20"
     },
@@ -11815,18 +12661,18 @@
       "source": "Horizon Scan — actualités",
       "scope": "export",
       "group": "actualites",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "ok",
       "error": null,
-      "collected": 594,
-      "retained": 16,
+      "collected": 587,
+      "retained": 14,
       "latest_publication": "2026-12-17"
     },
     {
       "source": "Études Tunisie (Europe PMC)",
       "scope": "tn",
       "group": "science",
-      "last_success": "2026-12-17T11:52:35Z",
+      "last_success": "2026-12-18T11:33:28Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-06-04 (> 120 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 7,
@@ -11837,23 +12683,23 @@
       "source": "EFSA Journal (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-16T01:29:59Z",
-      "status": "failed",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)",
-      "collected": 0,
-      "retained": 0,
-      "latest_publication": null
+      "last_success": "2026-12-18T11:33:28Z",
+      "status": "ok",
+      "error": null,
+      "collected": 78,
+      "retained": 40,
+      "latest_publication": "2026-12-16"
     },
     {
       "source": "Études textile (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-16T01:29:59Z",
-      "status": "failed",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=30)",
-      "collected": 0,
-      "retained": 0,
-      "latest_publication": null
+      "last_success": "2026-12-18T11:33:28Z",
+      "status": "ok",
+      "error": null,
+      "collected": 16,
+      "retained": 10,
+      "latest_publication": "2026-12-03"
     }
   ]
 }
