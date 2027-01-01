@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-31T13:25:00Z",
+  "generated_at": "2027-01-01T13:54:15Z",
   "daily_available": true,
   "domains": {
     "alim": "Sécurité sanitaire des aliments",
@@ -166,6 +166,96 @@
   ],
   "articles": [
     {
+      "id": "35efdc001fe1d215ff0857f7",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://hakaekonline.com/%d8%a7%d9%84%d9%83%d8%a7%d9%81-%d8%ad%d8%ac%d8%b2-%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-1-5-%d8%b7%d9%86-%d9%85%d9%86-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af-%d8%a7%d9%84%d8%ba%d8%b0%d8%a7%d8%a6%d9%8a%d8%a9-%d9%88%d8%ba%d9%84%d9%82-3-%d9%85%d8%ad%d9%84%d8%a7%d8%aa-%d9%85%d8%a4%d9%82%d8%aa%d8%a7/",
+      "title": "الكاف: حجز أكثر من 1.5 طن من المواد الغذائية وغلق 3 محلات مؤقتا",
+      "summary": "نفذت مصالح الهيئة الوطنية للسلامة الصحية للمنتجات الغذائية بالكاف 136 عملية مراقبة لمحلات بيع المرطبات واللحوم الحمراء والبيضاء والأسماك، خلال الأيام ... Article de presse (hakaekonline) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2027-01-01",
+      "collected_at": "2027-01-01T13:54:15Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « حجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "fedaed7b98ee10d8c3271fed",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi9wVBVV95cUxPbXNuYzhmNjZjampuTWtvTk5NR3psZDRiSkRZVEdwcUZnSlBLRVNsbXVIY0xVeFJoajNzRTNEWGF5emVhVVp5MHBwT0NtaWt1V2lpcGFOQ012OVBpc1JEOHJzU3ZGVnI5d2lkaFBlenR1T2dYR2RvV2ZKNmtWMTl1TGozVFVRRmQ3Um9xYmFlWmd4d0JWVmlHNGItbW5FMDdIeGFPZ3BIQS1EUjNCaEdRSzUzYUdxdlNWdDdKbjlpQTZNWGNSdjRlMXVFcXpMdGhSVDNkMjhwdkNYbGtRb2YyNU4xbV9KZGs4cjZFenQwQTBWalpaTy1mRXJNaUxDdzFDTkpHTU1LMVZwVjc2MjB1N1BKbXIzT3FjRENjMFQ1aWtRTjRPaFNBNmVwSllXZXlqQkhwWVh6T0V1d1ZFa0d6SjNZS0MtQ0tJZmtIV2Vobmt1djlLQ1JldUpOcWdXdFAwSnZOUjZfeHhxUHZwN1VkdE9rM1o1cjgzSFBTdzVSNG9YVXFab01XMGlnWC1RaWdraGR6anZOTW8zSFpubGJNd2tROV9LQW1EQ1J2ejNuOHNGTFJYMUJiSExuQng3NU9ZUnRyeHhzRnJKLWJvWGcycUc5M1ZndUotU3ZHM09ESFU3TEY2eHJFQ0FjUnREWnNUVnVNMUpTbi16cDBKZjU1YjdQNXBMcVFSM2hTbFR1TjI5U0p3TDBoaDhlb29TSkxPX1ZUZVVUUGd0bHR6RGJ4elRubGhBTUwzNGgtZ2NvSTFOQUhTM29KendmeHZpV1B3dW1zelBhd0s4Ui1PeUxMOU5ROW8wWFBsd0FvQ0x1dUxOVldGMXBRV1J6MEQwOW85VkV5cS1JSm5rY1Zoa1RzOExBRDEwSGNZNVVjSXVKVlU5OWd0ZGRnTm5wNEs4N3J0N2pTbHBCRGM4cTYtY3FBNVhCd2Vqa3RUcmdQSEdaX1RiV0RQUzVrQ0htSGxDVjBMOTBsR2l0RzJ3LWR2TkJMZ0xlVGxYQ0XSAfwFQVVfeXFMUG5KbnBZeFBqRjB6UjA4bjJ2V1k4eGxJTmNJRHpodUFwbTRld0pxZmZ2RTJub3dtcGFhV2xqTXc1NGdzdkx0X3VkRkdhRk1iaGJqNWEwS1A1UklXaFEwV0xBVmhBNnhnSWYzNVBiRDV0em9Zc1gzdi11VlBVM1hOT3JMWF82cXA3am80NXc0NWxIcEJQMm16Mlk4WnFBNG9YT1BEWVJDMHFIMXhrYXR4NlhEdlc0Vlc2dUhQMFFxY0JtS0pWNE13SktOUnp0M2NtYThGYzliT2gtNUtLSVFhUDV5WEFyc2hldGlSSFByZTh4bnVXSVctcmM4NEE3T2pVX3lwdHU5ak1wd3JuTzVSb0xTUF9zZWU1UWMxY0EtdFg0VTRQSHVXQmUwdEplRnpZQVplU1l5RnFYZVpIVGNwaUx0ZTEzbFBoanR0MVJlWHZMSGtXSWE4OU9jZl9sbmc4M1FOdGVMdnJUendlUXh4X21BTDRCWjdyeGJLcEpOd1c2dG9xVnNjemV2dU1oVDNMWURRWVBhakZoMkNtSFpaaEJ5cVV6SFpBbzNjUDFCSnFjOVBPQWtZRk1JSy1VZXNyYWplOVFEU19KbFlyOXJXQlZKbnJ2RFViMEN0Y29Nd0ZEYU5qX3Z1ZzEySGxnRm9fc3ROS3FBNDd2YmNlejFsVXctTUhId2ZJZURuS0gzaUxtemU5TURoenZuYUlUZFFoR0I2dzZTQVR1bEd6U3NTdS1XVHNVQVFZZ29QUE1Jem1sajFSYzkyNWhKRDA5QTdabXpsS3R2QVYyclJHS0FQNUFZRk5DeGlBWnZsTlhNRUhhSVA3LUE4dER0MURJQUI5a001REZOMC05RVE1ZDB3VEFqcTUwalVqY1NwajdmQXlQYXdiYTNOckRDTHcxUVNBdjBHOXZmaGRBWDlyeHJNS1FaUjIzdVZrRzFac1AyUHFPX044WEdxYjN5MFM1V09QaEJUTGxGSzdoeFVMWmJlN0xOWVVBVHcteDUzbno?oc=5",
+      "title": "منوبة: حجز أكثر من 740 كلغ من اللحوم و39 قطعة مرطبات من أجل الإخلال بتراتيب السلامة الصحية",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-12-31",
+      "collected_at": "2027-01-01T13:54:15Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « حجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "24ae3a87d9327276dbd96caf",
+      "source": "RASFF",
+      "source_type": "gov_eu",
+      "scope": "export",
+      "nature": "rappel",
+      "corpus_refs": [],
+      "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896832",
+      "title": "Unauthorised food additive titanium dioxide (E171) on gummy candy from China",
+      "summary": "Notified by Slovenia on 31/12/2026",
+      "lang": "en",
+      "published_at": "2026-12-31",
+      "collected_at": "2027-01-01T13:54:15Z",
+      "domains": [
+        "export"
+      ],
+      "themes": [
+        "exp.watchlist_ue"
+      ],
+      "theme_reasons": [
+        "Watchlist UE pour les exportateurs tunisiens — food additive"
+      ],
+      "severity": "MEDIUM",
+      "severity_reason": "Alerte produit RASFF — aucune règle de gravité déclenchée, niveau minimal « moyenne »",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "b39086db4c9924847ab1c741",
       "source": "RappelConso",
       "source_type": "gov_fr",
@@ -210,7 +300,7 @@
       "corpus_refs": [],
       "url": "https://www.tunisienumerique.com/insspa-32-etablissements-fermes-et-25-tonnes-de-denrees-alimentaires-saisies/",
       "title": "INSSPA : 32 établissements fermés et 25 tonnes de denrées alimentaires saisies",
-      "summary": "L’Instance nationale de sécurité sanitaire des produits alimentaires a annoncé, dans un communiqué, la fermeture de 32 établissements ne respectant pas les conditions de sécurité sanitaire des aliment ... Article de presse (Tunisie Numérique) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Kapitalis, African Manager, راديو جوهرة أف آم, Espacemanager, Webmanagercenter, اكسبراس أف أم.",
+      "summary": "L’Instance nationale de sécurité sanitaire des produits alimentaires a annoncé, dans un communiqué, la fermeture de 32 établissements ne respectant pas les conditions de sécurité sanitaire des aliment ... Article de presse (Tunisie Numérique) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Kapitalis, راديو جوهرة أف آم, ديوان اف ام, Espacemanager, Webmanagercenter, اكسبراس أف أم.",
       "lang": "fr",
       "published_at": "2026-12-30",
       "collected_at": "2026-12-31T13:25:00Z",
@@ -270,7 +360,7 @@
       "corpus_refs": [],
       "url": "https://www.alchourouk.com/article/%D8%AD%D8%AC%D8%B2-17-%D8%B7%D9%86%D8%A7-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF-%D8%A7%D9%84%D8%BA%D8%B0%D8%A7%D8%A6%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%B5%D8%A7%D9%84%D8%AD%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D9%87%D9%84%D8%A7%D9%83",
       "title": "الصفحة الرئيسية وطنية حجز 17 طنا من المواد الغذائية غير صالحة للاستهلاك",
-      "summary": "تمكنت الهيئة الوطنية للسلامة الصحية للمنتجات الغذائية خلال الفترة الأخيرة من حجز 17 طنا من المواد الغذائية غير صالحة للاستهلاك بينها 6 أطنان ونصف لحوم حمراء وبيضاء وطن ونصف من المرطبات وما يتبعها، حسب ... Article de presse (alchourouk) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Radio Nationale Tunisienne - الإذاعة الوطنية التونسية.",
+      "summary": "تمكنت الهيئة الوطنية للسلامة الصحية للمنتجات الغذائية خلال الفترة الأخيرة من حجز 17 طنا من المواد الغذائية غير صالحة للاستهلاك بينها 6 أطنان ونصف لحوم حمراء وبيضاء وطن ونصف من المرطبات وما يتبعها، حسب ... Article de presse (alchourouk) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : | جريدة الشروق التونسية.",
       "lang": "ar",
       "published_at": "2026-12-29",
       "collected_at": "2026-12-31T13:25:00Z",
@@ -970,15 +1060,15 @@
       "contenu": []
     },
     {
-      "id": "36579aed4eba4997b59923fa",
+      "id": "3b27be669aed5edbbf17904f",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
-      "nature": "evenement",
+      "nature": "information",
       "corpus_refs": [],
-      "url": "https://www.tunisienumerique.com/tunisie-controles-produits-alimentaires-saisies-novembre-2026/",
-      "title": "Tunisie : plus de 1 570 tonnes de produits alimentaires dangereux saisies et détruites en onze mois",
-      "summary": "Du 1er janvier au 30 novembre 2026, l’INSSPA a mené 47 523 contrôles en Tunisie et fait état de 1 574,2 tonnes de produits alimentaires saisies et détruites. Article de presse (Tunisie Numérique) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://www.msn.com/fr-xl/afrique-du-nord/actualite/47-mille-op%C3%A9rations-de-contr%C3%B4le-et-plus-de-7-mille-analyses-en-laboratoire-au-cours-de-l-ann%C3%A9e-2026/ar-AA2k8WQR",
+      "title": "47 mille opérations de contrôle et plus de 7 mille analyses en laboratoire au cours de l’année 2026",
+      "summary": "L’instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) a effectué, depuis le début de cette année et jusqu’au 30 novembre dernier, 47 523 opérations de contrôle et 7 726 anal ... Article de presse (African Manager on MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-12-22",
       "collected_at": "2026-12-23T12:37:05Z",
@@ -989,10 +1079,10 @@
         "alim.securite_sanitaire"
       ],
       "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
       ],
-      "severity": "HIGH",
-      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -1000,18 +1090,18 @@
       "contenu": []
     },
     {
-      "id": "ca776c3528bd152a31caf8b7",
+      "id": "c71a51bb0597b1c3e7daa556",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "evenement",
       "corpus_refs": [],
-      "url": "https://fr.allafrica.com/stories/202612220582.html",
-      "title": "Tunisie: Contrôle sanitaire-Nouvel An - Fermeture de 11 pâtisseries et mise en service d'un laboratoire de l'INSSPA répondant aux normes internationales",
-      "summary": "À l'approche des fêtes du Nouvel An administratif, onze locaux de fabrication pâtissière ont été fermés. C'est ce qu'a annoncé ce mardi 22 décembre 2026 le président de l'Instance nationale de la sécu ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : La Presse de Tunisie.",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYnpvcl9WUndKN29kM0tsbW9IZnpXT3hMQ2xIdHVUS2pnNm1XS2NnNHQzdXRZTE0wdWhmbWgtUTl2SzMzRW9oQ1hfelJDU25vam5zOTY3UEYtRzdDWnJQdkxUVGNtdVRpYkpoWEFmS0c0LS05RVdMSjJSYzQ4cHRBbGFvSHFoM3R5aXVpVTNfUlJ3UE1hX0hGLUxnY0l4X0R6QVFrMEdBRkxmVzltTmVwdkpibUh5RGIyZG1MSEdsZW5MaERtbXdzdUZVb2hvajRXMkYtU3YxeEJhQzAxWTlKSmgzUmRsbnAwamo4RFpkWWRndmNHQjdleTRFNkl1Qy0zWmZERkxR?oc=5",
+      "title": "Contrôle sanitaire-Nouvel An : Fermeture de 11 pâtisseries et mise en service d'un laboratoire de l’INSSPA répondant aux normes internationales",
+      "summary": "Article de presse (La Presse de Tunisie) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-12-22",
-      "collected_at": "2026-12-23T12:37:05Z",
+      "collected_at": "2026-12-22T12:55:48Z",
       "domains": [
         "alim"
       ],
@@ -1030,18 +1120,48 @@
       "contenu": []
     },
     {
-      "id": "a25d87df67f0033107b286e4",
+      "id": "7ca668e7af1b8a211436e20d",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNVjJsZTRrcTdNV3EtbHgwLU1lQkdrVFFXcl9QSVV4XzMwOGgzQklpc0NUZ3pHR2pJTmxFRUJhV3RZTHhxei1RRm51UGVCX1N5VHpZa2lqYktGZkNtaGRsMWVLTC0tQ2xWQ1FtaVJBZElCZDRoUjV5NjFkUGIxbTJMWUl2RTlrLWlEM1dXZUl4M0VTQVBYY0VmbUJnR2ZfMzJpTGdKc1RfNlFLYlVKLTJra05lazE5YVRUWXRGaDJJZjlZWUlOWG9LLTMtR2JNRXFnRjVnaUpNZVNTUmxSejZRTWNBYWlFMUxYUldfQzNlVzVaMWZHbVhYX1J4cVJla0RCY0FoQzZoOGcyR1Nmb2ZQZ3BNazd3Q0tXZHI4XzlZQ3pqMXlmUDRqRWlwVzREWllWNDVNYlJsblhSeEhvY3AxX0xWRHllb3piajZ6SHpFQXpTSE5TTmRUMC1iY0ZVV2Rrd09SLUJmajVIWkpWNDBRM2YwOFYycmhDTzJnOXFrZWxiZF9nQzdYeEI5OGF2VGpDcENzcm9ueU02OGFfSXdReFVjYWlGQkNPVHRvRmRrY252UWRRd00wSm9kWjd0dWNoRXotNFlCckk0VEo1Y2wzVUJ0Q2t3djFQakpLMWFLV3VEZjI4NWFNcGs3RGswWEUxUWxra25iazczcHlRSDRVMGZtS2JMU2h3M0hxWVNkVkFGaDJ1c19OcXpzYlZjS04yZUkzQzVvX0FoV2s2bUN0RmZFaFUxaVk0SDJlanFwcm9zeUJLdFUySVhkX1hWVWdVWnpRTWo2UGZ4OWpac0tMcDVIZEJiTmlUNTUtRzFWNk9XTW1uVk1WX1ZfMHXSAYIFQVVfeXFMUEhfQTlZSnpUa29GRWRxLVRhSml1NlpCWWpEU2tmbFZkYUh1Q3pnYzdEU0hlaG9qV3hhZGxIU0J1ZGFoazBBR1BpWjJHMzhONElVVmpQcHpYVmEwLXkya0l0QVNpV0d0SkhDLXp0M3ZHcEVoU3JFMHB4TUp1UV91eFFJaS13LTUzNEs2OUVNaHdQV1B0NWlIM3ZnUTJYUVdVV25SVlpoTk1CS3RPczV2SkRsLV9oalRQdktVdlI4RHQxbHZ5bFRxYnFqdGVydWVlUWZLdWZnYTNmWVJ1aHcxeFpIOUYteUUyaWMxclFGTzgxeTNodEZQN0JXbnVJR3Y3UEk5V3RndEJrMEFWOVBCWk8td1VDRVQ1VUdqaThfbVlYNm5vd1JHYTZ2SlJEc0RTTkFudEdxelJUaDJjb050ajlfNjcwWGhwa3hDYVl2X19ZU3ZobFNQYmtUX0lpMndST2owc2dGME5TeXBQbmJxRjJXU0ZTWWtfQWFFWmFPUXpGT2VGNV9qV0dxT3dpLUJSV2FsOFBWTE8zVkthV21IOWpYc2RmcGc5dzRrNldNWm41N3BWbmZNTWdRSTNrNEhiQ2V4QklXOVNHdC14aHJXZnpBTFIzbWs3a3BxMFBYZnRYTE5iQWxyN3FMZWdZeDMyY0RKNENjdFp5dkVSWldkYUpDRWdiNGNxbWdkMFA5OXpERURaYlhpVzBod2JRZ2J6djNodlJCS0pfNFJXV0tweGFVTUJGZ0hDLTdkYTBhVjlhVV9iSDhYN3VBU0xJcVBMRUhHMmR2c3o1YjYxOThpQXlkZmROUWFrRDdXXzZuTXBQNllIS2dMOVNRX3dvT0tmNFFn?oc=5",
+      "title": "هيئة السلامة الصحية: أكثر من 45 ألف عملية مراقبة و7 آلاف تحليل مخبري خلال 2026",
+      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-12-22",
+      "collected_at": "2026-12-23T12:37:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "c5d03f73fd80c8e1c7d8e0f6",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "evenement",
       "corpus_refs": [],
-      "url": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%3A-%D8%AD%D8%AC%D8%B2-%D9%88%D8%A5%D8%AA%D9%84%D8%A7%D9%81-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1.574-%D8%B7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%A2%D9%85%D9%86%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%A7%D9%8A%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+      "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOclZhaEdTcU1fUkJkaGpwSDBGTlZDelVDUUpIdmVIQVZ0enBqVUJEamJyZDMzcWVxTVRqTG56aWFvcHVjREtOV1YtSmR1QXdNOWlwNlFoQktLekJrR194SW9lQURLRXdhdGZpTDBtTnRMaVFNNTJxVUd4MUlqaGdMSDE0TFRjdlVGVzFkSFUyUm5Bb3BKWWw4SjNXSDc5LXd0ZTJRRmswVXk3XzdjZHlaR1IwYUQybkIwSE9nZ2xReFJWYVFuTFBIYzcwWGhLZGt1SWltNFQ2S1JIV0xacVdDODVuZHo1OUpJV3BHVGViZ2UwclYwUGNyREY3Nmx3eTFELVdVQkhuSkZzbGVDYTR6NW85aTlCcEtPdnNwaWVvVlZDd0NwVmUtbFdaZnI5UjdscTJDSWh4MkRIenloVExqLWMtWnZMRFI4TWdpWm5sUkhJM1BtY3laci1PMmFwR1ItbkU0Sk95cGlZS3dfUXRKTEplZEZ3ZndMam1XVDZhMWp6dEl4SU91TjNRNlJLNXN6LTRQR3VhZE1NcmhDeTlDYjhQUkJ6WFdZWWhUeWlIdGp0MVlNcnFQX3ZWUGx0SFV5X3dtcEIwY3NVTUVqaWxJWWtINFZtWDNhTlhRNUtlWk5mWUp5X21jaXdJZlZLVjBmN1VkNjZEd3pUSlFaMlhEUG5mRjVZcTlFaFNncEE5QzZrdUpPSm1jdHNVYnVwZGY3WnVKNTNZU21BQUpEeHJQQXByREktbWdNWmxkZ2NocUdCLTRqYnNFOU1vMWwxd3dzeGVUWXlnNWpfX2pRcGF3dGJzVWdxMGV3RDdJbHVpbnZuNlUzYjMzYmZRQkhJSDdiVzBxaExjMTN3WFBKbVE?oc=5",
       "title": "هيئة السلامة الصحية: حجز وإتلاف أكثر من 1.574 طن من الأغذية غير الآمنة إلى غاية نوفمبر",
-      "summary": "كشفت الهيئة الوطنية للسلامة الصحية للمنتجات الغذائية حصيلة المراقبة الرسمية، إلى غاية 30 نوفمبر 2026، حيث سجّلت 47 ألفاً و523 عملية مراقبة، إلى جانب إنجاز 7 آلاف و726 تحليلاً مخبرياً، أسفرت عن حجز وإت ... Article de presse (ديوان اف ام) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-12-22",
-      "collected_at": "2026-12-28T14:44:53Z",
+      "collected_at": "2027-01-01T13:54:15Z",
       "domains": [
         "alim"
       ],
@@ -1060,18 +1180,18 @@
       "contenu": []
     },
     {
-      "id": "e88951076edaa147f38399ab",
+      "id": "f37e9305812507a41c021a5a",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "information",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNNTZaS0JfTm9OU2VBTldHM2xvN19JSy1FaDU1MG9JZ3NJbEVBckxVNWpRQVpxR29LMnJkcEJTRXZ5emdqZ09NQldYTG9TWUV4RUNhdE1vY3JsdmN3eHJQR3MxaHppNHFjLWtxdHQwenR1cXM3dGoxNkV0MjVXSWt6cGhwY0paaDE0azlIMk1xdUpwR05UbEEzRHFVZTlGdlZlNkhvcERwQ0NOTTJNSGFOeUR6aWc0N2RySk90VkM0c0tpOG9VbmYyOXpsOHAyMWlhZE4zaUJiUER0cXBpMWktMU5iZnpuTFJoTlpMYkg0YVJhTV9DUFNHQURHZlV5SFhzOElGdXU2TEhBSTBabmtkYU90a2pLTE5RQzJaUnh3S3FDRXZuaFMtRV9lZzJyUGFfSjB1VzAtaW1HVThULVdOM1Mxb3VoN19jMVZDRHBCcUMwTXZOR3g5aQ?oc=5",
-      "title": "كيف تستعد هيئة السلامة الصحية لتأمين احتفالات رأس السنة الإدارية؟",
-      "summary": "Article de presse (اكسبراس أف أم) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxOeGprN0x2U0Y4b2Z1ajQwOVV3VDVraGV2SXk4OXZSWkpLajJmdWlWU1dFRkdOZktTZ0hIZXVRcjZJSTR2VVNKTlBiNFNTYXJzQXdlMEpuN0ZYYWR4QUx4TGUxOU9FSVltWnFEYkhDazNISVF3RVJ4SHFTWVBfSEVjMnJJdnpvRlRRN01aWUs4emNjS1M4N2RtWkhScUVIWUhJQW5IUDZLVHUteTdKb25oNFh4c2QyTVJGeFhJckJraTdtczk4VmtSM3FtZnBGMFM4MmdyX2RXQVFrbGxEMUl2R1V3MkwzMTFPT2FtZ3ltUmxlenBBdzdjWXltNUNJekltbVlnUVJLOHlpQVFmR2RNSmJJbE81X002ZV9vMHRKb1IwTUtTUHN4LS1ZTGVjeUttTzcyUTdpUHRrbVhyVVVBYUw0Yk1Zd2x5aS1LeFd4dzdRenpER3kxYkJPbnBiMkMzT012RG1YYmc3bXhjaTh2S21FM1h5M3JxUW9zSDA0MmRkOUZWcFJMdnpxMjRlbFBhVkVLTmc0WS1VRWp5ZWdVNHhwb1hwb1FBOU1nNTdDQW1ybVgwZG9Ua2dQc25hZUZZUTNhWk1RSW00ajI4V1FNcG5fSUw5ZTB0ZHhvenBWckZ6cExBZFJxTE40SUUxclZVQnlMX1FkeG1mWGY4dWk5T1dMcEpCMzBKaUI4N1hrZkpkZTdXQ1NqMnNzTDlxTDNJcGdEODRUS2hpZVpjRGlzdWpQR0syVWx2MnUybWNyb1prYXpoRlBtMlhPZHNoNlFsTDZQeGRxOWU5QWtkd0tIZ3p4bTBvdFdjeEhPcXVMMEF0cnBWNmVSeFI5Z08zVEdvMkRnX0d3OWctZGZYZGZOMWMtREc1RTZPUHJzTWJNV25iN29LMmp1SGkxLWk3VWFva3VVU0RQQUR1UjBCZVItdTJ5bWRlSU9Vdl9nRHRseTcwRHlY?oc=5",
+      "title": "هيئة السلامة الصحية تكثّف مراقبتها للمرطبات والدجاج وتغلق أكثر من 25 محلاً منذ بداية ديسمبر",
+      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-12-22",
-      "collected_at": "2026-12-25T12:31:54Z",
+      "collected_at": "2026-12-24T12:44:32Z",
       "domains": [
         "alim"
       ],
@@ -1243,15 +1363,15 @@
       "contenu": []
     },
     {
-      "id": "3b27be669aed5edbbf17904f",
+      "id": "36579aed4eba4997b59923fa",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
-      "nature": "information",
+      "nature": "evenement",
       "corpus_refs": [],
-      "url": "https://www.msn.com/fr-xl/afrique-du-nord/actualite/47-mille-op%C3%A9rations-de-contr%C3%B4le-et-plus-de-7-mille-analyses-en-laboratoire-au-cours-de-l-ann%C3%A9e-2026/ar-AA2k8WQR",
-      "title": "47 mille opérations de contrôle et plus de 7 mille analyses en laboratoire au cours de l’année 2026",
-      "summary": "L’instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA) a effectué, depuis le début de cette année et jusqu’au 30 novembre dernier, 47 523 opérations de contrôle et 7 726 anal ... Article de presse (African Manager on MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://www.tunisienumerique.com/tunisie-controles-produits-alimentaires-saisies-novembre-2026/",
+      "title": "Tunisie : plus de 1 570 tonnes de produits alimentaires dangereux saisies et détruites en onze mois",
+      "summary": "Du 1er janvier au 30 novembre 2026, l’INSSPA a mené 47 523 contrôles en Tunisie et fait état de 1 574,2 tonnes de produits alimentaires saisies et détruites. Article de presse (Tunisie Numérique) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-12-22",
       "collected_at": "2026-12-23T12:37:05Z",
@@ -1262,40 +1382,10 @@
         "alim.securite_sanitaire"
       ],
       "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "f37e9305812507a41c021a5a",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "information",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxOeGprN0x2U0Y4b2Z1ajQwOVV3VDVraGV2SXk4OXZSWkpLajJmdWlWU1dFRkdOZktTZ0hIZXVRcjZJSTR2VVNKTlBiNFNTYXJzQXdlMEpuN0ZYYWR4QUx4TGUxOU9FSVltWnFEYkhDazNISVF3RVJ4SHFTWVBfSEVjMnJJdnpvRlRRN01aWUs4emNjS1M4N2RtWkhScUVIWUhJQW5IUDZLVHUteTdKb25oNFh4c2QyTVJGeFhJckJraTdtczk4VmtSM3FtZnBGMFM4MmdyX2RXQVFrbGxEMUl2R1V3MkwzMTFPT2FtZ3ltUmxlenBBdzdjWXltNUNJekltbVlnUVJLOHlpQVFmR2RNSmJJbE81X002ZV9vMHRKb1IwTUtTUHN4LS1ZTGVjeUttTzcyUTdpUHRrbVhyVVVBYUw0Yk1Zd2x5aS1LeFd4dzdRenpER3kxYkJPbnBiMkMzT012RG1YYmc3bXhjaTh2S21FM1h5M3JxUW9zSDA0MmRkOUZWcFJMdnpxMjRlbFBhVkVLTmc0WS1VRWp5ZWdVNHhwb1hwb1FBOU1nNTdDQW1ybVgwZG9Ua2dQc25hZUZZUTNhWk1RSW00ajI4V1FNcG5fSUw5ZTB0ZHhvenBWckZ6cExBZFJxTE40SUUxclZVQnlMX1FkeG1mWGY4dWk5T1dMcEpCMzBKaUI4N1hrZkpkZTdXQ1NqMnNzTDlxTDNJcGdEODRUS2hpZVpjRGlzdWpQR0syVWx2MnUybWNyb1prYXpoRlBtMlhPZHNoNlFsTDZQeGRxOWU5QWtkd0tIZ3p4bTBvdFdjeEhPcXVMMEF0cnBWNmVSeFI5Z08zVEdvMkRnX0d3OWctZGZYZGZOMWMtREc1RTZPUHJzTWJNV25iN29LMmp1SGkxLWk3VWFva3VVU0RQQUR1UjBCZVItdTJ5bWRlSU9Vdl9nRHRseTcwRHlY?oc=5",
-      "title": "هيئة السلامة الصحية تكثّف مراقبتها للمرطبات والدجاج وتغلق أكثر من 25 محلاً منذ بداية ديسمبر",
-      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
-      "published_at": "2026-12-22",
-      "collected_at": "2026-12-24T12:44:32Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
         "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
       ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -1303,18 +1393,18 @@
       "contenu": []
     },
     {
-      "id": "c71a51bb0597b1c3e7daa556",
+      "id": "ca776c3528bd152a31caf8b7",
       "source": "INSSPA (via presse)",
       "source_type": "press",
       "scope": "tn",
       "nature": "evenement",
       "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPYnpvcl9WUndKN29kM0tsbW9IZnpXT3hMQ2xIdHVUS2pnNm1XS2NnNHQzdXRZTE0wdWhmbWgtUTl2SzMzRW9oQ1hfelJDU25vam5zOTY3UEYtRzdDWnJQdkxUVGNtdVRpYkpoWEFmS0c0LS05RVdMSjJSYzQ4cHRBbGFvSHFoM3R5aXVpVTNfUlJ3UE1hX0hGLUxnY0l4X0R6QVFrMEdBRkxmVzltTmVwdkpibUh5RGIyZG1MSEdsZW5MaERtbXdzdUZVb2hvajRXMkYtU3YxeEJhQzAxWTlKSmgzUmRsbnAwamo4RFpkWWRndmNHQjdleTRFNkl1Qy0zWmZERkxR?oc=5",
-      "title": "Contrôle sanitaire-Nouvel An : Fermeture de 11 pâtisseries et mise en service d'un laboratoire de l’INSSPA répondant aux normes internationales",
-      "summary": "Article de presse (La Presse de Tunisie) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "url": "https://fr.allafrica.com/stories/202612220582.html",
+      "title": "Tunisie: Contrôle sanitaire-Nouvel An - Fermeture de 11 pâtisseries et mise en service d'un laboratoire de l'INSSPA répondant aux normes internationales",
+      "summary": "À l'approche des fêtes du Nouvel An administratif, onze locaux de fabrication pâtissière ont été fermés. C'est ce qu'a annoncé ce mardi 22 décembre 2026 le président de l'Instance nationale de la sécu ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : La Presse de Tunisie.",
       "lang": "fr",
       "published_at": "2026-12-22",
-      "collected_at": "2026-12-22T12:55:48Z",
+      "collected_at": "2026-12-23T12:37:05Z",
       "domains": [
         "alim"
       ],
@@ -1326,6 +1416,66 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « fermeture »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "a25d87df67f0033107b286e4",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://diwanfm.net/news/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9%3A-%D8%AD%D8%AC%D8%B2-%D9%88%D8%A5%D8%AA%D9%84%D8%A7%D9%81-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1.574-%D8%B7%D9%86-%D9%85%D9%86-%D8%A7%D9%84%D8%A3%D8%BA%D8%B0%D9%8A%D8%A9-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D8%A2%D9%85%D9%86%D8%A9-%D8%A5%D9%84%D9%89-%D8%BA%D8%A7%D9%8A%D8%A9-%D9%86%D9%88%D9%81%D9%85%D8%A8%D8%B1",
+      "title": "هيئة السلامة الصحية: حجز وإتلاف أكثر من 1.574 طن من الأغذية غير الآمنة إلى غاية نوفمبر",
+      "summary": "كشفت الهيئة الوطنية للسلامة الصحية للمنتجات الغذائية حصيلة المراقبة الرسمية، إلى غاية 30 نوفمبر 2026، حيث سجّلت 47 ألفاً و523 عملية مراقبة، إلى جانب إنجاز 7 آلاف و726 تحليلاً مخبرياً، أسفرت عن حجز وإت ... Article de presse (ديوان اف ام) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-12-22",
+      "collected_at": "2026-12-28T14:44:53Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « حجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "e88951076edaa147f38399ab",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNNTZaS0JfTm9OU2VBTldHM2xvN19JSy1FaDU1MG9JZ3NJbEVBckxVNWpRQVpxR29LMnJkcEJTRXZ5emdqZ09NQldYTG9TWUV4RUNhdE1vY3JsdmN3eHJQR3MxaHppNHFjLWtxdHQwenR1cXM3dGoxNkV0MjVXSWt6cGhwY0paaDE0azlIMk1xdUpwR05UbEEzRHFVZTlGdlZlNkhvcERwQ0NOTTJNSGFOeUR6aWc0N2RySk90VkM0c0tpOG9VbmYyOXpsOHAyMWlhZE4zaUJiUER0cXBpMWktMU5iZnpuTFJoTlpMYkg0YVJhTV9DUFNHQURHZlV5SFhzOElGdXU2TEhBSTBabmtkYU90a2pLTE5RQzJaUnh3S3FDRXZuaFMtRV9lZzJyUGFfSjB1VzAtaW1HVThULVdOM1Mxb3VoN19jMVZDRHBCcUMwTXZOR3g5aQ?oc=5",
+      "title": "كيف تستعد هيئة السلامة الصحية لتأمين احتفالات رأس السنة الإدارية؟",
+      "summary": "Article de presse (اكسبراس أف أم) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-12-22",
+      "collected_at": "2026-12-25T12:31:54Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -1356,36 +1506,6 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "7ca668e7af1b8a211436e20d",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "information",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxNVjJsZTRrcTdNV3EtbHgwLU1lQkdrVFFXcl9QSVV4XzMwOGgzQklpc0NUZ3pHR2pJTmxFRUJhV3RZTHhxei1RRm51UGVCX1N5VHpZa2lqYktGZkNtaGRsMWVLTC0tQ2xWQ1FtaVJBZElCZDRoUjV5NjFkUGIxbTJMWUl2RTlrLWlEM1dXZUl4M0VTQVBYY0VmbUJnR2ZfMzJpTGdKc1RfNlFLYlVKLTJra05lazE5YVRUWXRGaDJJZjlZWUlOWG9LLTMtR2JNRXFnRjVnaUpNZVNTUmxSejZRTWNBYWlFMUxYUldfQzNlVzVaMWZHbVhYX1J4cVJla0RCY0FoQzZoOGcyR1Nmb2ZQZ3BNazd3Q0tXZHI4XzlZQ3pqMXlmUDRqRWlwVzREWllWNDVNYlJsblhSeEhvY3AxX0xWRHllb3piajZ6SHpFQXpTSE5TTmRUMC1iY0ZVV2Rrd09SLUJmajVIWkpWNDBRM2YwOFYycmhDTzJnOXFrZWxiZF9nQzdYeEI5OGF2VGpDcENzcm9ueU02OGFfSXdReFVjYWlGQkNPVHRvRmRrY252UWRRd00wSm9kWjd0dWNoRXotNFlCckk0VEo1Y2wzVUJ0Q2t3djFQakpLMWFLV3VEZjI4NWFNcGs3RGswWEUxUWxra25iazczcHlRSDRVMGZtS2JMU2h3M0hxWVNkVkFGaDJ1c19OcXpzYlZjS04yZUkzQzVvX0FoV2s2bUN0RmZFaFUxaVk0SDJlanFwcm9zeUJLdFUySVhkX1hWVWdVWnpRTWo2UGZ4OWpac0tMcDVIZEJiTmlUNTUtRzFWNk9XTW1uVk1WX1ZfMHXSAYIFQVVfeXFMUEhfQTlZSnpUa29GRWRxLVRhSml1NlpCWWpEU2tmbFZkYUh1Q3pnYzdEU0hlaG9qV3hhZGxIU0J1ZGFoazBBR1BpWjJHMzhONElVVmpQcHpYVmEwLXkya0l0QVNpV0d0SkhDLXp0M3ZHcEVoU3JFMHB4TUp1UV91eFFJaS13LTUzNEs2OUVNaHdQV1B0NWlIM3ZnUTJYUVdVV25SVlpoTk1CS3RPczV2SkRsLV9oalRQdktVdlI4RHQxbHZ5bFRxYnFqdGVydWVlUWZLdWZnYTNmWVJ1aHcxeFpIOUYteUUyaWMxclFGTzgxeTNodEZQN0JXbnVJR3Y3UEk5V3RndEJrMEFWOVBCWk8td1VDRVQ1VUdqaThfbVlYNm5vd1JHYTZ2SlJEc0RTTkFudEdxelJUaDJjb050ajlfNjcwWGhwa3hDYVl2X19ZU3ZobFNQYmtUX0lpMndST2owc2dGME5TeXBQbmJxRjJXU0ZTWWtfQWFFWmFPUXpGT2VGNV9qV0dxT3dpLUJSV2FsOFBWTE8zVkthV21IOWpYc2RmcGc5dzRrNldNWm41N3BWbmZNTWdRSTNrNEhiQ2V4QklXOVNHdC14aHJXZnpBTFIzbWs3a3BxMFBYZnRYTE5iQWxyN3FMZWdZeDMyY0RKNENjdFp5dkVSWldkYUpDRWdiNGNxbWdkMFA5OXpERURaYlhpVzBod2JRZ2J6djNodlJCS0pfNFJXV0tweGFVTUJGZ0hDLTdkYTBhVjlhVV9iSDhYN3VBU0xJcVBMRUhHMmR2c3o1YjYxOThpQXlkZmROUWFrRDdXXzZuTXBQNllIS2dMOVNRX3dvT0tmNFFn?oc=5",
-      "title": "هيئة السلامة الصحية: أكثر من 45 ألف عملية مراقبة و7 آلاف تحليل مخبري خلال 2026",
-      "summary": "Article de presse (Nessma TV) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
-      "published_at": "2026-12-22",
-      "collected_at": "2026-12-23T12:37:05Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -5417,36 +5537,6 @@
       "contenu": []
     },
     {
-      "id": "88623f73f1834822b4467c45",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPX2laSElyMURBODY1MEx0dmtYY01VQl9FQkNvS3U3UUxUN3E4RHVVUnFZZDczRFJobXdiOFFlc3REd3Y3eXZPMlR4Njhpd2ZpeTFwUU42ZjJLbllHUnN3MGpZRlUzNU95bmJhMDQ2dU0xdS1MTVZ0Z2JsQ1JPY3cyTlJtSFN6NlVMWFpCNElMUS0zbHhJNVRzSVBvVjgyd3pZR2FDRG5wc0JySHAzVmdSZkszZXM2cGl3S0xnT0U1M21rX1hTOXhLMGZWeU9rdEdVTVdmcmlscDBWb2d2UDBlcTYwLWx4MTVKanhYZmtUbm9zUG1ockg2cV9EajFhY0VDbzdRTDAzZFk4X3lsVV8yLU9YaVpCZjNERzlSVmp4Y1FjeTlCWHdVOVphZHNBRk9pZ1FJZEEtT2JtSTBOamdkMWdaRElvc0VqNTFjczE5ZVF6WWZ4UGEwUkN0TnVhN2J5MmVZN0x3VndrX1ItZXMyUmxkV3U4eTdRQlUzS3BaSEVnb1ZJMURzTHhsSXg0NE0xYVMwY2ZwdWJvRkhzbEt4WA?oc=5",
-      "title": "بنزرت: تسجيل 21 حالة يُشتبه في ارتباطها بتسمّم غذائي",
-      "summary": "Article de presse (| جريدة الشروق التونسية) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "ar",
-      "published_at": "2026-11-28",
-      "collected_at": "2026-12-05T19:40:49Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "CRITICAL",
-      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « تسمم »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
       "id": "9cb0fbaa74c55ac7ab88c761",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -5472,6 +5562,36 @@
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « وحجز »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "88623f73f1834822b4467c45",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPX2laSElyMURBODY1MEx0dmtYY01VQl9FQkNvS3U3UUxUN3E4RHVVUnFZZDczRFJobXdiOFFlc3REd3Y3eXZPMlR4Njhpd2ZpeTFwUU42ZjJLbllHUnN3MGpZRlUzNU95bmJhMDQ2dU0xdS1MTVZ0Z2JsQ1JPY3cyTlJtSFN6NlVMWFpCNElMUS0zbHhJNVRzSVBvVjgyd3pZR2FDRG5wc0JySHAzVmdSZkszZXM2cGl3S0xnT0U1M21rX1hTOXhLMGZWeU9rdEdVTVdmcmlscDBWb2d2UDBlcTYwLWx4MTVKanhYZmtUbm9zUG1ockg2cV9EajFhY0VDbzdRTDAzZFk4X3lsVV8yLU9YaVpCZjNERzlSVmp4Y1FjeTlCWHdVOVphZHNBRk9pZ1FJZEEtT2JtSTBOamdkMWdaRElvc0VqNTFjczE5ZVF6WWZ4UGEwUkN0TnVhN2J5MmVZN0x3VndrX1ItZXMyUmxkV3U4eTdRQlUzS3BaSEVnb1ZJMURzTHhsSXg0NE0xYVMwY2ZwdWJvRkhzbEt4WA?oc=5",
+      "title": "بنزرت: تسجيل 21 حالة يُشتبه في ارتباطها بتسمّم غذائي",
+      "summary": "Article de presse (| جريدة الشروق التونسية) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-11-28",
+      "collected_at": "2026-12-05T19:40:49Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « تسمم »)",
       "countries_origin": [],
       "categories_produit": [],
       "dangers": [],
@@ -6135,7 +6255,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNSjNZcjM3S2NUS18zMFNiaFBDNnp3MW90NDUwS25Pcl9RcFpTVzZpb2RhUFh5NTFtM2Q2T2dXRkstUHkxWURZMDdXLUhaNXdfTzFZenBtb1NYV2d3MnlCMTM4Vkg1cUZLLWlQLVN1RDE0dG9qdlpyODNWLUlpdjVZWFdGbWNLNFZRUTVfRkdkYWpwZlVyZkIyLW95VXBHUnF2UURWZ0hoVEtfSXJBeDl3QUJRaDRXQzNHVTdLd0w5R3NFbkFWMXBMbVpEWHNUSHJjZjVDNGpIUmhSQUxnV1VZdWhUU2VmYTg2SVlWbE5vUlJqMjdCRnhmMlRZc1JOcmxFWmJXc3NuZ2pqdjE2YTNYMlJRLU44MUpNNW9mWWkxa3c4TktZczdpZWdvOTFqUDU2MkpROWh3T0d2TS1jejRfeGtJZzBDM19waFVGZWx6ZG96QnhWb2dEY3FiVGY5S3JsbC1SY2xQTVNISXk0M08tenFCS3lmX2hRLTM5bjJFRFh6U0FVLTB2czVVckRCckJMeXN2bUdYMG9LRk43cFozVUxqbzEwWXMzTXViTUJqZldhdEtwQ1Jkc2FRRlFjRUNZemRTbjZkT2xwV0k2bktnLUZ2R2piOWZfcE1SU0ZyNFNJbFF0TUNPeUtaem1ZSHI1R2dTNzROZURKMzdLNjBGWDFCV3hnN0QyeGI5WjJLTWU2dzZhQWthTU1RSkhmR0k4el9GN1hCU3dvNU8zXzZnVWV6eW80RE9kYTFV?oc=5",
       "title": "هيئة السلامة الصحية: حجز أكثر من 1200 طن من المواد الغذائية منذ بداية السنة",
-      "summary": "Article de presse (Jawhara FM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : حقائق اون لاين.",
+      "summary": "Article de presse (JawharaFM) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : حقائق اون لاين, | جريدة الشروق التونسية.",
       "lang": "ar",
       "published_at": "2026-11-24",
       "collected_at": "2026-12-09T19:19:05Z",
@@ -6684,7 +6804,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFVYX2NCZXFlWmpGek81M1VCdHFIRFRDVy1kbFJYQ1lidkVNaUxfRWRqRU5CeWpIWTBGNy1OU1hyS1JWUHdFRHRvLUZRZ0hBa2cydFN1Zlo0R1E5cFlVRHE0X096Q0ViQjVDcEo3WHZBVlpDTXJkcFpBMkt2Z3hjR2ZEaEFERWIwdXVmWTROSGRSNjh3Z2RBVE1GaEJVZnpSSEt4QnctVEU4RDJNYjVzaDI3SENZUi1pNGpsaTlDNm55MWM?oc=5",
       "title": "Tunisie : 60 foyers d’intoxication alimentaire enregistrés depuis début 2026",
-      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numérique, اكسبراس أف أم, Tuniscope.",
+      "summary": "Article de presse (Webmanagercenter) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numérique, Tuniscope, اكسبراس أف أم.",
       "lang": "fr",
       "published_at": "2026-11-18",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -6834,7 +6954,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbS13bDd2ZjRuMDh1UUppVDhCMTYxNHdXbmxiQUd5UWh5MFpwSWEtbUNLZk1uWm5uakRHZzN0QTZkdFdvRmR6YWh2RFM5clNYTFJpRkNfNExzSnZMa2NaeW5aeU9HMFIwSUVUeGxSSG96aFd0Vm5IQ29hdlVMeFNzc1JWeEZ0MEtOSjRQU3hQUnc3TFFtQXo1QkdPTVpXVi0xczlaYTV5d09GSTBfUkVWQV9raUdEeXFJT2VSNjFvZw?oc=5",
       "title": "Tunisie : près de 92 tonnes de produits alimentaires impropres à la consommation détruites",
-      "summary": "Article de presse (Tunisie Numerique) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Mosaique FM.",
+      "summary": "Article de presse (Tunisie Numerique) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : المصدر تونس.",
       "lang": "fr",
       "published_at": "2026-11-17",
       "collected_at": "2026-12-31T13:25:00Z",
@@ -8689,7 +8809,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMiigVBVV95cUxQOEZEUVRkVnE0RVpQaGItWk9LaC15cHJkdll2TWhsYmROVWEzRGJzWDdzY3VaRTBoVFdzREdwUi1HbXplMEFqLVBTRTJuVGJBU1Y5TGNIeWtvbnV1b1o1ejNkQUJsX0VIU2EtOHBfWnFBQTdNWlcycktTOHdQNzhfM0ZSWFhLU3JyT1VnZElmOUxQNGNRcjh4Wnp5YzVfUlJKdVp4SXJGZTlpU2txaVA3VXlwUjY0a0ZaUDdZemgyMWo3RExySzA5WU85N2N4b0RMU3pDeXFySlNfR1pQMy1XWXBuMHhBZXo3QlFvQXVCcVVteUd2Qm1HWFZrdG5MUVVNQ205d29pdGN6SWd2V3JEa3hOWjlQRzFfX2p6V05scmRGMW03Qmg2cVNRbU0tbkVxcVJNOEd4blAwMWNQTnh6NmMxazA5RzZfdDdhaWZ0WkJoYWY2TXpKVS1vejl1RUU4cE1zR0pHTkhxT01mRDRWVkJldlgtNmlfLUctUXVXdlRWSmhtckpxRmVkYW0zN0cyaTNUaVVOdGsxUVRDM1ROMVZCeExlMkhXUUtnUVBmZU9TaEx2REdpRFpTc1N5X1hTLVVjdVA1SUVkTXhsRTc3b0poSUVwYVdaQlhfeTdzaEx3OVo2WmtrOXpFZ3lGUE85VXpQZDZFQU5LdlZqODlMZHN5MTJPUFlCeHhkS0l4cWZJTVFic184WlJIbDRqbEgxU1FxaDNkNzF1d19na1J4ajVSS3VhWEJ0WFBhYzBzM245ZUJoS2ZfT1dHQllybnBzNTZTbFF0ZkdpUThCTmRsdi1XSWp2aHBtTmxPYUdabmM5eUFwOVpJSHNKQXNVM2NVWkNOd2JRWmp1UQ?oc=5",
       "title": "هيئة السلامة الصحية: اتلاف 1120 طنا من المنتجات غير صالحة للاستهلاك منذ بداية السنة",
-      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Babnet, Tuniscope, JawharaFM.",
+      "summary": "Article de presse (diwanfm.net) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : JawharaFM, Babnet, Tuniscope.",
       "lang": "ar",
       "published_at": "2026-10-12",
       "collected_at": "2026-12-20T11:03:29Z",
@@ -9772,6 +9892,36 @@
       "contenu": []
     },
     {
+      "id": "1e9ebec3089acc207c032e56",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPNDAzVTBUQ3FQMm9MWUpuWTFNUkF5LUdVSTBOcFcxTG5FSk9KajBOSzhpTjExeWt3elBaQlZWYkYxaXJkOXlTX0Iwb21LYWtoakxhYTZFTlFjQzBEbURVVU8xdjFLVkR0SFpnbDV4TTBPRnpfeWtrYUZ4UldQd2MwaXBwdGQ5NUZKUHBUTlVCR0N5TXM1Mmw1aXlVajZ6NzV4Nlp1MkVtZFJLaHJ4NWpZWnlZd3B5MkFZN1dIa3lwQ213VEk5bmsteEdZM3JkVl9qQWlMVDhDRnM0Wk1wWTFEdHN6dWZUb21ybHhiOS1YeXFIVl9ENHdkcWppOW9TT0lWZklYaUJjcHdna3V4QXNsc25EYXR3ZDFn?oc=5",
+      "title": "تسمم غذائي بتطاوين وإصابة 23 شخصا",
+      "summary": "Article de presse (Attasiaa) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "ar",
+      "published_at": "2026-09-05",
+      "collected_at": "2027-01-01T13:54:15Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "CRITICAL",
+      "severity_reason": "Danger sanitaire avéré ou rappel produit (détecté : « تسمم »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "dc40bb9e7fdbf0286c57bdd9",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -10595,7 +10745,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNME9WTXNHMzBlTWhSUDZsSzZRQnlVa1VHSTlXZkV4SWlCb2p1bEk0a1daYWQxSFFtTU9vcF9lQmx2ZTNpRmlPakw4MlRxS1Vmdl9URUVta2VhUE9TYWxHNUpxRmpYMGFVNmlYQ29FRDMyZXFobV9oSUY0UExGcjNBdk9oMnNqMFJEQ0tzaWdkcTJDOUx4RHRpb1hPZG5BTS1jYkFtWkRMeDFCQWNjYzlLNDR6UnZMSjloOTF1RmR4Vzd3SGVJbE1MQnBUaGRfZjk4UndpSXNFY1JMTzdwa041dFNsRFRBYWFVd2REUlhCb2FJMndXay0yZ0h6dkx3U1hEY3hid25nY2VJanItbWhUeldlM2l6ZVVJR2c2STFZd2I0TFVaWnZPYmgyMlY4MGdFMDRRVEwwLWpSTWcyTk10VVNwYjlpdWNYU1FINjZR?oc=5",
       "title": "الهيئة الوطنية للسلامة الصحية للمنتجات الغذائي: المياه المعلبة في تونس مطابقة للمواصفات بنسبة 100%",
-      "summary": "Article de presse (موقع الصحفيين التونسيين بصفاقس) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tuniscope.",
+      "summary": "Article de presse (موقع الصحفيين التونسيين بصفاقس) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-08-19",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -10625,7 +10775,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOTHZ2QnVqcnVPMHpjUlJWeDFrcUdRLWloMGktUlRiam55SGxXV2l3SFBWbU5QTVRtVGVFejR3VlRZZURhOFJadTc1b3NfZG9Sc1pHUTNsdFdLR3pzVjFKeW5lLTNpN0piU21BdW5oRTFrQUIwTDJucGV1SG9VT3ZTZzJuYlQ0MlRoNmtiS2Mzd3hzMklReHpGOER4cVY4U1UtR19CUHg4SElnVU8xNkY1NS0xVm1TZmhTSmJ1RElmYlBoTDNMYW5KdEdVN3UtLWtCdkUyZXZrRURFa3Vhc2RjcGpMT1djaXdVOGk1SXlyR2RHMlF5dFRqQTYyQWVzQzBxX1lnTWgtbFdqbkRPWXdTMV9WMGxNcFhzR1ROTnM3SHdxZTU3WTJ3TnZURkZMRnhVZkJxNXdZd0czYTFCZTR5Skd5Rlg3b2FIWWgxZ0ZR?oc=5",
       "title": "هيئة السلامة الصحية: غلق محلات وحجز أكثر من 60 طنا من المواد الغذائية",
-      "summary": "Article de presse (موقع الصحفيين التونسيين بصفاقس) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tuniscope.",
+      "summary": "Article de presse (موقع الصحفيين التونسيين بصفاقس) sur la sécurité des aliments en Tunisie — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "ar",
       "published_at": "2026-08-19",
       "collected_at": "2026-12-05T19:40:49Z",
@@ -12020,6 +12170,36 @@
       "contenu": []
     },
     {
+      "id": "309c90129f1c2d6a618ddc93",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "information",
+      "corpus_refs": [],
+      "url": "https://fr.allafrica.com/stories/202606110498.html",
+      "title": "Tunisie: L'INSSPA déclare la guerre aux commerçants qui stockent les boissons au soleil !",
+      "summary": "Face aux risques graves pour la santé des consommateurs, l'INSSPA, gendarme de la sécurité alimentaire menace les commerçants et les transporteurs négligents de lourdes sanctions. À l'orée de la ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-06-11",
+      "collected_at": "2026-12-09T19:19:05Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "LOW",
+      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
       "id": "fd9405f39c67955475ae1ff5",
       "source": "INSSPA (via presse)",
       "source_type": "press",
@@ -12092,36 +12272,6 @@
       "lang": "ar",
       "published_at": "2026-06-11",
       "collected_at": "2026-12-08T17:04:44Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "LOW",
-      "severity_reason": "Information réglementaire de contexte (détecté : « information »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "309c90129f1c2d6a618ddc93",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "information",
-      "corpus_refs": [],
-      "url": "https://fr.allafrica.com/stories/202606110498.html",
-      "title": "Tunisie: L'INSSPA déclare la guerre aux commerçants qui stockent les boissons au soleil !",
-      "summary": "Face aux risques graves pour la santé des consommateurs, l'INSSPA, gendarme de la sécurité alimentaire menace les commerçants et les transporteurs négligents de lourdes sanctions. À l'orée de la ... Article de presse (AllAfrica.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
-      "published_at": "2026-06-11",
-      "collected_at": "2026-12-09T19:19:05Z",
       "domains": [
         "alim"
       ],
@@ -12658,7 +12808,7 @@
       "corpus_refs": [],
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORjJvcW9KMUpEWmhGWXlDTXlBM3FfTzR4UVRjNkZjVGwzaEJBNVJlaEZobXdiS21pTzllZ2lBSjExc1dfMXhvNXVBdUVxN1kwMDkyYlNBVUt5Y0dPaTdPUnBBTFcyNW1pNWd3XzBiZzhWdDl0Z2VoX3BHZGZWS0pOcVhzZWxxUFota2xFQ29Nd1dSeFR3Tzc0VUFhMzlkU0ZYZGJ6VkNfS3dZMFJqcnJmVUVXT2NIclJaOXJ1TVpZVkx6em9MMFdvMl9RZkxhWHI1UlB0ZmhfMVo?oc=5",
       "title": "Aïd al-Adha 2026 : l’INSSPA effectue plus de 560 inspections sanitaires à travers la Tunisie",
-      "summary": "Article de presse (Webmanagercenter) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numerique, إذاعة الكاف.",
+      "summary": "Article de presse (Webmanagercenter) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Tunisie Numerique.",
       "lang": "fr",
       "published_at": "2026-05-31",
       "collected_at": "2026-12-12T20:59:44Z",
@@ -14534,7 +14684,7 @@
       "corpus_refs": [],
       "url": "https://www.msn.com/fr-xl/afrique-du-nord/actualite/insspa-saisie-de-plus-de-402-tonnes-de-produits-alimentaires-avari%C3%A9s-durant-le-mois-de-ramadan-2026/ar-AA1Z9tKd",
       "title": "INSSPA : saisie de plus de 402 tonnes de produits alimentaires avariés durant le mois de Ramadan 2026",
-      "summary": "L’Instance Nationale de la Sécurité Sanitaire des Produits Alimentaires (INSSPA) a annoncé dimanche la saisie et la destruction de plus de 402 tonnes de produits alimentaires avariés ainsi que la ... Article de presse (MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "summary": "L’Instance Nationale de la Sécurité Sanitaire des Produits Alimentaires (INSSPA) a annoncé dimanche la saisie et la destruction de plus de 402 tonnes de produits alimentaires avariés ainsi que la prop ... Article de presse (African Manager on MSN) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
       "lang": "fr",
       "published_at": "2026-03-22",
       "collected_at": "2026-12-27T11:59:10Z",
@@ -14696,6 +14846,36 @@
       ],
       "theme_reasons": [
         "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
+      ],
+      "severity": "HIGH",
+      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
+      "countries_origin": [],
+      "categories_produit": [],
+      "dangers": [],
+      "refs": [],
+      "contenu": []
+    },
+    {
+      "id": "549d07fd550f3ae49c689ca0",
+      "source": "INSSPA (via presse)",
+      "source_type": "press",
+      "scope": "tn",
+      "nature": "evenement",
+      "corpus_refs": [],
+      "url": "https://directinfo.webmanagercenter.com/2026/03/15/securite-alimentaire-linsspa-saisit-plus-de-40-tonnes-de-produits-non-conformes/",
+      "title": "Sécurité alimentaire : l’INSSPA saisit plus de 40 tonnes de produits non conformes",
+      "summary": "Les opérations de contrôle menées par l’Instance nationale de la sécurité sanitaire des produits alimentaires (INSSPA), au cours de la troisième semaine du mois de Ramadan, ont abouti à la saisie et à ... Article de presse (Webmanagercenter.com) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
+      "lang": "fr",
+      "published_at": "2026-03-15",
+      "collected_at": "2027-01-01T13:54:15Z",
+      "domains": [
+        "alim"
+      ],
+      "themes": [
+        "alim.securite_sanitaire"
+      ],
+      "theme_reasons": [
+        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — securite sanitaire"
       ],
       "severity": "HIGH",
       "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
@@ -15948,66 +16128,6 @@
       "dangers": [],
       "refs": [],
       "contenu": []
-    },
-    {
-      "id": "d633e5c2183b46715cd4da35",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZVdlX1dzM3NuTldqYlBmQzY5MWZBaFBoZF85NUc3LTlQVkF5Zy1ncmdmM0Z3cm1CRVR2V0lldjBEY3VKeDI3RzVPS3ZZRGxqdFFqTF8tdm44V2d0RGtGaFBaSUM1UkZLbFYxWlJrWS15bUJBdUpoc0kxQlFPWEpsVUFJVmV1QXo3QVFBVnBhdlV0TlFlSDJjM2xPV00wcThHa3BJUUF6dUFSakRXcVE?oc=5",
-      "title": "INSSPA | Saisie de 165 tonnes de produits impropres à la consommation !",
-      "summary": "Article de presse (Kapitalis) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn).",
-      "lang": "fr",
-      "published_at": "2025-12-31",
-      "collected_at": "2026-12-28T14:44:53Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "HIGH",
-      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
-    },
-    {
-      "id": "54662885a13339f5305081e7",
-      "source": "INSSPA (via presse)",
-      "source_type": "press",
-      "scope": "tn",
-      "nature": "evenement",
-      "corpus_refs": [],
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWU5OUDh3cXFhQjN6VWV4N3BVY0d1RXVXZ01GY1JmTDRXUWRRQjNaMUJDdDlUS3BsNnNGOVlDdmlHWXJsSTFBYkd5c0EtVURkM2pwSE1hYzhnX2l4ODFxOHgxUnotWGlUVjhldHBQWUIxNHJJZkRhSlktaE5QcTY2Zy1ucDcwVlU2ZmQ5ZHBPTHI5VWdIeFU4dkhQNWF1T1RaaDJqT1hFWDBmRU01WlBZcDhGOUR4MUMydU4xTmV1YVVaNjdudVVocEl5bHQ1OFJ3YVRkN3BDSG5zNkZ5RHc?oc=5",
-      "title": "INSSPA: Saisie de 165 tonnes de denrées alimentaires impropres à la consommation et fermeture de 65 locaux commerciaux",
-      "summary": "Article de presse (African Manager) citant l'INSSPA — information INDIRECTE, à confirmer auprès de l'INSSPA (insspa.tn). Aussi relayé par : Kapitalis.",
-      "lang": "fr",
-      "published_at": "2025-12-31",
-      "collected_at": "2026-12-17T11:52:35Z",
-      "domains": [
-        "alim"
-      ],
-      "themes": [
-        "alim.securite_sanitaire"
-      ],
-      "theme_reasons": [
-        "Sécurité sanitaire des aliments (loi 2019-25, INSSPA) — insspa"
-      ],
-      "severity": "HIGH",
-      "severity_reason": "Interdiction, obligation nouvelle, abrogation ou non-conformité détectée (détecté : « saisi »)",
-      "countries_origin": [],
-      "categories_produit": [],
-      "dangers": [],
-      "refs": [],
-      "contenu": []
     }
   ],
   "sources_health": [
@@ -16017,7 +16137,7 @@
       "group": "tn",
       "last_success": "2026-12-08T17:04:44Z",
       "status": "failed",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://jort.tn/browse/journal-officiel/2026/",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://jort.tn/browse/journal-officiel/2027/",
       "collected": 0,
       "retained": 0,
       "latest_publication": null
@@ -16026,7 +16146,7 @@
       "source": "JORTAGRI (ONAGRI)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 60,
@@ -16037,7 +16157,7 @@
       "source": "INNORPI (Officiel de la normalisation)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 6,
@@ -16048,12 +16168,12 @@
       "source": "INSSPA (via presse)",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
-      "collected": 113,
+      "collected": 114,
       "retained": 94,
-      "latest_publication": "2026-12-30",
+      "latest_publication": "2027-01-01",
       "relais_de": "INSSPA",
       "note": "Site officiel INSSPA injoignable depuis les serveurs de collecte (hors Tunisie) : actualités suivies par la presse (relais). Information indirecte, à confirmer à la source. Dernière lecture directe réussie : aucune."
     },
@@ -16061,7 +16181,7 @@
       "source": "CETTEX",
       "scope": "tn",
       "group": "tn",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2021-12-31 (> 365 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 10,
@@ -16072,18 +16192,18 @@
       "source": "RASFF",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
-      "collected": 99,
-      "retained": 22,
-      "latest_publication": "2026-12-30"
+      "collected": 98,
+      "retained": 23,
+      "latest_publication": "2026-12-31"
     },
     {
       "source": "Safety Gate",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 184,
@@ -16094,7 +16214,7 @@
       "source": "EUR-Lex",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 100,
@@ -16105,7 +16225,7 @@
       "source": "RappelConso",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 49,
@@ -16116,10 +16236,10 @@
       "source": "Horizon Scan — rappels mondiaux",
       "scope": "export",
       "group": "export",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-11-20 (> 7 j sans nouveauté) — la source semble ne plus être mise à jour",
-      "collected": 15,
+      "collected": 14,
       "retained": 1,
       "latest_publication": "2026-11-20"
     },
@@ -16127,18 +16247,18 @@
       "source": "Horizon Scan — actualités",
       "scope": "export",
       "group": "actualites",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
-      "collected": 538,
+      "collected": 529,
       "retained": 14,
-      "latest_publication": "2026-12-31"
+      "latest_publication": "2027-01-01"
     },
     {
       "source": "Études Tunisie (Europe PMC)",
       "scope": "tn",
       "group": "science",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "stale",
       "error": "Collecte OK mais dernière publication le 2026-06-04 (> 120 j sans nouveauté) — la source semble ne plus être mise à jour",
       "collected": 7,
@@ -16149,7 +16269,7 @@
       "source": "EFSA Journal (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 87,
@@ -16160,7 +16280,7 @@
       "source": "Études textile (Europe PMC)",
       "scope": "export",
       "group": "science",
-      "last_success": "2026-12-31T13:25:00Z",
+      "last_success": "2027-01-01T13:54:15Z",
       "status": "ok",
       "error": null,
       "collected": 16,
